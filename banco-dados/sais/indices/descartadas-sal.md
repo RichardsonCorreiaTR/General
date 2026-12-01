@@ -1,11 +1,11 @@
 ﻿# SAL Descartadas - Escrita Fiscal
 
-> Atualizado em: 14/07/2026 18:03
+> Atualizado em: 01/12/2026 11:25
 > Total SAIs unicas: 138
 
 | SAI | PSAI | Versao | Cadastro | Situacao | Descricao (resumo) |
 |-----|------|--------|----------|----------|-------------------|
-| 0 | 131704 |  | 17/06/2026 | ID 0 | - |
+| 0 | 135651 |  | 25/11/2026 | ID 0 | - |
 | 101806 | 130832 |  | 18/05/2026 | Aguardando Resposta do Desenvolvimento DEMO | Ajustar o envio da guia DAS conforme as altera��es ocorridas no Captcha do PGDAS |
 | 100423 | 128936 |  | 10/03/2026 | Aguardando Resposta do Desenvolvimento DEMO | Ajustar o sistema para que consiga seguir no captcha para emiss�o do DAS, DEFIS  |
 | 100115 | 128385 |  | 24/02/2026 | SAI Aprovada | Ajustar a transmiss�o da DEFIS observando as altera��es recentes da p�gina. |

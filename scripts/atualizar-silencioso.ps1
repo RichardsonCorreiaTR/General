@@ -48,7 +48,7 @@ try {
 
     if (-not $dsnDisponivel) {
         $buscaSaiPaths = @(
-            "C:\1 - A\B\Programas\BuscaSAI",
+            "C:\CursorEscrita\BuscaSAI",
             (Join-Path $env:USERPROFILE "OneDrive - Thomson Reuters Incorporated\Aplicacoes Cursor\BuscaSAI"),
             "C:\Users\$($env:USERNAME)\OneDrive - Thomson Reuters Incorporated\Aplicacoes Cursor\BuscaSAI"
         )

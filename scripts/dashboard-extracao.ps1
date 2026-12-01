@@ -65,7 +65,7 @@ function Coletar-Dados {
     }
 
     # 4. BuscaSAI (Escrita) — padrao: clone em Programas
-    $bsfBase = "C:\1 - A\B\Programas\BuscaSAI\data"
+    $bsfBase = "C:\CursorEscrita\BuscaSAI\data"
     if (-not (Test-Path $bsfBase)) {
         $bsfBase = Join-Path $env:USERPROFILE "OneDrive - Thomson Reuters Incorporated\Aplicacoes Cursor\BuscaSAI\data"
     }

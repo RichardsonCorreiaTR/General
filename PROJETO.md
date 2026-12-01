@@ -1,4 +1,4 @@
-﻿# PROJETO — Escrita SDD: Gestão de Definições de Produto
+# PROJETO — Escrita SDD: Gestão de Definições de Produto
 
 > **ATENÇÃO AGENTE**: Este arquivo é o blueprint mestre do projeto. Nunca leia inteiro.
 > Use busca (Grep) para encontrar a seção relevante. Cada seção é autossuficiente.
@@ -153,7 +153,7 @@ Apos o fluxo de analise, o analista:
 pessoa. A pasta local é mapeada em:
 `C:\Users\{usuario}\Thomson Reuters Incorporated\CursorEscrita - General`
 
-> **Nota**: Se o site SharePoint ainda não existir, crie a biblioteca ou ajuste a URL com a TI; até lá pode manter um atalho local espelhado do repositório em `C:\1 - A\B\Programas\General`.
+> **Nota**: Se o site SharePoint ainda não existir, crie a biblioteca ou ajuste a URL com a TI; até lá pode manter um atalho local espelhado do repositório em `C:\CursorEscrita\General`.
 
 ### Dados no OneDrive (acessíveis a todos)
 
@@ -197,7 +197,7 @@ logs/analistas/ ←──sync──────  pasta compartilhada  ──sync
 No **PBCVS**, SAIs/PSAIs do módulo usam `nomeArea = 'Escrita'`. A extração ODBC e o
 cache local (`sai-psai-escrita.json`) referem-se a essa área.
 
-**Repositório de dados e Git:** clone em `C:\1 - A\B\Programas\BuscaSAI`
+**Repositório de dados e Git:** clone em `C:\CursorEscrita\BuscaSAI`
 (RichardsonCorreiaTR/BuscaSAI no GitHub corporativo). O mesmo projeto gera também
 JSONs para **Importação** e **Onvio Escrita**; este SDD admin usa por padrão a
 área **Escrita** (alinhado a `tools/extrair-escrita` no BuscaSAI).
@@ -248,7 +248,7 @@ podem ser alterados via parametros do instalador (`-ProjetoDir`, `-CodigoDir`)
 e ficam registrados em `config/caminhos.json`.
 
 ### Para o Gerente (Projeto Admin)
-1. Abrir o Cursor na pasta `CursorEscrita - General` (via OneDrive) ou no clone local em `C:\1 - A\B\Programas\General`
+1. Abrir o Cursor na pasta `CursorEscrita - General` (via OneDrive) ou no clone local em `C:\CursorEscrita\General`
 2. As regras .mdc carregam automaticamente
 3. Na primeira vez, rodar `scripts\atualizar-tudo.bat` em **terminal separado** (fora do Cursor)
 4. Usar o chat para interagir com os agentes SDD (definicao, revisao, impacto, projeto)

@@ -1,149 +1,495 @@
 ﻿# SAM Pendentes - Escrita Fiscal
 
-> Atualizado em: 14/07/2026 18:03
-> Total pendentes: 14904
+> Atualizado em: 01/12/2026 11:25
+> Total pendentes: 15148
 
 | SAI | PSAI | Versao | Cadastro | Situacao | Descricao (resumo) |
 |-----|------|--------|----------|----------|-------------------|
+| 0 | 135784 |  | 01/12/2026 | ID 0 | - |
+| 0 | 135783 |  | 01/12/2026 | ID 0 | - |
+| 0 | 135767 |  | 30/11/2026 | ID 0 | - |
+| 0 | 135765 |  | 30/11/2026 | ID 0 | - |
+| 0 | 135764 |  | 30/11/2026 | ID 0 | - |
+| 0 | 135763 |  | 30/11/2026 | ID 0 | - |
+| 105773 | 135762 |  | 30/11/2026 | Retorno de Teste | Gerar novas AMIs dos serviços de integração com a Conta Azul com a versão corrig |
+| 0 | 135757 |  | 30/11/2026 | ID 0 | - |
+| 0 | 135753 |  | 30/11/2026 | ID 0 | - |
+| 0 | 135727 |  | 27/11/2026 | ID 0 | - |
+| 105738 | 135714 | 10.6A-12 | 26/11/2026 | Respondido Gerente de Produto | Desconsiderar PIS e COFINS na importação dos impostos 25-CRF e 38-COSIRF durante |
+| 0 | 135712 |  | 26/11/2026 | ID 0 | - |
+| 0 | 135628 |  | 24/11/2026 | ID 0 | - |
+| 0 | 135620 |  | 24/11/2026 | ID 0 | - |
+| 0 | 135612 |  | 23/11/2026 | ID 0 | - |
+| 0 | 135610 |  | 23/11/2026 | ID 0 | - |
+| 105639 | 135595 | 10.6A-12 | 23/11/2026 | Respondido Gerente de Produto | Corrigir as novas pend�ncias apresentadas pelo SNYK no servidor do Busca NF-e. |
+| 0 | 135575 |  | 23/11/2026 | ID 0 | - |
+| 0 | 135574 |  | 23/11/2026 | ID 0 | - |
+| 105620 | 135572 | 10.6A-12 | 23/11/2026 | Respondido Gerente de Testes | Cria��o de casos de testes para a automa��o e registro de tempos com atividades  |
+| 105619 | 135571 | 10.6A-12 | 23/11/2026 | Respondido Gerente de Produto | Registrar os tempos atuados nas pesquisas de inova��es com IA na vers�o de Dezem |
+| 0 | 135568 |  | 19/11/2026 | ID 0 | - |
+| 0 | 135567 |  | 19/11/2026 | ID 0 | - |
+| 0 | 135566 |  | 19/11/2026 | ID 0 | - |
+| 0 | 135565 |  | 19/11/2026 | ID 0 | - |
+| 105604 | 135559 | 10.6A-12 | 19/11/2026 | Respondido Gerente de Produto | [TECH] Realizar testes funcionais do sistema Dom�nio em uma FARM do Dom�nio WEB  |
+| 105598 | 135552 | 10.6A-12 | 19/11/2026 | Respondido Gerente de Produto | [TECH] Realizar testes funcionais do sistema Dom�nio em uma FARM do Dom�nio WEB  |
+| 0 | 135550 |  | 19/11/2026 | ID 0 | - |
+| 105595 | 135545 |  | 19/11/2026 | Retorno de Teste | Realizar testes no processo de cria��o de contas cont�beis. |
+| 0 | 135542 |  | 19/11/2026 | ID 0 | - |
+| 0 | 135539 |  | 19/11/2026 | ID 0 | - |
+| 0 | 135538 |  | 19/11/2026 | ID 0 | - |
+| 105601 | 135508 |  | 18/11/2026 | Retorno de Teste | Realizar testes no processo de cria��o de contas cont�beis. |
+| 0 | 135502 |  | 18/11/2026 | ID 0 | - |
+| 105593 | 135500 | 10.6A-12 | 18/11/2026 | Respondido Gerente de Produto | Ajustar os caracteres especiais e ocultos nos campos de texto livre dos eventos  |
+| 0 | 135477 |  | 17/11/2026 | ID 0 | - |
+| 0 | 135476 |  | 17/11/2026 | ID 0 | - |
+| 0 | 135474 |  | 17/11/2026 | ID 0 | - |
+| 0 | 135445 |  | 16/11/2026 | ID 0 | - |
+| 0 | 135444 |  | 16/11/2026 | ID 0 | - |
+| 105502 | 135441 | 10.6A-12 | 16/11/2026 | Respondido Gerente de Produto | SAI para testes de assinatura de documentos para manifesta��o. |
+| 105475 | 135424 | 10.6A-12 | 13/11/2026 | Respondido Gerente de Produto | Armazenar em cache o retorno do SGD no servidor do Busca NF-e e consult�-lo quan |
+| 105657 | 135410 |  | 13/11/2026 | Retorno de Teste | Realizar a importa��o dos impostos IBS e CBS conforme a reforma tribut�ria atrav |
+| 0 | 135399 |  | 12/11/2026 | ID 0 | - |
+| 0 | 135373 |  | 12/11/2026 | ID 0 | - |
+| 0 | 135371 |  | 12/11/2026 | ID 0 | - |
+| 0 | 135352 |  | 11/11/2026 | ID 0 | - |
+| 0 | 135349 |  | 11/11/2026 | ID 0 | - |
+| 0 | 135348 |  | 11/11/2026 | ID 0 | - |
+| 105424 | 135347 | 10.6A-12 | 11/11/2026 | Respondido Gerente de Produto | SAI pra testes de impacto das altera��es do cont�bil. |
+| 105534 | 135346 |  | 11/11/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a importa��o das informa��es referente � situa��es espec�ficas da tribu |
+| 105458 | 135327 | 10.6A-12 | 10/11/2026 | Respondido Gerente de Produto | Demonstrar mensagem na janela de erros da consulta de envio da DeRE quando o web |
+| 0 | 135319 |  | 10/11/2026 | ID 0 | - |
+| 0 | 135318 |  | 10/11/2026 | ID 0 | - |
+| 0 | 135282 |  | 09/11/2026 | ID 0 | - |
+| 0 | 135281 |  | 09/11/2026 | ID 0 | - |
+| 0 | 135279 |  | 09/11/2026 | ID 0 | - |
+| 0 | 135278 |  | 09/11/2026 | ID 0 | - |
+| 105340 | 135266 | 10.6A-12 | 09/11/2026 | Respondido Gerente de Produto | Implementar o rec�lculo da Base de C�lculo das baixas individuais e em grupo, do |
+| 0 | 135254 |  | 06/11/2026 | ID 0 | - |
+| 0 | 135253 |  | 06/11/2026 | ID 0 | - |
+| 0 | 135252 |  | 06/11/2026 | ID 0 | - |
+| 0 | 135251 |  | 06/11/2026 | ID 0 | - |
+| 0 | 135250 |  | 06/11/2026 | ID 0 | - |
+| 0 | 135249 |  | 06/11/2026 | ID 0 | - |
+| 0 | 135247 |  | 06/11/2026 | ID 0 | - |
+| 0 | 135243 |  | 06/11/2026 | ID 0 | - |
+| 105308 | 135234 |  | 06/11/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | [TECH] Realizar testes funcionais usando a whitelist nas novas FARMs (F69 a F76) |
+| 105306 | 135232 | 10.6A-12 | 06/11/2026 | Respondido Gerente de Produto | [TECH] Realizar testes funcionais usando a whitelist nas novas FARMs (F69 a F76) |
+| 105304 | 135230 |  | 06/11/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | [TECH] Realizar testes funcionais usando a whitelist nas novas FARMs (F69 a F76) |
+| 105303 | 135229 | 10.6A-12 | 06/11/2026 | Respondido Gerente de Produto | [TECH] Realizar testes funcionais usando a whitelist nas novas FARMs (F69 a F76) |
+| 0 | 135226 |  | 06/11/2026 | ID 0 | - |
+| 0 | 135225 |  | 06/11/2026 | ID 0 | - |
+| 0 | 135221 |  | 06/11/2026 | ID 0 | - |
+| 105296 | 135207 | 10.6A-12 | 06/11/2026 | Respondido Gerente de Produto | Reduzir o custo da IA do V�nculo Referencial, substituindo o modelo de linguagem |
+| 105391 | 135201 |  | 05/11/2026 | Retorno de Teste | Implementar o envio dos dados tabulares dos principais relat�rios dos m�dulos Es |
+| 105392 | 135199 |  | 05/11/2026 | Retorno de Teste | Trocar a LLM do Planejamento Tribut�rio para outra mais econ�mica. |
+| 0 | 135198 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135197 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135196 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135195 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135194 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135193 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135192 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135191 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135190 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135189 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135188 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135187 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135186 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135165 |  | 05/11/2026 | ID 0 | - |
+| 105603 | 135159 |  | 05/11/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Importar como dedu��o os itens do grupo 590 na NFAg Arquivo XML e os itens do gr |
+| 0 | 135152 |  | 05/11/2026 | ID 0 | - |
+| 0 | 135147 |  | 05/11/2026 | ID 0 | - |
+| 105232 | 135093 |  | 03/11/2026 | Retorno de Teste | Realizar a desconex�o autom�tica do usu�rio USUARIO_DIGITAL_BANK ao atualizar o  |
+| 105226 | 135084 |  | 03/11/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | [TECH] Realizar testes funcionais das novas FARMs (F50 a F66) do sistema Dom�nio |
+| 105434 | 135075 |  | 03/11/2026 | Retorno de Teste | Permitir gravar a origem "98-Exporta/Importa" e "99-Convers�o de Concorrente" em |
+| 105247 | 135069 |  | 03/11/2026 | Retorno de Teste | Reservar os c�digos de origem 98 e 99 no campo Origem de registro das tabelas de |
+| 105486 | 135064 |  | 03/11/2026 | Retorno de Teste | Implementar uma mensagem de aviso nas importa��es que n�o possuem em seu leiaute |
+| 0 | 135059 |  | 02/11/2026 | ID 0 | - |
+| 0 | 135058 |  | 02/11/2026 | ID 0 | - |
+| 0 | 135037 |  | 30/10/2026 | ID 0 | - |
+| 0 | 135036 |  | 30/10/2026 | ID 0 | - |
+| 0 | 135035 |  | 30/10/2026 | ID 0 | - |
+| 105319 | 135017 | 10.6A-12 | 29/10/2026 | Respondido Gerente de Produto | Realizar testes no Comprovante Eletr�nico de Rendimentos no m�dulo escrita, cons |
+| 105508 | 135013 |  | 29/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar a importa��o no sistema a Nota Fiscal Eletr�nica de Aliena��o de Ben |
+| 105482 | 134994 |  | 29/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a importa��o das notas de ajuste de d�bito e cr�dito modelo NFS-e.   |
+| 105331 | 134980 |  | 28/10/2026 | Retorno de Teste | Alterar o sistema para emitir um �nico Comprovante Anual de Reten��o por benefic |
+| 0 | 134979 |  | 28/10/2026 | ID 0 | - |
+| 0 | 134978 |  | 28/10/2026 | ID 0 | - |
+| 0 | 134973 |  | 28/10/2026 | ID 0 | - |
+| 0 | 134970 |  | 28/10/2026 | ID 0 | - |
+| 0 | 134969 |  | 28/10/2026 | ID 0 | - |
+| 105313 | 134965 |  | 27/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Atualizar o campo "Forma de apura��o do IBS/CBS" no cadastro de fornecedores con |
+| 105320 | 134925 | 10.6A-12 | 26/10/2026 | Respondido Gerente de Produto | Desativar as integra��es entre o Dom�nio Cont�bil e o OnBalance, ocultar os menu |
+| 105354 | 134883 | 10.6A-12 | 23/10/2026 | Respondido Gerente de Produto | Ajustar a importa��o das naturezas de rendimento dos impostos 16-IRRF, 63-IRRF-A |
+| 105123 | 134870 |  | 22/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Permitir alterar a Filial ao incluir ou editar lan�amentos da Contabilidade Digi |
+| 0 | 134869 |  | 22/10/2026 | ID 0 | - |
+| 105428 | 134868 |  | 22/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Ratear a base de c�lculo e o valor de IBS e CBS dos produtos com classifica��o i |
+| 105159 | 134865 | 10.6A-12 | 22/10/2026 | Respondido Gerente de Produto | Alterar o utilit�rio 'Inclus�o e Altera��o de Impostos nos Acumuladores' para qu |
+| 105045 | 134861 |  | 22/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Reconectar automaticamente as inst�ncias bn1 e bn2 do Busca NF-e quando a inst�n |
+| 0 | 134848 |  | 22/10/2026 | ID 0 | - |
+| 0 | 134844 |  | 22/10/2026 | ID 0 | - |
+| 0 | 134843 |  | 22/10/2026 | ID 0 | - |
+| 0 | 134842 |  | 22/10/2026 | ID 0 | - |
+| 105478 | 134840 | 10.6A-12 | 22/10/2026 | Respondido Gerente de Produto | Liberar no Importador as tabelas CTCONTAS_DERE_VIGENCIA e CTCONTAS_DERE_CODTRIB  |
+| 105019 | 134836 |  | 21/10/2026 | Retorno de Teste | Incluir mensagem ao acessar telas de extrato banc�rio para clientes que n�o poss |
+| 105053 | 134830 |  | 21/10/2026 | Retorno de Teste | Gerar os rendimentos tribut�veis de distribui��o de lucros e dividendos, no rela |
+| 0 | 134829 |  | 21/10/2026 | ID 0 | - |
+| 0 | 134820 |  | 21/10/2026 | ID 0 | - |
+| 0 | 134818 |  | 21/10/2026 | ID 0 | - |
+| 0 | 134816 |  | 21/10/2026 | ID 0 | - |
+| 0 | 134814 |  | 21/10/2026 | ID 0 | - |
+| 0 | 134808 |  | 21/10/2026 | ID 0 | - |
+| 0 | 134805 |  | 21/10/2026 | ID 0 | - |
+| 0 | 134773 |  | 20/10/2026 | ID 0 | - |
+| 0 | 134772 |  | 19/10/2026 | ID 0 | - |
+| 0 | 134770 |  | 19/10/2026 | ID 0 | - |
+| 0 | 134766 |  | 19/10/2026 | ID 0 | - |
+| 0 | 134764 |  | 19/10/2026 | ID 0 | - |
+| 105472 | 134754 |  | 19/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a baixa de pagamento de impostos pelo Importador referentes aos imposto |
+| 105471 | 134753 |  | 19/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a baixa de pagamento de impostos feitos pelo "Conta Azul" referente aos |
+| 105467 | 134747 | 10.6A-12 | 19/10/2026 | Respondido Gerente de Produto | Importar os v�nculos de codTrib do cadastro da conta pelo Leiaute Dom�nio Sistem |
+| 104983 | 134743 |  | 19/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar valida��o de concorr�ncia entre importa��o de arquivos e utilit�rios que a |
+| 0 | 134740 |  | 19/10/2026 | ID 0 | - |
+| 0 | 134737 |  | 19/10/2026 | ID 0 | - |
+| 0 | 134733 |  | 16/10/2026 | ID 0 | - |
+| 105162 | 134728 |  | 16/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimizar a emiss�o do Raz�o por Centro de Custo e com a op��o "Separar lan�ament |
+| 104972 | 134727 |  | 16/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | ES- Atualizar o sistema para a gera��o da guia DUA-ES, conforme atualiza��o do s |
+| 0 | 134709 |  | 15/10/2026 | ID 0 | - |
+| 0 | 134707 |  | 15/10/2026 | ID 0 | - |
+| 0 | 134703 |  | 15/10/2026 | ID 0 | - |
+| 0 | 134687 |  | 14/10/2026 | ID 0 | - |
+| 0 | 134686 |  | 14/10/2026 | ID 0 | - |
+| 0 | 134685 |  | 14/10/2026 | ID 0 | - |
+| 0 | 134684 |  | 14/10/2026 | ID 0 | - |
+| 0 | 134683 |  | 14/10/2026 | ID 0 | - |
+| 105096 | 134680 | 10.6A-12 | 14/10/2026 | Respondido Gerente de Produto | Importar a NF-e ABI, modelo 77, por arquivo XML, lan�ando as notas em Notas de E |
+| 0 | 134641 |  | 13/10/2026 | ID 0 | - |
+| 0 | 134639 |  | 13/10/2026 | ID 0 | - |
+| 0 | 134638 |  | 13/10/2026 | ID 0 | - |
+| 0 | 134637 |  | 13/10/2026 | ID 0 | - |
+| 0 | 134633 |  | 13/10/2026 | ID 0 | - |
+| 104928 | 134577 |  | 07/10/2026 | Retorno de Teste | TRIA - Incluir quebra gelo nos relat�rios padr�es, com as tarefas pr� definidas. |
+| 105584 | 134569 |  | 07/10/2026 | Retorno de Teste | Realizar a importa��o da nota de cr�dito 06 nas rotinas NF-e Arquivo XML, Portal |
+| 0 | 134562 |  | 07/10/2026 | ID 0 | - |
+| 0 | 134560 |  | 07/10/2026 | ID 0 | - |
+| 0 | 134547 |  | 07/10/2026 | ID 0 | - |
+| 104865 | 134538 | 10.6A-12 | 06/10/2026 | Respondido Gerente de Produto | Ajustar quebra-gelos no chat do Dom�nio IA nos relat�rios. |
+| 0 | 134521 |  | 06/10/2026 | ID 0 | - |
+| 0 | 134518 |  | 06/10/2026 | ID 0 | - |
+| 104756 | 134517 |  | 06/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar estudo para tratar/controlar em objetos OLE (arquivos DOC e XLS) as exc |
+| 0 | 134516 |  | 06/10/2026 | ID 0 | - |
+| 0 | 134515 |  | 06/10/2026 | ID 0 | - |
+| 0 | 134496 |  | 05/10/2026 | ID 0 | - |
+| 104747 | 134488 | 10.6A-12 | 05/10/2026 | Respondido Gerente de Produto | Implementar as configura��es/telas de importa��o do NFG�s Arquivo XML. |
+| 0 | 134473 |  | 05/10/2026 | ID 0 | - |
+| 105469 | 134432 |  | 01/10/2026 | Retorno de Teste | Ajustar a importa��o dos impostos IBS e CBS observando as novas considera��es de |
+| 0 | 134425 |  | 01/10/2026 | ID 0 | - |
+| 0 | 134424 |  | 01/10/2026 | ID 0 | - |
+| 0 | 134384 |  | 29/09/2026 | ID 0 | - |
+| 104970 | 134358 | 10.6A-12 | 29/09/2026 | Respondido Gerente de Produto | Implementar a importa��o do novo modelo "Nota Fiscal Eletr�nica do G�s - NFG�s,  |
+| 0 | 134342 |  | 28/09/2026 | ID 0 | - |
+| 0 | 134339 |  | 28/09/2026 | ID 0 | - |
+| 105556 | 134327 |  | 28/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Ajustar as mensagens de valida��o e incluir o bot�o "Solu��es" nas mensagens e j |
+| 105181 | 134303 | 10.6A-12 | 25/09/2026 | Respondido Gerente de Produto | Implementar a recep��o dos pagamentos do contribuinte da Apura��o Assistida da C |
+| 0 | 134284 |  | 24/09/2026 | ID 0 | - |
+| 104573 | 134277 |  | 24/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Cria��o de casos de testes para a automa��o e registro de tempos com atividades  |
+| 0 | 134261 |  | 24/09/2026 | ID 0 | - |
+| 0 | 134260 |  | 24/09/2026 | ID 0 | - |
+| 0 | 134245 |  | 23/09/2026 | ID 0 | - |
+| 0 | 134206 |  | 22/09/2026 | ID 0 | - |
+| 104516 | 134200 |  | 22/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Desativar a autentica��o na API por usu�rio e senha. |
+| 0 | 134172 |  | 21/09/2026 | ID 0 | - |
+| 0 | 134170 |  | 21/09/2026 | ID 0 | - |
+| 0 | 134169 |  | 21/09/2026 | ID 0 | - |
+| 105352 | 134165 |  | 21/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Ajustar a importa��o de NFS-e nas opera��es de aluguel de im�vel pr�prio. |
+| 104943 | 134157 | 10.6A-12 | 21/09/2026 | Respondido Gerente de Produto | Implementar a recep��o dos cr�ditos da Apura��o Assistida da CBS. |
+| 0 | 134148 |  | 19/09/2026 | ID 0 | - |
+| 0 | 134147 |  | 19/09/2026 | ID 0 | - |
+| 0 | 134146 |  | 19/09/2026 | ID 0 | - |
+| 0 | 134137 |  | 18/09/2026 | ID 0 | - |
+| 104953 | 134136 | 10.6A-12 | 18/09/2026 | Respondido Gerente de Produto | Realizar a importa��o das notas de d�bito 01, 02, 03, 07, 08 e 09 nas rotinas NF |
+| 104463 | 134134 |  | 18/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar um estudo e implementa��o de uma nova tabela para o cat�logo de notas,  |
+| 0 | 134099 |  | 17/09/2026 | ID 0 | - |
+| 0 | 134095 |  | 17/09/2026 | ID 0 | - |
+| 0 | 134079 |  | 17/09/2026 | ID 0 | - |
+| 0 | 134078 |  | 17/09/2026 | ID 0 | - |
+| 0 | 134077 |  | 17/09/2026 | ID 0 | - |
+| 104515 | 134054 |  | 16/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Incluir op��o de contrata��o de certificado digital nas mensagens que fazem refe |
+| 104425 | 134046 |  | 16/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Incluir op��o de contrata��o de certificado digital nas mensagens que fazem refe |
+| 105253 | 134033 |  | 15/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Alterar a janela aberta nos lan�amentos cont�beis gerados por outros m�dulos, de |
+| 0 | 134019 |  | 15/09/2026 | ID 0 | - |
+| 104421 | 133988 |  | 14/09/2026 | Retorno de Teste | Realizar testes na permiss�o para controlar o uso do bot�o [Replicar] nas telas  |
+| 104481 | 133984 | 10.6A-12 | 14/09/2026 | Respondido Gerente de Produto | Realizar a importa��o da Nota de D�bito do tipo '04-Multa e juros' e da Nota de  |
+| 0 | 133974 |  | 14/09/2026 | ID 0 | - |
+| 0 | 133957 |  | 11/09/2026 | ID 0 | - |
+| 0 | 133954 |  | 11/09/2026 | ID 0 | - |
+| 0 | 133953 |  | 11/09/2026 | ID 0 | - |
+| 0 | 133946 |  | 11/09/2026 | ID 0 | - |
+| 0 | 133944 |  | 11/09/2026 | ID 0 | - |
+| 0 | 133932 |  | 11/09/2026 | ID 0 | - |
+| 105185 | 133931 | 10.6A-12 | 11/09/2026 | Respondido Gerente de Produto | Implementar campo para informar a op��o pelo Simples Nacional IBS e CBS dentro d |
+| 0 | 133930 |  | 11/09/2026 | ID 0 | - |
+| 104320 | 133913 |  | 10/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Ocultar as funcionalidades de acesso ao Kolossus Auditor para os clientes que ai |
+| 0 | 133892 |  | 09/09/2026 | ID 0 | - |
+| 0 | 133890 |  | 09/09/2026 | ID 0 | - |
+| 0 | 133889 |  | 09/09/2026 | ID 0 | - |
+| 0 | 133872 |  | 09/09/2026 | ID 0 | - |
+| 0 | 133871 |  | 09/09/2026 | ID 0 | - |
+| 0 | 133868 |  | 09/09/2026 | ID 0 | - |
+| 0 | 133867 |  | 09/09/2026 | ID 0 | - |
+| 0 | 133866 |  | 09/09/2026 | ID 0 | - |
+| 0 | 133865 |  | 09/09/2026 | ID 0 | - |
+| 104306 | 133851 |  | 08/09/2026 | Retorno de Teste | Realizar testes na permiss�o para controlar o uso do bot�o [Replicar] nas telas  |
+| 0 | 133843 |  | 08/09/2026 | ID 0 | - |
+| 0 | 133829 |  | 08/09/2026 | ID 0 | - |
+| 104325 | 133823 |  | 04/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar o aceite e valida��o do cancelamento de servi�o tomado da NFS-e Padr�o  |
+| 0 | 133822 |  | 04/09/2026 | ID 0 | - |
+| 0 | 133814 |  | 04/09/2026 | ID 0 | - |
+| 0 | 133810 |  | 04/09/2026 | ID 0 | - |
+| 0 | 133809 |  | 04/09/2026 | ID 0 | - |
+| 0 | 133807 |  | 04/09/2026 | ID 0 | - |
+| 0 | 133806 |  | 04/09/2026 | ID 0 | - |
+| 0 | 133805 |  | 04/09/2026 | ID 0 | - |
+| 0 | 133789 |  | 03/09/2026 | ID 0 | - |
+| 0 | 133788 |  | 03/09/2026 | ID 0 | - |
+| 0 | 133787 |  | 03/09/2026 | ID 0 | - |
+| 0 | 133784 |  | 03/09/2026 | ID 0 | - |
+| 0 | 133783 |  | 03/09/2026 | ID 0 | - |
+| 0 | 133746 |  | 02/09/2026 | ID 0 | - |
+| 0 | 133741 |  | 02/09/2026 | ID 0 | - |
+| 0 | 133738 |  | 02/09/2026 | ID 0 | - |
+| 104418 | 133737 |  | 02/09/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar tabelas distintas do plano referencial Pessoa Jur�dica em Geral do SPED EC |
+| 0 | 133735 |  | 02/09/2026 | ID 0 | - |
+| 0 | 133733 |  | 02/09/2026 | ID 0 | - |
+| 0 | 133688 |  | 01/09/2026 | ID 0 | - |
+| 0 | 133675 |  | 31/08/2026 | ID 0 | - |
+| 0 | 133674 |  | 31/08/2026 | ID 0 | - |
+| 0 | 133673 |  | 31/08/2026 | ID 0 | - |
+| 0 | 133671 |  | 31/08/2026 | ID 0 | - |
+| 0 | 133670 |  | 31/08/2026 | ID 0 | - |
+| 0 | 133669 |  | 31/08/2026 | ID 0 | - |
+| 0 | 133668 |  | 31/08/2026 | ID 0 | - |
+| 0 | 133667 |  | 31/08/2026 | ID 0 | - |
+| 0 | 133665 |  | 31/08/2026 | ID 0 | - |
+| 104817 | 133646 |  | 28/08/2026 | Retorno de Teste | Incluir nas mensagens das rotinas da Escrita Fiscal que utilizam certificado dig |
+| 0 | 133636 |  | 28/08/2026 | ID 0 | - |
+| 0 | 133618 |  | 27/08/2026 | ID 0 | - |
+| 0 | 133617 |  | 27/08/2026 | ID 0 | - |
+| 0 | 133616 |  | 27/08/2026 | ID 0 | - |
+| 0 | 133615 |  | 27/08/2026 | ID 0 | - |
+| 0 | 133614 |  | 27/08/2026 | ID 0 | - |
+| 0 | 133613 |  | 27/08/2026 | ID 0 | - |
+| 0 | 133612 |  | 27/08/2026 | ID 0 | - |
+| 104093 | 133608 |  | 27/08/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar o desligamento da API de notas antigo (Invoice Integration). |
+| 0 | 133577 |  | 26/08/2026 | ID 0 | - |
+| 0 | 133576 |  | 26/08/2026 | ID 0 | - |
+| 0 | 133575 |  | 26/08/2026 | ID 0 | - |
+| 0 | 133558 |  | 26/08/2026 | ID 0 | - |
+| 0 | 133557 |  | 26/08/2026 | ID 0 | - |
+| 104109 | 133551 |  | 25/08/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Ajustar o comportamento no recebimento de lan�amentos do Conta Azul para que a b |
+| 0 | 133543 |  | 25/08/2026 | ID 0 | - |
+| 0 | 133532 |  | 25/08/2026 | ID 0 | - |
+| 0 | 133531 |  | 25/08/2026 | ID 0 | - |
+| 0 | 133503 |  | 24/08/2026 | ID 0 | - |
+| 0 | 133496 |  | 24/08/2026 | ID 0 | - |
+| 0 | 133479 |  | 21/08/2026 | ID 0 | - |
+| 0 | 133471 |  | 21/08/2026 | ID 0 | - |
+| 0 | 133470 |  | 21/08/2026 | ID 0 | - |
+| 0 | 133469 |  | 21/08/2026 | ID 0 | - |
+| 104210 | 133447 |  | 20/08/2026 | Retorno de Teste | Realizar testes na permiss�o para controlar o uso do bot�o [Replicar] nas telas  |
+| 0 | 133441 |  | 20/08/2026 | ID 0 | - |
+| 0 | 133402 |  | 19/08/2026 | ID 0 | - |
+| 0 | 133401 |  | 19/08/2026 | ID 0 | - |
+| 0 | 133400 |  | 19/08/2026 | ID 0 | - |
+| 0 | 133398 |  | 19/08/2026 | ID 0 | - |
+| 0 | 133373 |  | 19/08/2026 | ID 0 | - |
+| 0 | 133361 |  | 18/08/2026 | ID 0 | - |
+| 0 | 133336 |  | 17/08/2026 | ID 0 | - |
+| 0 | 133333 |  | 17/08/2026 | ID 0 | - |
+| 0 | 133331 |  | 17/08/2026 | ID 0 | - |
+| 0 | 133330 |  | 17/08/2026 | ID 0 | - |
+| 0 | 133320 |  | 17/08/2026 | ID 0 | - |
+| 0 | 133298 |  | 14/08/2026 | ID 0 | - |
+| 103747 | 133248 |  | 13/08/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar testes devido a implementa��o do plano referencial de Entidades Fechada |
+| 0 | 133242 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133238 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133233 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133231 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133227 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133223 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133219 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133217 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133216 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133161 |  | 11/08/2026 | ID 0 | - |
+| 0 | 133147 |  | 11/08/2026 | ID 0 | - |
+| 0 | 133129 |  | 10/08/2026 | ID 0 | - |
+| 0 | 133104 |  | 07/08/2026 | ID 0 | - |
+| 0 | 133097 |  | 07/08/2026 | ID 0 | - |
+| 0 | 133095 |  | 07/08/2026 | ID 0 | - |
+| 0 | 133093 |  | 07/08/2026 | ID 0 | - |
+| 0 | 133067 |  | 06/08/2026 | ID 0 | - |
+| 0 | 133066 |  | 06/08/2026 | ID 0 | - |
+| 0 | 133056 |  | 06/08/2026 | ID 0 | - |
+| 0 | 133053 |  | 06/08/2026 | ID 0 | - |
+| 0 | 133050 |  | 06/08/2026 | ID 0 | - |
+| 0 | 133048 |  | 06/08/2026 | ID 0 | - |
+| 0 | 133047 |  | 06/08/2026 | ID 0 | - |
+| 0 | 133046 |  | 06/08/2026 | ID 0 | - |
+| 0 | 133045 |  | 06/08/2026 | ID 0 | - |
+| 0 | 133042 |  | 06/08/2026 | ID 0 | - |
+| 0 | 133018 |  | 05/08/2026 | ID 0 | - |
+| 0 | 133008 |  | 04/08/2026 | ID 0 | - |
+| 0 | 132992 |  | 04/08/2026 | ID 0 | - |
+| 0 | 132980 |  | 04/08/2026 | ID 0 | - |
+| 0 | 132973 |  | 04/08/2026 | ID 0 | - |
+| 103781 | 132969 |  | 03/08/2026 | Retorno de Teste | Ajustar a configura��o de acesso ao fornecedor BrightData e realizar valida��es  |
+| 0 | 132946 |  | 03/08/2026 | ID 0 | - |
+| 0 | 132940 |  | 03/08/2026 | ID 0 | - |
+| 0 | 132938 |  | 03/08/2026 | ID 0 | - |
+| 0 | 132937 |  | 03/08/2026 | ID 0 | - |
+| 0 | 132936 |  | 03/08/2026 | ID 0 | - |
+| 0 | 132929 |  | 03/08/2026 | ID 0 | - |
+| 0 | 132915 |  | 31/07/2026 | ID 0 | - |
+| 0 | 132914 |  | 31/07/2026 | ID 0 | - |
+| 0 | 132913 |  | 31/07/2026 | ID 0 | - |
+| 0 | 132912 |  | 31/07/2026 | ID 0 | - |
+| 0 | 132871 |  | 29/07/2026 | ID 0 | - |
+| 0 | 132857 |  | 29/07/2026 | ID 0 | - |
+| 0 | 132856 |  | 29/07/2026 | ID 0 | - |
+| 0 | 132830 |  | 28/07/2026 | ID 0 | - |
+| 0 | 132788 |  | 28/07/2026 | ID 0 | - |
+| 0 | 132760 |  | 27/07/2026 | ID 0 | - |
+| 0 | 132756 |  | 27/07/2026 | ID 0 | - |
+| 103369 | 132755 |  | 27/07/2026 | Retorno de Teste | Liberar tempo gasto nos testes das SAIs de IA. |
+| 0 | 132753 |  | 27/07/2026 | ID 0 | - |
+| 0 | 132747 |  | 27/07/2026 | ID 0 | - |
+| 0 | 132736 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132735 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132734 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132733 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132732 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132731 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132730 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132729 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132728 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132727 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132726 |  | 25/07/2026 | ID 0 | - |
+| 0 | 132716 |  | 24/07/2026 | ID 0 | - |
+| 103339 | 132712 |  | 24/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar um estudo para cria��o de um EndPoint para recebimento das notas no BOX |
+| 0 | 132707 |  | 24/07/2026 | ID 0 | - |
+| 0 | 132706 |  | 24/07/2026 | ID 0 | - |
+| 0 | 132705 |  | 24/07/2026 | ID 0 | - |
+| 0 | 132704 |  | 24/07/2026 | ID 0 | - |
+| 0 | 132703 |  | 24/07/2026 | ID 0 | - |
+| 0 | 132684 |  | 23/07/2026 | ID 0 | - |
+| 0 | 132670 |  | 23/07/2026 | ID 0 | - |
+| 104933 | 132669 |  | 23/07/2026 | Retorno de Teste | ES-Alterar a importa��o via SEFAZ ES conforme as mudan�as do site para o Dom�nio |
+| 103780 | 132665 |  | 23/07/2026 | Retorno de Teste | Criar identificador de linhas para alguns registros do SPED ECF. |
+| 103286 | 132646 |  | 22/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimiza��o da leitura de arquivos XML na Importa��o. |
+| 105606 | 132643 | 10.6A-12 | 22/07/2026 | Respondido Gerente de Produto | Criar estrutura DRE conforme NBC TG 51 (IFRS 18).      |
+| 103592 | 132641 |  | 22/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a baixa de pagamento de impostos pelo Importador referentes aos imposto |
+| 103591 | 132640 |  | 22/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a baixa de pagamento de impostos feitos pelo "Conta Azul" referente aos |
+| 0 | 132634 |  | 22/07/2026 | ID 0 | - |
+| 0 | 132587 |  | 21/07/2026 | ID 0 | - |
+| 0 | 132586 |  | 21/07/2026 | ID 0 | - |
+| 0 | 132567 |  | 21/07/2026 | ID 0 | - |
+| 0 | 132520 |  | 20/07/2026 | ID 0 | - |
+| 103788 | 132517 |  | 20/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Incluir no comparativo de regimes tribut�rios do 'Planejamento Tribut�rio' o c�l |
+| 0 | 132515 |  | 20/07/2026 | ID 0 | - |
+| 0 | 132511 |  | 20/07/2026 | ID 0 | - |
+| 0 | 132498 |  | 17/07/2026 | ID 0 | - |
+| 104145 | 132495 |  | 17/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a tradu��o de relat�rios cont�beis e convers�o de moedas utilizando IA. |
+| 0 | 132486 |  | 17/07/2026 | ID 0 | - |
+| 0 | 132485 |  | 17/07/2026 | ID 0 | - |
+| 0 | 132448 |  | 16/07/2026 | ID 0 | - |
+| 0 | 132404 |  | 15/07/2026 | ID 0 | - |
+| 0 | 132398 |  | 15/07/2026 | ID 0 | - |
 | 0 | 132390 |  | 14/07/2026 | ID 0 | - |
 | 0 | 132389 |  | 14/07/2026 | ID 0 | - |
 | 0 | 132388 |  | 14/07/2026 | ID 0 | - |
 | 0 | 132383 |  | 14/07/2026 | ID 0 | - |
-| 103074 | 132374 |  | 14/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Inibir a importação de grandes lotes de arquivos de notas descompactadas para im |
-| 0 | 132372 |  | 14/07/2026 | ID 0 | - |
-| 0 | 132371 |  | 14/07/2026 | ID 0 | - |
 | 0 | 132353 |  | 13/07/2026 | ID 0 | - |
-| 103045 | 132347 |  | 13/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Testar a importação do cadastro de fornecedores com a criação do campo "Data Nas |
 | 0 | 132336 |  | 13/07/2026 | ID 0 | - |
 | 0 | 132331 |  | 13/07/2026 | ID 0 | - |
-| 0 | 132323 |  | 10/07/2026 | ID 0 | - |
-| 0 | 132311 |  | 10/07/2026 | ID 0 | - |
-| 0 | 132307 |  | 10/07/2026 | ID 0 | - |
 | 0 | 132305 |  | 10/07/2026 | ID 0 | - |
 | 0 | 132294 |  | 09/07/2026 | ID 0 | - |
-| 0 | 132293 |  | 09/07/2026 | ID 0 | - |
-| 0 | 132292 |  | 09/07/2026 | ID 0 | - |
-| 0 | 132291 |  | 09/07/2026 | ID 0 | - |
+| 104432 | 132292 |  | 09/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar barra de progress�o na atualiza��o do Busca NF-e Cliente |
 | 0 | 132286 |  | 09/07/2026 | ID 0 | - |
-| 0 | 132266 |  | 08/07/2026 | ID 0 | - |
-| 0 | 132262 |  | 08/07/2026 | ID 0 | - |
-| 0 | 132256 |  | 08/07/2026 | ID 0 | - |
-| 0 | 132241 |  | 08/07/2026 | ID 0 | - |
+| 104398 | 132262 | 10.6A-12 | 08/07/2026 | Respondido Gerente de Produto | Demonstrar o status completo do consentimento ao contador |
+| 102987 | 132256 |  | 08/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | MG- Otimizar as DW's 'ds_sped_blocoC_regC197_MG e 'ds_sped_bloco0_reg0175' na ge |
 | 0 | 132234 |  | 07/07/2026 | ID 0 | - |
 | 0 | 132233 |  | 07/07/2026 | ID 0 | - |
-| 102957 | 132224 |  | 07/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Receber a alteração do Cadastro de empresas para os novos regimes tributários im |
 | 0 | 132217 |  | 07/07/2026 | ID 0 | - |
-| 102947 | 132209 | 10.6A-07 | 07/07/2026 | Respondido Gerente de Produto | Preparar o servidor do Busca NF-e para receber os arquivos compactados. |
 | 0 | 132197 |  | 07/07/2026 | ID 0 | - |
 | 0 | 132185 |  | 06/07/2026 | ID 0 | - |
-| 102924 | 132180 | 10.6A-07 | 06/07/2026 | Respondido Gerente de Produto | Corrigir as novas pendências "Medium" e "High" apresentadas pelo SNYK no servido |
 | 0 | 132172 |  | 06/07/2026 | ID 0 | - |
 | 0 | 132167 |  | 06/07/2026 | ID 0 | - |
 | 0 | 132165 |  | 06/07/2026 | ID 0 | - |
 | 0 | 132162 |  | 06/07/2026 | ID 0 | - |
+| 0 | 132153 |  | 03/07/2026 | ID 0 | - |
 | 0 | 132151 |  | 03/07/2026 | ID 0 | - |
-| 0 | 132149 |  | 03/07/2026 | ID 0 | - |
 | 0 | 132148 |  | 03/07/2026 | ID 0 | - |
-| 0 | 132147 |  | 03/07/2026 | ID 0 | - |
-| 0 | 132135 |  | 02/07/2026 | ID 0 | - |
-| 0 | 132134 |  | 02/07/2026 | ID 0 | - |
-| 0 | 132133 |  | 02/07/2026 | ID 0 | - |
-| 0 | 132130 |  | 02/07/2026 | ID 0 | - |
 | 0 | 132124 |  | 02/07/2026 | ID 0 | - |
 | 0 | 132108 |  | 01/07/2026 | ID 0 | - |
-| 102845 | 132103 |  | 01/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | [Regression test] Analisar o impacto no módulo API Escrita da remoção de conexõe |
-| 0 | 132102 |  | 01/07/2026 | ID 0 | - |
-| 0 | 132079 |  | 01/07/2026 | ID 0 | - |
-| 0 | 132072 |  | 01/07/2026 | ID 0 | - |
+| 102858 | 132072 |  | 01/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Automatizar suspens�o de consultas de pend�ncias da EFD REINF para registros ant |
 | 0 | 132067 |  | 01/07/2026 | ID 0 | - |
-| 0 | 132061 |  | 30/06/2026 | ID 0 | - |
-| 102812 | 132055 |  | 30/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar API para realizar a comunicação entre a RFB e Contábil referente a apuraçã |
+| 105537 | 132061 |  | 30/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Considerar as notas importadas nas pend�ncias da tela "Painel de Processamento - |
+| 102812 | 132055 |  | 30/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar API para realizar a comunica��o entre a RFB e Cont�bil referente a apura�� |
 | 0 | 132051 |  | 30/06/2026 | ID 0 | - |
 | 0 | 132048 |  | 30/06/2026 | ID 0 | - |
-| 0 | 132041 |  | 30/06/2026 | ID 0 | - |
-| 102788 | 132039 | 10.6A-07 | 30/06/2026 | Aguardando Resposta do Desenvolvimento | Realizar os testes de fluxo completo da API quando as notas foram recebidas pelo |
-| 0 | 132036 |  | 30/06/2026 | ID 0 | - |
-| 0 | 132034 |  | 30/06/2026 | ID 0 | - |
-| 0 | 132014 |  | 29/06/2026 | ID 0 | - |
-| 0 | 132012 |  | 29/06/2026 | ID 0 | - |
+| 103061 | 132034 |  | 30/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimizar a navega��o para a guia Estoque do movimento de notas de entrada e sa�d |
+| 103731 | 132014 |  | 29/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a importa��o dos impostos IBS Importa��o e CBS Importa��o conforme a re |
+| 103730 | 132012 |  | 29/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a baixa de pagamento de impostos pelo Importador referente aos impostos |
 | 0 | 132006 |  | 29/06/2026 | ID 0 | - |
 | 0 | 132003 |  | 29/06/2026 | ID 0 | - |
-| 102752 | 131993 | 10.6A-07 | 26/06/2026 | Respondido Gerente de Produto | Registrar os tempos atuados nas pesquisas de inovações com IA. |
-| 102751 | 131992 | 10.6A-07 | 26/06/2026 | Respondido Gerente de Produto | Criação de casos de testes para a automação e registro de tempos com atividades  |
-| 0 | 131937 |  | 24/06/2026 | ID 0 | - |
-| 0 | 131931 |  | 24/06/2026 | ID 0 | - |
+| 103729 | 132001 |  | 29/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a baixa de pagamento de impostos feitos pelo Conta Azul referente aos i |
+| 102753 | 131954 |  | 25/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimizar a consulta da query no processo do Regerar Lan�amentos Cont�beis. |
+| 0 | 131946 |  | 25/06/2026 | ID 0 | - |
+| 0 | 131945 |  | 25/06/2026 | ID 0 | - |
+| 102718 | 131931 |  | 24/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | RJ- Otimizar a 'ds_sped_blocoC_regC100_130_175_RJ' na gera��o do SPED Fiscal.    |
 | 0 | 131929 |  | 24/06/2026 | ID 0 | - |
-| 0 | 131927 |  | 24/06/2026 | ID 0 | - |
 | 0 | 131912 |  | 24/06/2026 | ID 0 | - |
 | 0 | 131910 |  | 24/06/2026 | ID 0 | - |
-| 102688 | 131908 |  | 24/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Refatorar a forma de gerar os registros D750 e D760 no SPED Fiscal  |
 | 0 | 131906 |  | 24/06/2026 | ID 0 | - |
 | 0 | 131881 |  | 23/06/2026 | ID 0 | - |
 | 0 | 131876 |  | 23/06/2026 | ID 0 | - |
-| 0 | 131875 |  | 23/06/2026 | ID 0 | - |
+| 103825 | 131875 |  | 23/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Incluir nos relat�rios Balancete, Raz�o, Balan�o e DRE na op��o 'Emitir com plan |
 | 0 | 131866 |  | 23/06/2026 | ID 0 | - |
-| 102642 | 131856 | 10.6A-07 | 23/06/2026 | Respondido Gerente de Produto | Registrar os tempos atuados nas pesquisas de inova��es com IA na vers�o de Julho |
-| 0 | 131855 |  | 23/06/2026 | ID 0 | - |
 | 0 | 131834 |  | 22/06/2026 | ID 0 | - |
-| 102620 | 131831 | 10.6A-07 | 22/06/2026 | Respondido Gerente de Produto | Cria��o de casos de testes para a automa��o e registro de tempos com atividades  |
 | 0 | 131785 |  | 19/06/2026 | ID 0 | - |
-| 102576 | 131784 | 10.6A-07 | 19/06/2026 | Respondido Gerente de Produto | Liberar tempo gasto nos testes das SAIs de IA. |
-| 0 | 131779 |  | 19/06/2026 | ID 0 | - |
-| 102578 | 131763 |  | 18/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar no processo de importa��o a valida��o e mensagem, quando realizar im |
+| 103928 | 131779 | 10.6A-12 | 19/06/2026 | Respondido Gerente de Produto | Realizar a importa��o dos impostos IBS e CBS conforme a reforma tribut�ria a par |
 | 0 | 131751 |  | 18/06/2026 | ID 0 | - |
 | 102571 | 131750 |  | 18/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Refatorar o Demonstrativo do imposto 9-SUBTRI |
-| 0 | 131748 |  | 18/06/2026 | ID 0 | - |
 | 0 | 131733 |  | 18/06/2026 | ID 0 | - |
-| 102532 | 131730 | 10.6A-07 | 17/06/2026 | Respondido Gerente de Produto | Testar o envio de contas cont�beis para o Conta Azul. |
 | 0 | 131729 |  | 17/06/2026 | ID 0 | - |
-| 0 | 131711 |  | 17/06/2026 | ID 0 | - |
 | 0 | 131710 |  | 17/06/2026 | ID 0 | - |
 | 0 | 131702 |  | 17/06/2026 | ID 0 | - |
 | 0 | 131701 |  | 17/06/2026 | ID 0 | - |
 | 0 | 131699 |  | 17/06/2026 | ID 0 | - |
 | 0 | 131691 |  | 16/06/2026 | ID 0 | - |
-| 102577 | 131679 | 10.6A-07 | 16/06/2026 | Respondido Gerente de Produto | Realizar testes no processo Exporta/Importa ap�s altera��o de comportamento que  |
 | 0 | 131675 |  | 16/06/2026 | ID 0 | - |
-| 0 | 131665 |  | 15/06/2026 | ID 0 | - |
+| 0 | 131671 |  | 16/06/2026 | ID 0 | - |
+| 103773 | 131667 |  | 16/06/2026 | Retorno de Teste | Est� sendo gerado o valor incorreto na linha "Receita Bruta do m�s (Regime de Ca |
 | 0 | 131650 |  | 15/06/2026 | ID 0 | - |
 | 0 | 131647 |  | 15/06/2026 | ID 0 | - |
 | 0 | 131644 |  | 15/06/2026 | ID 0 | - |
 | 0 | 131643 |  | 15/06/2026 | ID 0 | - |
 | 0 | 131624 |  | 12/06/2026 | ID 0 | - |
 | 0 | 131623 |  | 12/06/2026 | ID 0 | - |
-| 102443 | 131610 |  | 12/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Gerar log di�rios referente ao Keep Alive de forma que sejam mantidos os �ltimos |
 | 0 | 131609 |  | 12/06/2026 | ID 0 | - |
-| 102442 | 131608 | 10.6A-07 | 12/06/2026 | Respondido Gerente de Produto | Realizar testes no processo das Rotinas autom�ticas no ambiente Dom�nio Web devi |
 | 0 | 131597 |  | 12/06/2026 | ID 0 | - |
-| 102430 | 131595 | 10.6A-07 | 12/06/2026 | Respondido Gerente de Produto | Realizar testes no processo do Utilit�rios/Regerar Lan�amentos Cont�beis. |
-| 102420 | 131584 | 10.6A-07 | 11/06/2026 | Respondido Gerente de Produto | Realizar testes no processo das Rotinas autom�ticas no ambiente Dom�nio Web devi |
-| 102456 | 131580 |  | 11/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Importar as Informa��es de Pagamento das NF-e e NFC-e. |
-| 102485 | 131577 |  | 11/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a importa��o dos dados de cr�dito presumido para nota fiscal com IBS e  |
-| 102407 | 131572 | 10.6A-07 | 11/06/2026 | Respondido Gerente de Produto | Realizar testes no processo Exporta/Importa ap�s altera��o de comportamento que  |
 | 0 | 131570 |  | 11/06/2026 | ID 0 | - |
 | 0 | 131569 |  | 11/06/2026 | ID 0 | - |
 | 0 | 131564 |  | 11/06/2026 | ID 0 | - |
 | 0 | 131562 |  | 11/06/2026 | ID 0 | - |
 | 0 | 131561 |  | 11/06/2026 | ID 0 | - |
-| 102450 | 131559 |  | 11/06/2026 | Retorno de Teste | Liberar tabelas de informa��es de pagamentos de notas de entradas e sa�das - Ino |
 | 102385 | 131533 |  | 10/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | [TECH] Realizar testes funcionais do sistema Dom�nio em uma FARM do Dom�nio WEB  |
-| 102381 | 131530 |  | 10/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | [TECH] Realizar testes funcionais do sistema Dom�nio em uma FARM do Dom�nio WEB  |
-| 102380 | 131528 |  | 10/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | [TECH] Realizar testes funcionais do sistema Dom�nio em uma FARM do Dom�nio WEB  |
-| 102379 | 131527 |  | 10/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | [TECH] Realizar testes funcionais do sistema Dom�nio em uma FARM do Dom�nio WEB  |
-| 102410 | 131526 | 10.6A-07 | 10/06/2026 | Respondido Gerente de Produto | Realizar testes nas Rotinas autom�ticas devido a cria��o da rotina automatizada  |
-| 102395 | 131516 |  | 10/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Alterar a forma como os lan�amentos cont�beis do Conta Azul s�o recebidos pela C |
-| 0 | 131482 |  | 09/06/2026 | ID 0 | - |
-| 102429 | 131460 |  | 08/06/2026 | Retorno de Teste | Otimizar a emiss�o do Raz�o com a op��o "Emitir com plano referencial". |
 | 0 | 131439 |  | 08/06/2026 | ID 0 | - |
 | 0 | 131430 |  | 08/06/2026 | ID 0 | - |
 | 0 | 131428 |  | 08/06/2026 | ID 0 | - |
-| 102329 | 131385 | 10.6A-07 | 05/06/2026 | Aguardando Resposta do Gerente de Testes | Alterar o sistema para atualizar acesso ao portal e-CAC, e adequar as mudan�as n |
 | 0 | 131374 |  | 03/06/2026 | ID 0 | - |
 | 0 | 131372 |  | 03/06/2026 | ID 0 | - |
 | 0 | 131371 |  | 03/06/2026 | ID 0 | - |
-| 102682 | 131364 |  | 03/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Alterar o comportamento da tela "Documentos Fiscais Armazenados na API" para bus |
-| 102459 | 131297 |  | 02/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | N�o permitir que o mesmo usu�rio na mesma empresa realize apura��o de impostos e |
-| 102159 | 131291 |  | 02/06/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a reconex�o do agente do Web Service SEFAZ quando houve desconex�o do a |
 | 0 | 131264 |  | 01/06/2026 | ID 0 | - |
 | 0 | 131262 |  | 01/06/2026 | ID 0 | - |
 | 0 | 131248 |  | 01/06/2026 | ID 0 | - |
@@ -151,62 +497,45 @@
 | 0 | 131210 |  | 28/05/2026 | ID 0 | - |
 | 0 | 131208 |  | 28/05/2026 | ID 0 | - |
 | 0 | 131199 |  | 28/05/2026 | ID 0 | - |
-| 0 | 131198 |  | 28/05/2026 | ID 0 | - |
-| 102044 | 131166 |  | 27/05/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | MG- Otimizar as DW's 'ds_sped_blocoC_regC190_s_MG' e 'ds_sped_blocoE_regE510' na |
 | 0 | 131164 |  | 27/05/2026 | ID 0 | - |
 | 0 | 131159 |  | 27/05/2026 | ID 0 | - |
-| 0 | 131147 |  | 26/05/2026 | ID 0 | - |
-| 102080 | 131127 | 10.6A-07 | 26/05/2026 | Respondido Gerente de Produto | Permitir a emiss�o do encargo "Adicional ao SENAI" na guia da DCTFWeb parcial co |
 | 0 | 131124 |  | 26/05/2026 | ID 0 | - |
 | 0 | 131113 |  | 26/05/2026 | ID 0 | - |
 | 0 | 131111 |  | 26/05/2026 | ID 0 | - |
-| 0 | 131106 |  | 26/05/2026 | ID 0 | - |
 | 0 | 131090 |  | 25/05/2026 | ID 0 | - |
 | 0 | 131084 |  | 25/05/2026 | ID 0 | - |
 | 0 | 131080 |  | 25/05/2026 | ID 0 | - |
 | 0 | 131077 |  | 25/05/2026 | ID 0 | - |
 | 0 | 131076 |  | 25/05/2026 | ID 0 | - |
 | 0 | 131075 |  | 25/05/2026 | ID 0 | - |
-| 102387 | 131062 | 10.6A-07 | 25/05/2026 | Respondido Gerente de Produto | Otimizar a importa��o do registro Y570 do informativo SPED ECF. |
 | 0 | 131051 |  | 25/05/2026 | ID 0 | - |
 | 0 | 131048 |  | 25/05/2026 | ID 0 | - |
-| 101945 | 131013 |  | 22/05/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimizar a gera��o dos arquivos de confer�ncia R4010 e R4020 da EFD REINF. |
 | 0 | 131004 |  | 22/05/2026 | ID 0 | - |
 | 0 | 131003 |  | 22/05/2026 | ID 0 | - |
 | 0 | 130995 |  | 21/05/2026 | ID 0 | - |
-| 0 | 130983 |  | 21/05/2026 | ID 0 | - |
 | 102010 | 130974 |  | 21/05/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | SP- Otimizar as DW's 'ds_sped_blocoC_regC100_130_175_SP', 'ds_sped_blocoC_regC19 |
 | 0 | 130948 |  | 21/05/2026 | ID 0 | - |
 | 0 | 130944 |  | 20/05/2026 | ID 0 | - |
-| 0 | 130940 |  | 20/05/2026 | ID 0 | - |
-| 0 | 130878 |  | 19/05/2026 | ID 0 | - |
+| 103172 | 130878 |  | 19/05/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | TRIA - Implementar a gera��o de Dashboards Gerenciais baseados em IA a partir de |
 | 0 | 130868 |  | 19/05/2026 | ID 0 | - |
-| 101819 | 130839 |  | 18/05/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Limitar a quantidade de conex�es no banco de dados do usu�rio 'USUARIO_DIGITAL_B |
-| 0 | 130837 |  | 18/05/2026 | ID 0 | - |
-| 0 | 130835 |  | 18/05/2026 | ID 0 | - |
 | 0 | 130823 |  | 18/05/2026 | ID 0 | - |
 | 0 | 130822 |  | 18/05/2026 | ID 0 | - |
 | 0 | 130821 |  | 18/05/2026 | ID 0 | - |
-| 102559 | 130818 | 10.6A-07 | 18/05/2026 | Respondido Gerente de Produto | RJ-Atualizar a vig�ncia dos c�digos da tabela 5.2 Valores Declarat�rios do ICMS  |
-| 0 | 130810 |  | 15/05/2026 | ID 0 | - |
 | 0 | 130797 |  | 15/05/2026 | ID 0 | - |
 | 0 | 130778 |  | 14/05/2026 | ID 0 | - |
 | 0 | 130777 |  | 14/05/2026 | ID 0 | - |
 | 0 | 130775 |  | 14/05/2026 | ID 0 | - |
 | 101762 | 130769 |  | 14/05/2026 | Retorno de Teste | Contabilizar na importa��o de notas, como "Sint�tico por dia" ou "Sint�tico por  |
-| 101953 | 130755 |  | 13/05/2026 | Retorno de Teste | Otimizar a gera��o do relat�rio de Deprecia��o Societ�ria quando utilizada a op� |
 | 0 | 130743 |  | 13/05/2026 | ID 0 | - |
 | 0 | 130738 |  | 13/05/2026 | ID 0 | - |
 | 0 | 130737 |  | 13/05/2026 | ID 0 | - |
 | 0 | 130736 |  | 13/05/2026 | ID 0 | - |
 | 0 | 130715 |  | 12/05/2026 | ID 0 | - |
-| 101754 | 130691 | 10.6A-07 | 12/05/2026 | Respondido Gerente de Produto | Realizar compacta��o em zip no envio de notas do Busca NF-e Cliente para o Busca |
 | 0 | 130690 |  | 12/05/2026 | ID 0 | - |
 | 0 | 130689 |  | 12/05/2026 | ID 0 | - |
 | 0 | 130686 |  | 12/05/2026 | ID 0 | - |
 | 0 | 130682 |  | 12/05/2026 | ID 0 | - |
 | 0 | 130667 |  | 11/05/2026 | ID 0 | - |
-| 101730 | 130665 | 10.6A-07 | 11/05/2026 | Respondido Gerente de Produto | Realizar um estudo no sistema para que n�o ocorra o bloqueio na ctlancto na etap |
 | 0 | 130622 |  | 07/05/2026 | ID 0 | - |
 | 0 | 130618 |  | 07/05/2026 | ID 0 | - |
 | 0 | 130617 |  | 07/05/2026 | ID 0 | - |
@@ -215,13 +544,11 @@
 | 0 | 130603 |  | 06/05/2026 | ID 0 | - |
 | 0 | 130595 |  | 06/05/2026 | ID 0 | - |
 | 101571 | 130564 |  | 05/05/2026 | Retorno de Teste | Incluir os comandos SQL referente aos problemas de travamento no agente de comun |
-| 0 | 130555 |  | 04/05/2026 | ID 0 | - |
-| 102163 | 130547 |  | 04/05/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar campo para configurar contabiliza��o de valor de juros, multa e desconto n |
+| 103007 | 130555 |  | 04/05/2026 | Retorno de Teste | Automatizar a sele��o do plano referencial no Outros Dados do SPED Cont�bil com  |
 | 0 | 130541 |  | 04/05/2026 | ID 0 | - |
 | 0 | 130533 |  | 04/05/2026 | ID 0 | - |
 | 0 | 130528 |  | 04/05/2026 | ID 0 | - |
 | 0 | 130524 |  | 04/05/2026 | ID 0 | - |
-| 0 | 130506 |  | 30/04/2026 | ID 0 | - |
 | 0 | 130498 |  | 30/04/2026 | ID 0 | - |
 | 0 | 130495 |  | 30/04/2026 | ID 0 | - |
 | 0 | 130493 |  | 29/04/2026 | ID 0 | - |
@@ -231,30 +558,23 @@
 | 0 | 130487 |  | 29/04/2026 | ID 0 | - |
 | 0 | 130486 |  | 29/04/2026 | ID 0 | - |
 | 0 | 130485 |  | 29/04/2026 | ID 0 | - |
-| 101521 | 130484 | PacotesIA | 29/04/2026 | Respondido Gerente de Produto | Utilizar a Intelig�ncia Artificial (IA) para emitir um relat�rio gerencial no si |
 | 0 | 130482 |  | 29/04/2026 | ID 0 | - |
-| 101761 | 130469 |  | 29/04/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar op��es nos par�metros para contabilizar como "Sint�tico por dia" ou "Sint� |
+| 101761 | 130469 |  | 29/04/2026 | Retorno de Teste | Criar op��es nos par�metros para contabilizar como "Sint�tico por dia" ou "Sint� |
 | 0 | 130468 |  | 29/04/2026 | ID 0 | - |
 | 0 | 130466 |  | 29/04/2026 | ID 0 | - |
-| 101974 | 130446 | 10.6A-07 | 28/04/2026 | Respondido Gerente de Produto | Realizar a replica��o das configura��es de importa��o do ABRASF e rotinas autom� |
 | 0 | 130431 |  | 28/04/2026 | ID 0 | - |
 | 0 | 130419 |  | 27/04/2026 | ID 0 | - |
 | 0 | 130416 |  | 27/04/2026 | ID 0 | - |
 | 0 | 130390 |  | 27/04/2026 | ID 0 | - |
 | 0 | 130377 |  | 24/04/2026 | ID 0 | - |
-| 101416 | 130365 | PacotesIA | 24/04/2026 | Respondido Coordenador de Testes DEMO | Realizar testes na ferramenta de IA para an�lise de relat�rios dentro do Cont�bi |
-| 101433 | 130364 | 10.6A-07 | 24/04/2026 | Respondido Gerente de Produto | Realizar testes na replica��o/importa��o de dados de outra empresa devido altera |
+| 101433 | 130364 |  | 24/04/2026 | Retorno de Teste | Realizar testes na replica��o/importa��o de dados de outra empresa devido altera |
 | 0 | 130333 |  | 24/04/2026 | ID 0 | - |
 | 0 | 130330 |  | 24/04/2026 | ID 0 | - |
 | 0 | 130329 |  | 24/04/2026 | ID 0 | - |
 | 0 | 130325 |  | 23/04/2026 | ID 0 | - |
-| 101381 | 130316 | PacotesIA | 23/04/2026 | Respondido Gerente de Testes | Utilizar IA para realizar v�nculos entre plano referencial e contas cont�beis. |
 | 0 | 130290 |  | 22/04/2026 | ID 0 | - |
-| 0 | 130289 |  | 22/04/2026 | ID 0 | - |
-| 102204 | 130284 | 10.6A-07 | 22/04/2026 | Respondido Gerente de Produto | Validar os pontos de integra��o e demais impactos com a Folha de Pagamento, cons |
 | 0 | 130283 |  | 22/04/2026 | ID 0 | - |
 | 0 | 130282 |  | 22/04/2026 | ID 0 | - |
-| 102262 | 130277 | 10.6A-07 | 22/04/2026 | Respondido Gerente de Produto | Realizar testes explorat�rios quanto a inclus�o do menu "Empresa Centralizadora" |
 | 0 | 130261 |  | 22/04/2026 | ID 0 | - |
 | 0 | 130229 |  | 20/04/2026 | ID 0 | - |
 | 0 | 130227 |  | 20/04/2026 | ID 0 | - |
@@ -262,11 +582,9 @@
 | 0 | 130220 |  | 20/04/2026 | ID 0 | - |
 | 0 | 130218 |  | 20/04/2026 | ID 0 | - |
 | 0 | 130192 |  | 17/04/2026 | ID 0 | - |
-| 102127 | 130157 | 10.6A-07 | 16/04/2026 | Respondido Gerente de Produto | RJ-Considerar a al�quota das defini��es do imposto 154-FOT do acumulador para im |
 | 102165 | 130153 |  | 16/04/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar relat�rios detalhando a apura��o assistida. |
 | 0 | 130148 |  | 16/04/2026 | ID 0 | - |
-| 102697 | 130146 |  | 16/04/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Demonstrar no Relat�rio Al�quota Efetiva do Per�odo Seguinte Simples Nacional o  |
-| 0 | 130102 |  | 15/04/2026 | ID 0 | - |
+| 102697 | 130146 |  | 16/04/2026 | Retorno de Teste | Demonstrar no Relat�rio Al�quota Efetiva do Per�odo Seguinte Simples Nacional o  |
 | 0 | 130090 |  | 14/04/2026 | ID 0 | - |
 | 101282 | 130077 |  | 14/04/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Efetuar baixa de impostos em atraso e/ou com pagamento parcial existente |
 | 101281 | 130076 |  | 14/04/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Efetuar baixa de impostos atrav�s da description |
@@ -275,34 +593,27 @@
 | 101144 | 129997 |  | 10/04/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Adequar o sistema para contabiliza��o de estorno de Pagamento de Contas da Conta |
 | 101143 | 129996 |  | 10/04/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Adequar o sistema para contabiliza��o de estorno de Pix da Conta PJ no Dom�nio C |
 | 0 | 129993 |  | 10/04/2026 | ID 0 | - |
-| 101320 | 129969 |  | 09/04/2026 | Retorno de Teste | Reimplementar o relat�rio Controle de Incentivos Fiscais. |
 | 0 | 129953 |  | 09/04/2026 | ID 0 | - |
 | 0 | 129950 |  | 09/04/2026 | ID 0 | - |
 | 0 | 129949 |  | 09/04/2026 | ID 0 | - |
 | 0 | 129948 |  | 09/04/2026 | ID 0 | - |
-| 101578 | 129935 | 10.6A-07 | 08/04/2026 | Respondido Gerente de Produto | Realizar estudo para adequar o sistema ao processamento de grande volume de nota |
 | 0 | 129928 |  | 08/04/2026 | ID 0 | - |
 | 0 | 129915 |  | 08/04/2026 | ID 0 | - |
 | 0 | 129913 |  | 08/04/2026 | ID 0 | - |
-| 0 | 129886 |  | 07/04/2026 | ID 0 | - |
 | 0 | 129880 |  | 07/04/2026 | ID 0 | - |
-| 0 | 129876 |  | 07/04/2026 | ID 0 | - |
+| 104917 | 129876 | 10.6A-12 | 07/04/2026 | Respondido Gerente de Produto | Atualizar os meios de pagamento conforme Informe T�cnico 2024.002 - v.1.11 das i |
 | 0 | 129871 |  | 07/04/2026 | ID 0 | - |
 | 0 | 129863 |  | 06/04/2026 | ID 0 | - |
 | 0 | 129798 |  | 01/04/2026 | ID 0 | - |
 | 0 | 129797 |  | 01/04/2026 | ID 0 | - |
-| 101645 | 129795 | 10.6A-07 | 01/04/2026 | Respondido Gerente de Produto | Realizar testes nos m�dulos Lalur e Atualizar, devido a atualiza��o do acesso ao |
-| 101307 | 129788 |  | 01/04/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a importa��o do campo "Entrega" no lan�amento de nota fiscal de sa�da. |
 | 0 | 129724 |  | 31/03/2026 | ID 0 | - |
 | 101276 | 129723 |  | 31/03/2026 | Retorno de Teste | Implementar a gera��o do relat�rio de precifica��o de produtos e servi�os para a |
-| 101277 | 129722 |  | 31/03/2026 | Retorno de Teste | Implementar a gera��o do relat�rio de precifica��o de produtos e servi�os para a |
 | 0 | 129720 |  | 31/03/2026 | ID 0 | - |
 | 0 | 129719 |  | 31/03/2026 | ID 0 | - |
 | 0 | 129717 |  | 31/03/2026 | ID 0 | - |
 | 0 | 129712 |  | 31/03/2026 | ID 0 | - |
 | 0 | 129711 |  | 31/03/2026 | ID 0 | - |
 | 0 | 129708 |  | 31/03/2026 | ID 0 | - |
-| 0 | 129707 |  | 31/03/2026 | ID 0 | - |
 | 0 | 129706 |  | 31/03/2026 | ID 0 | - |
 | 0 | 129700 |  | 31/03/2026 | ID 0 | - |
 | 0 | 129699 |  | 31/03/2026 | ID 0 | - |
@@ -310,11 +621,9 @@
 | 0 | 129659 |  | 30/03/2026 | ID 0 | - |
 | 0 | 129656 |  | 30/03/2026 | ID 0 | - |
 | 0 | 129641 |  | 30/03/2026 | ID 0 | - |
-| 101311 | 129630 |  | 30/03/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a importa��o dos campos "Finalidade" e "Tipo de nota" da Nota de D�bito |
+| 101311 | 129630 | 10.6A-12 | 30/03/2026 | Respondido Gerente de Produto | Realizar a importa��o dos campos "Finalidade" e "Tipo de nota" da Nota de D�bito |
 | 0 | 129546 |  | 26/03/2026 | ID 0 | - |
-| 100825 | 129536 |  | 25/03/2026 | Retorno de Teste | Realizar estudos e avaliar arquitetura para implementa��o da nova tabela de sald |
 | 0 | 129518 |  | 25/03/2026 | ID 0 | - |
-| 102568 | 129517 | 10.6A-07 | 25/03/2026 | Respondido Gerente de Produto | Adequar o sistema para considerar a nova op��o de empresa centralizadora na gera |
 | 100815 | 129516 |  | 25/03/2026 | Retorno de Teste | Registrar no banco de dados o tempo de gera��o do Di�rio, Raz�o e Zeramento para |
 | 0 | 129515 |  | 25/03/2026 | ID 0 | - |
 | 0 | 129509 |  | 25/03/2026 | ID 0 | - |
@@ -329,8 +638,7 @@
 | 100746 | 129351 |  | 20/03/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar SQL para rodar no DW para buscar dados para defini��o de SAI de IA. |
 | 0 | 129342 |  | 20/03/2026 | ID 0 | - |
 | 0 | 129341 |  | 20/03/2026 | ID 0 | - |
-| 0 | 129328 |  | 20/03/2026 | ID 0 | - |
-| 100904 | 129302 |  | 19/03/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimizar a apura��o do imposto 69-ST-TRANS por nota. |
+| 103141 | 129328 | APerformance Es | 20/03/2026 | Respondido Gerente de Produto | Realizar estudos para otimizar a importa��o de notas por API quando possuir gran |
 | 0 | 129289 |  | 19/03/2026 | ID 0 | - |
 | 0 | 129287 |  | 19/03/2026 | ID 0 | - |
 | 0 | 129284 |  | 19/03/2026 | ID 0 | - |
@@ -358,12 +666,10 @@
 | 0 | 129020 |  | 11/03/2026 | ID 0 | - |
 | 0 | 129017 |  | 11/03/2026 | ID 0 | - |
 | 0 | 129016 |  | 11/03/2026 | ID 0 | - |
-| 100472 | 128992 |  | 11/03/2026 | Retorno de Teste | Realizar testes no 'Extrator da DIRF' no m�dulo Escrita. |
 | 100454 | 128978 |  | 10/03/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar um levantamento do esfor�o para Integra��o com a Moldura Shell do novo  |
 | 0 | 128965 |  | 10/03/2026 | ID 0 | - |
 | 0 | 128964 |  | 10/03/2026 | ID 0 | - |
 | 0 | 128947 |  | 10/03/2026 | ID 0 | - |
-| 100422 | 128930 |  | 09/03/2026 | Retorno de Teste | Realizar um estudo e testes no agente de comunica��o referente ao consumo da nov |
 | 0 | 128923 |  | 09/03/2026 | ID 0 | - |
 | 0 | 128907 |  | 09/03/2026 | ID 0 | - |
 | 0 | 128905 |  | 09/03/2026 | ID 0 | - |
@@ -390,32 +696,25 @@
 | 0 | 128607 |  | 27/02/2026 | ID 0 | - |
 | 100182 | 128563 |  | 26/02/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a importa��o a importa��o de NF-e e NFC-e fora do servidor de sess�o no |
 | 0 | 128547 |  | 26/02/2026 | ID 0 | - |
-| 101669 | 128528 | 10.6A-07 | 25/02/2026 | Respondido Gerente de Produto | Adequar o sistema para considerar a nova op��o de empresa centralizadora no Util |
 | 0 | 128440 |  | 25/02/2026 | ID 0 | - |
-| 101002 | 128421 | APerformance Es | 24/02/2026 | Respondido Coordenador de Testes DEMO | Otimizar importa��o NFC-e Arquivo XML. |
 | 0 | 128404 |  | 24/02/2026 | ID 0 | - |
 | 0 | 128395 |  | 24/02/2026 | ID 0 | - |
 | 0 | 128394 |  | 24/02/2026 | ID 0 | - |
 | 0 | 128392 |  | 24/02/2026 | ID 0 | - |
 | 0 | 128391 |  | 24/02/2026 | ID 0 | - |
 | 0 | 128379 |  | 24/02/2026 | ID 0 | - |
-| 0 | 128371 |  | 24/02/2026 | ID 0 | - |
 | 0 | 128301 |  | 23/02/2026 | ID 0 | - |
-| 100139 | 128280 | 10.6A-07 | 20/02/2026 | Respondido Gerente de Produto | Implementar ferramenta para precifica��o de produtos e servi�os. |
 | 0 | 128264 |  | 20/02/2026 | ID 0 | - |
-| 102152 | 128244 | 10.6A-07 | 20/02/2026 | Respondido Gerente de Produto | SC-Alterar o sistema para importar informa��o para o campo "Motivo" da guia "Est |
 | 0 | 128203 |  | 19/02/2026 | ID 0 | - |
 | 0 | 128202 |  | 19/02/2026 | ID 0 | - |
-| 102149 | 128199 | 10.6A-07 | 19/02/2026 | Respondido Gerente de Produto | MG-Ajustar a importa��o das notas modelo 'Nota Fiscal de Fatura de Servi�os de C |
 | 0 | 128163 |  | 18/02/2026 | ID 0 | - |
 | 0 | 128140 |  | 18/02/2026 | ID 0 | - |
 | 0 | 128138 |  | 18/02/2026 | ID 0 | - |
 | 0 | 128125 |  | 18/02/2026 | ID 0 | - |
-| 100002 | 128123 |  | 18/02/2026 | Retorno de Teste | Alterar o tratamento para o retorno 500 nos envios para o Kolossus Auditor para  |
 | 0 | 128120 |  | 18/02/2026 | ID 0 | - |
 | 0 | 128107 |  | 16/02/2026 | ID 0 | - |
 | 100594 | 128049 |  | 16/02/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Desativar o m�dulo Escrita Fiscal do Onvio. |
-| 100147 | 128037 |  | 13/02/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Efetuar testes referente ao ExecutionGroup LancamentoIceberg |
+| 100147 | 128037 |  | 13/02/2026 | Retorno de Teste | Efetuar testes referente ao ExecutionGroup LancamentoIceberg |
 | 99916 | 128034 |  | 13/02/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Alterar a arquitetura do processo de execu��o das Rotinas Autom�ticas para opera |
 | 0 | 127984 |  | 13/02/2026 | ID 0 | - |
 | 0 | 127899 |  | 11/02/2026 | ID 0 | - |
@@ -443,7 +742,6 @@
 | 0 | 127497 |  | 03/02/2026 | ID 0 | - |
 | 0 | 127450 |  | 03/02/2026 | ID 0 | - |
 | 101828 | 127424 |  | 02/02/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar controle de observabilidade da API de consulta de NCM e NBS. |
-| 101227 | 127420 |  | 02/02/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar a API da apura��o assistida da CBS. |
 | 99654 | 127405 |  | 02/02/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar estudos a fim de minimizar crescimento dos arquivos tempor�rios de banc |
 | 0 | 127387 |  | 02/02/2026 | ID 0 | - |
 | 0 | 127380 |  | 02/02/2026 | ID 0 | - |
@@ -459,7 +757,7 @@
 | 0 | 127330 |  | 30/01/2026 | ID 0 | - |
 | 0 | 127297 |  | 30/01/2026 | ID 0 | - |
 | 0 | 127294 |  | 30/01/2026 | ID 0 | - |
-| 0 | 127264 |  | 29/01/2026 | ID 0 | - |
+| 103897 | 127264 |  | 29/01/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar o relat�rio Comparativo DFC. |
 | 0 | 127245 |  | 29/01/2026 | ID 0 | - |
 | 0 | 127229 |  | 29/01/2026 | ID 0 | - |
 | 0 | 127227 |  | 29/01/2026 | ID 0 | - |
@@ -478,7 +776,6 @@
 | 0 | 127013 |  | 26/01/2026 | ID 0 | - |
 | 0 | 126963 |  | 23/01/2026 | ID 0 | - |
 | 0 | 126950 |  | 23/01/2026 | ID 0 | - |
-| 0 | 126949 |  | 23/01/2026 | ID 0 | - |
 | 0 | 126944 |  | 23/01/2026 | ID 0 | - |
 | 0 | 126941 |  | 23/01/2026 | ID 0 | - |
 | 0 | 126896 |  | 22/01/2026 | ID 0 | - |
@@ -498,9 +795,8 @@
 | 0 | 126623 |  | 19/01/2026 | ID 0 | - |
 | 0 | 126620 |  | 19/01/2026 | ID 0 | - |
 | 0 | 126618 |  | 19/01/2026 | ID 0 | - |
-| 101634 | 126597 |  | 16/01/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimizar o c�lculo da Deprecia��o Societ�ria. |
-| 99627 | 126540 |  | 15/01/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Alterar o sistema para que as notas que estiverem no cat�logo sejam escrituradas |
-| 99232 | 126531 |  | 15/01/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar tabela de saldos das contas cont�beis para otimizar a emiss�o de relat�rio |
+| 99627 | 126540 | APerformance Es | 15/01/2026 | Aguardando Resposta do Gerente de Produto | Alterar o sistema para que as notas que estiverem no cat�logo sejam escrituradas |
+| 99232 | 126531 |  | 15/01/2026 | Retorno de Teste | Criar tabela de saldos das contas cont�beis para otimizar a emiss�o de relat�rio |
 | 0 | 126506 |  | 15/01/2026 | ID 0 | - |
 | 0 | 126505 |  | 15/01/2026 | ID 0 | - |
 | 0 | 126433 |  | 13/01/2026 | ID 0 | - |
@@ -516,20 +812,15 @@
 | 0 | 126298 |  | 09/01/2026 | ID 0 | - |
 | 0 | 126294 |  | 09/01/2026 | ID 0 | - |
 | 0 | 126256 |  | 08/01/2026 | ID 0 | - |
-| 0 | 126251 |  | 08/01/2026 | ID 0 | - |
+| 103952 | 126251 |  | 08/01/2026 | Retorno de Teste | Realizar a importa��o de NFCom atrav�s da API. |
 | 0 | 126250 |  | 08/01/2026 | ID 0 | - |
-| 99047 | 126236 |  | 08/01/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Liberar tempo de automa��o e estimativas vers�o 10.6A-12. |
-| 99046 | 126235 |  | 08/01/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Liberar tempo de automa��o e estimativas vers�o 10.6A-11. |
-| 99044 | 126234 |  | 08/01/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Liberar tempo de automa��o e estimativas vers�o 10.6A-10. |
-| 99043 | 126233 |  | 08/01/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Liberar tempo de automa��o e estimativas vers�o 10.6A-09. |
-| 99042 | 126232 |  | 08/01/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Liberar tempo de automa��o e estimativas vers�o 10.6A-08. |
-| 99041 | 126231 | 10.6A-07 | 08/01/2026 | Respondido Gerente de Produto | Liberar tempo de automa��o e estimativas vers�o 10.6A-07. |
-| 99086 | 126206 |  | 08/01/2026 | Retorno de Teste | Realizar a importa��o dos impostos IBS e CBS conforme a reforma tribut�ria atrav |
+| 99047 | 126236 | 10.6A-12 | 08/01/2026 | Respondido Gerente de Produto | Liberar tempo de automa��o e estimativas vers�o 10.6A-12. |
+| 99086 | 126206 | 10.6A-12 | 08/01/2026 | Respondido Gerente de Produto | Realizar a importa��o dos impostos IBS e CBS conforme a reforma tribut�ria atrav |
 | 0 | 126119 |  | 07/01/2026 | ID 0 | - |
 | 99324 | 126096 |  | 07/01/2026 | Retorno de Teste | Permitir a emiss�o do relat�rio extrator da DIRF por benefici�rio. |
 | 0 | 126067 |  | 05/01/2026 | ID 0 | - |
 | 0 | 126040 |  | 05/01/2026 | ID 0 | - |
-| 0 | 126025 |  | 02/01/2026 | ID 0 | - |
+| 103955 | 126025 |  | 02/01/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Permitir processar, validar e disponibilizar arquivos de NFCom ao Dom�nio Cont�b |
 | 0 | 125963 |  | 30/12/2025 | ID 0 | - |
 | 0 | 125959 |  | 30/12/2025 | ID 0 | - |
 | 98888 | 125949 |  | 30/12/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar testes conforme nova funcionalidade de gerenciamento de certificados di |
@@ -545,7 +836,6 @@
 | 0 | 125780 |  | 22/12/2025 | ID 0 | - |
 | 98772 | 125779 |  | 22/12/2025 | Retorno de Teste | Realizar estudo para rever a arquitetura do Conta Azul. |
 | 0 | 125669 |  | 19/12/2025 | ID 0 | - |
-| 100590 | 125652 |  | 18/12/2025 | Retorno de Teste | Permitir a importa��o dos impostos IBS e CBS para as notas de entrada e sa�da vi |
 | 98666 | 125642 |  | 18/12/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar um estudo para realizar a importa��o de NF-e e NFC-e fora do servidor d |
 | 98793 | 125639 |  | 18/12/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimizar as DWs 'dws_pis_cofins_nc_soma_debitos_dados_entradas' e 'dws_pis_cofin |
 | 0 | 125638 |  | 18/12/2025 | ID 0 | - |
@@ -583,8 +873,6 @@
 | 0 | 125122 |  | 05/12/2025 | ID 0 | - |
 | 0 | 125070 |  | 05/12/2025 | ID 0 | - |
 | 0 | 125066 |  | 05/12/2025 | ID 0 | - |
-| 98656 | 125063 |  | 05/12/2025 | Retorno de Teste | Realizar a baixa de pagamento de impostos pelo Importador referente ao Imposto S |
-| 98655 | 125062 |  | 05/12/2025 | Retorno de Teste | Realizar a baixa de pagamento de impostos feitos pelo Conta Azul referente ao Im |
 | 0 | 125015 |  | 03/12/2025 | ID 0 | - |
 | 0 | 125007 |  | 03/12/2025 | ID 0 | - |
 | 0 | 124984 |  | 02/12/2025 | ID 0 | - |
@@ -603,7 +891,6 @@
 | 0 | 124920 |  | 01/12/2025 | ID 0 | - |
 | 0 | 124872 |  | 01/12/2025 | ID 0 | - |
 | 0 | 124869 |  | 01/12/2025 | ID 0 | - |
-| 98302 | 124798 |  | 27/11/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | MG-Otimizar as DWs 'dw_mg_demonstrativo_credito_presumido_ret_dados_saidas' e 'd |
 | 0 | 124777 |  | 27/11/2025 | ID 0 | - |
 | 0 | 124746 |  | 26/11/2025 | ID 0 | - |
 | 0 | 124745 |  | 26/11/2025 | ID 0 | - |
@@ -620,7 +907,6 @@
 | 0 | 124638 |  | 25/11/2025 | ID 0 | - |
 | 0 | 124618 |  | 24/11/2025 | ID 0 | - |
 | 0 | 124571 |  | 21/11/2025 | ID 0 | - |
-| 100078 | 124540 | 10.6A-07 | 19/11/2025 | Respondido Gerente de Produto | Retirar do servidor de sess�o as Threads respons�veis por inserir os XMLs no ban |
 | 0 | 124533 |  | 19/11/2025 | ID 0 | - |
 | 0 | 124467 |  | 19/11/2025 | ID 0 | - |
 | 0 | 124466 |  | 19/11/2025 | ID 0 | - |
@@ -646,7 +932,6 @@
 | 0 | 124245 |  | 12/11/2025 | ID 0 | - |
 | 0 | 124240 |  | 12/11/2025 | ID 0 | - |
 | 0 | 124239 |  | 12/11/2025 | ID 0 | - |
-| 101874 | 124238 | 10.6A-07 | 12/11/2025 | Respondido Gerente de Produto | Implementar op��o para importar os produtos rateados entre os segmentos na impor |
 | 0 | 124237 |  | 12/11/2025 | ID 0 | - |
 | 0 | 124235 |  | 12/11/2025 | ID 0 | - |
 | 0 | 124211 |  | 11/11/2025 | ID 0 | - |
@@ -669,14 +954,12 @@
 | 0 | 124067 |  | 06/11/2025 | ID 0 | - |
 | 0 | 124033 |  | 05/11/2025 | ID 0 | - |
 | 0 | 124004 |  | 04/11/2025 | ID 0 | - |
-| 97814 | 123993 |  | 04/11/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Contabilidade Digital: Considerar atualiza��es/exclus�es de transa��es na Contab |
 | 0 | 123989 |  | 04/11/2025 | ID 0 | - |
 | 0 | 123988 |  | 04/11/2025 | ID 0 | - |
 | 98705 | 123987 | ZDuvidas | 04/11/2025 | Aguardando Resposta do Gerente de Produto | N�o est� sendo gerada a base de cr�dito correta para os impostos PIS e COFINS, q |
 | 0 | 123936 |  | 31/10/2025 | ID 0 | - |
 | 0 | 123919 |  | 31/10/2025 | ID 0 | - |
 | 0 | 123912 |  | 31/10/2025 | ID 0 | - |
-| 0 | 123908 |  | 31/10/2025 | ID 0 | - |
 | 0 | 123891 |  | 30/10/2025 | ID 0 | - |
 | 0 | 123888 |  | 30/10/2025 | ID 0 | - |
 | 0 | 123886 |  | 30/10/2025 | ID 0 | - |
@@ -701,14 +984,12 @@
 | 0 | 123538 |  | 20/10/2025 | ID 0 | - |
 | 0 | 123527 |  | 17/10/2025 | ID 0 | - |
 | 0 | 123524 |  | 17/10/2025 | ID 0 | - |
-| 98239 | 123522 | APerformance Es | 17/10/2025 | Respondido Gerente de Produto | Implementar a importa��o de Nota Fiscal da �gua e Saneamento Eletr�nica (NFAg) m |
 | 0 | 123516 |  | 17/10/2025 | ID 0 | - |
 | 97572 | 123491 | APerformance Es | 16/10/2025 | Respondido Gerente de Testes | Estudar as etapas da atualiza��o a vers�o do PowerBuilder para 2022 R3. |
 | 98061 | 123490 |  | 16/10/2025 | Retorno de Teste | Contabilidade Digital: Efetuar testes nos pontos impactados pela atualiza��o da  |
 | 0 | 123489 |  | 16/10/2025 | ID 0 | - |
 | 0 | 123476 |  | 16/10/2025 | ID 0 | - |
 | 0 | 123433 |  | 15/10/2025 | ID 0 | - |
-| 0 | 123431 |  | 15/10/2025 | ID 0 | - |
 | 0 | 123382 |  | 14/10/2025 | ID 0 | - |
 | 0 | 123380 |  | 14/10/2025 | ID 0 | - |
 | 0 | 123365 |  | 14/10/2025 | ID 0 | - |
@@ -748,7 +1029,6 @@
 | 0 | 122981 |  | 29/09/2025 | ID 0 | - |
 | 97017 | 122961 |  | 26/09/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Inserir informa��o para separa��o por lote nas importa��es NFS-e ABRASF XML/NFS- |
 | 0 | 122950 |  | 26/09/2025 | ID 0 | - |
-| 96991 | 122936 |  | 25/09/2025 | Retorno de Teste | Enviar dados do download de notas da API para o Datadog. |
 | 0 | 122934 |  | 25/09/2025 | ID 0 | - |
 | 0 | 122924 |  | 25/09/2025 | ID 0 | - |
 | 0 | 122922 |  | 25/09/2025 | ID 0 | - |
@@ -799,7 +1079,7 @@
 | 96819 | 122567 |  | 12/09/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Retirar mensagem de retorno dos e-mails recebidos sem anexo do BOX-e. |
 | 0 | 122564 |  | 12/09/2025 | ID 0 | - |
 | 0 | 122563 |  | 12/09/2025 | ID 0 | - |
-| 0 | 122561 |  | 12/09/2025 | ID 0 | - |
+| 104965 | 122561 |  | 12/09/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Contabilidade Digital: Continuar demonstrando as transa��es quando s�o reprocess |
 | 0 | 122560 |  | 12/09/2025 | ID 0 | - |
 | 0 | 122559 |  | 12/09/2025 | ID 0 | - |
 | 0 | 122556 |  | 12/09/2025 | ID 0 | - |
@@ -842,7 +1122,6 @@
 | 0 | 122262 |  | 02/09/2025 | ID 0 | - |
 | 0 | 122261 |  | 02/09/2025 | ID 0 | - |
 | 0 | 122259 |  | 02/09/2025 | ID 0 | - |
-| 96849 | 122228 |  | 01/09/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar no sistema para n�o ser exibido mensagem de aten��o exigindo que ten |
 | 0 | 122215 |  | 01/09/2025 | ID 0 | - |
 | 0 | 122206 |  | 29/08/2025 | ID 0 | - |
 | 0 | 122201 |  | 29/08/2025 | ID 0 | - |
@@ -850,7 +1129,7 @@
 | 99348 | 122135 |  | 28/08/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Alterar o sistema para demonstrar na tela "Resumo dos dados" e no relat�rio da g |
 | 0 | 122118 |  | 27/08/2025 | ID 0 | - |
 | 0 | 122117 |  | 27/08/2025 | ID 0 | - |
-| 0 | 122106 |  | 27/08/2025 | ID 0 | - |
+| 102796 | 122106 |  | 27/08/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar rotina autom�tica para emiss�o dos relat�rios de An�lise Horizontal e Vert |
 | 101729 | 122105 |  | 27/08/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Considerar a tag 'xEvento' na importa��o de cancelamento atrav�s do NFCom Arquiv |
 | 0 | 122078 |  | 26/08/2025 | ID 0 | - |
 | 0 | 122073 |  | 26/08/2025 | ID 0 | - |
@@ -906,7 +1185,6 @@
 | 0 | 121668 |  | 11/08/2025 | ID 0 | - |
 | 0 | 121667 |  | 11/08/2025 | ID 0 | - |
 | 0 | 121662 |  | 11/08/2025 | ID 0 | - |
-| 97439 | 121631 |  | 08/08/2025 | Retorno de Teste | Realizar estudo para melhoria no processo de importa��o do extrato em OFX e OFC. |
 | 0 | 121597 |  | 07/08/2025 | ID 0 | - |
 | 0 | 121596 |  | 07/08/2025 | ID 0 | - |
 | 0 | 121595 |  | 07/08/2025 | ID 0 | - |
@@ -916,7 +1194,6 @@
 | 0 | 121541 |  | 05/08/2025 | ID 0 | - |
 | 0 | 121536 |  | 05/08/2025 | ID 0 | - |
 | 0 | 121533 |  | 05/08/2025 | ID 0 | - |
-| 0 | 121528 |  | 05/08/2025 | ID 0 | - |
 | 0 | 121527 |  | 05/08/2025 | ID 0 | - |
 | 0 | 121525 |  | 05/08/2025 | ID 0 | - |
 | 0 | 121520 |  | 05/08/2025 | ID 0 | - |
@@ -937,7 +1214,6 @@
 | 0 | 121358 |  | 31/07/2025 | ID 0 | - |
 | 0 | 121357 |  | 31/07/2025 | ID 0 | - |
 | 0 | 121353 |  | 31/07/2025 | ID 0 | - |
-| 100792 | 121342 |  | 30/07/2025 | Retorno de Teste | Otimizar a emiss�o do relat�rio "Resumo Deprecia��o Societ�ria".   |
 | 0 | 121290 |  | 29/07/2025 | ID 0 | - |
 | 0 | 121281 |  | 29/07/2025 | ID 0 | - |
 | 0 | 121279 |  | 29/07/2025 | ID 0 | - |
@@ -1062,7 +1338,7 @@
 | 0 | 120309 |  | 24/06/2025 | ID 0 | - |
 | 0 | 120307 |  | 24/06/2025 | ID 0 | - |
 | 0 | 120305 |  | 24/06/2025 | ID 0 | - |
-| 0 | 120304 |  | 24/06/2025 | ID 0 | - |
+| 104890 | 120304 |  | 24/06/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Ajustar o campo "N�mero do Ato Declarat�rio" do registro X485 do SPED ECF.   |
 | 0 | 120302 |  | 24/06/2025 | ID 0 | - |
 | 0 | 120299 |  | 24/06/2025 | ID 0 | - |
 | 0 | 120291 |  | 24/06/2025 | ID 0 | - |
@@ -1095,7 +1371,7 @@
 | 94784 | 120077 |  | 12/06/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Permitir realizar importa��o de Lan�amentos de Centro de Custos em lan�amentos j |
 | 0 | 120067 |  | 12/06/2025 | ID 0 | - |
 | 0 | 120048 |  | 11/06/2025 | ID 0 | - |
-| 0 | 120046 |  | 11/06/2025 | ID 0 | - |
+| 104913 | 120046 |  | 11/06/2025 | Retorno de Teste | Buscar o fornecedor/cliente para efetuar a baixa da nota atrav�s do CNPJ raiz ca |
 | 0 | 120044 |  | 11/06/2025 | ID 0 | - |
 | 0 | 120035 |  | 11/06/2025 | ID 0 | - |
 | 0 | 120034 |  | 11/06/2025 | ID 0 | - |
@@ -1123,7 +1399,7 @@
 | 0 | 119890 |  | 06/06/2025 | ID 0 | - |
 | 0 | 119889 |  | 06/06/2025 | ID 0 | - |
 | 94645 | 119888 |  | 06/06/2025 | Retorno de Teste | Alterar o comportamento do Regerar Lan�amentos Cont�beis pelo utilit�rio para n� |
-| 0 | 119863 |  | 05/06/2025 | ID 0 | - |
+| 103037 | 119863 |  | 05/06/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar a importa��o de NFCom - "Nota Fiscal Fatura de Servi�o de Comunica��o E |
 | 0 | 119860 |  | 05/06/2025 | ID 0 | - |
 | 0 | 119834 |  | 04/06/2025 | ID 0 | - |
 | 0 | 119831 |  | 04/06/2025 | ID 0 | - |
@@ -1219,7 +1495,7 @@
 | 0 | 119016 |  | 06/05/2025 | ID 0 | - |
 | 0 | 119009 |  | 06/05/2025 | ID 0 | - |
 | 0 | 118988 |  | 05/05/2025 | ID 0 | - |
-| 0 | 118987 |  | 05/05/2025 | ID 0 | - |
+| 103153 | 118987 | 10.6A-12 | 05/05/2025 | Respondido Gerente de Produto | Adicionar as vari�veis de complemento do hist�rico a raz�o social do participant |
 | 0 | 118983 |  | 05/05/2025 | ID 0 | - |
 | 0 | 118981 |  | 05/05/2025 | ID 0 | - |
 | 0 | 118979 |  | 05/05/2025 | ID 0 | - |
@@ -1347,7 +1623,7 @@
 | 0 | 117691 |  | 15/03/2025 | ID 0 | - |
 | 0 | 117690 |  | 15/03/2025 | ID 0 | - |
 | 0 | 117689 |  | 15/03/2025 | ID 0 | - |
-| 93003 | 117683 |  | 14/03/2025 | Retorno de Teste | Contabilidade Digital: Criar rotina para editar o lan�amento de extrato na conta |
+| 93003 | 117683 |  | 14/03/2025 | Retorno de Teste | Criar rotina para editar o lan�amento de extrato na contabilidade digital quando |
 | 0 | 117677 |  | 14/03/2025 | ID 0 | - |
 | 0 | 117675 |  | 14/03/2025 | ID 0 | - |
 | 0 | 117673 |  | 14/03/2025 | ID 0 | - |
@@ -1383,7 +1659,6 @@
 | 92738 | 117473 |  | 10/03/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Incluir �cone da Central de solu��es no cabe�alho do Onvio Escrita.  |
 | 0 | 117465 |  | 10/03/2025 | ID 0 | - |
 | 0 | 117464 |  | 10/03/2025 | ID 0 | - |
-| 102691 | 117462 |  | 10/03/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Permitir gravar as informa��es da tela 'Lan�amentos Cont�beis Extrato Banc�rio D |
 | 0 | 117461 |  | 10/03/2025 | ID 0 | - |
 | 0 | 117460 |  | 10/03/2025 | ID 0 | - |
 | 0 | 117459 |  | 10/03/2025 | ID 0 | - |
@@ -1395,7 +1670,7 @@
 | 0 | 117435 |  | 10/03/2025 | ID 0 | - |
 | 0 | 117420 |  | 07/03/2025 | ID 0 | - |
 | 0 | 117418 |  | 07/03/2025 | ID 0 | - |
-| 94258 | 117409 |  | 07/03/2025 | Retorno de Teste | Contabilidade Digital: Separar a tela de Configura��o para Contabilizar Extrato  |
+| 94258 | 117409 | ImportacaoEsoci | 07/03/2025 | Respondido Gerente de Produto | Contabilidade Digital: Separar a tela de Configura��o para Contabilizar Extrato  |
 | 0 | 117403 |  | 07/03/2025 | ID 0 | - |
 | 0 | 117402 |  | 07/03/2025 | ID 0 | - |
 | 0 | 117400 |  | 07/03/2025 | ID 0 | - |
@@ -1431,7 +1706,6 @@
 | 0 | 117004 |  | 21/02/2025 | ID 0 | - |
 | 0 | 117003 |  | 21/02/2025 | ID 0 | - |
 | 0 | 116963 |  | 21/02/2025 | ID 0 | - |
-| 98672 | 116961 |  | 21/02/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Contabilidade digital: Integrar o banco Nordeste �s op��es do Open Finance dispo |
 | 0 | 116960 |  | 21/02/2025 | ID 0 | - |
 | 0 | 116901 |  | 20/02/2025 | ID 0 | - |
 | 0 | 116900 |  | 20/02/2025 | ID 0 | - |
@@ -1443,7 +1717,7 @@
 | 0 | 116769 |  | 18/02/2025 | ID 0 | - |
 | 0 | 116768 |  | 18/02/2025 | ID 0 | - |
 | 0 | 116765 |  | 18/02/2025 | ID 0 | - |
-| 99230 | 116764 |  | 18/02/2025 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar op��o para abrir a tela de baixas de parcelas, para permitir realizar a ba |
+| 99230 | 116764 |  | 18/02/2025 | Retorno de Teste | Criar op��o para abrir a tela de baixas de parcelas, para permitir realizar a ba |
 | 0 | 116762 |  | 18/02/2025 | ID 0 | - |
 | 0 | 116761 |  | 18/02/2025 | ID 0 | - |
 | 0 | 116736 |  | 17/02/2025 | ID 0 | - |
@@ -1454,7 +1728,6 @@
 | 0 | 116694 |  | 14/02/2025 | ID 0 | - |
 | 0 | 116690 |  | 14/02/2025 | ID 0 | - |
 | 0 | 116687 |  | 14/02/2025 | ID 0 | - |
-| 0 | 116685 |  | 14/02/2025 | ID 0 | - |
 | 0 | 116683 |  | 14/02/2025 | ID 0 | - |
 | 0 | 116666 |  | 13/02/2025 | ID 0 | - |
 | 0 | 116659 |  | 13/02/2025 | ID 0 | - |
@@ -1556,7 +1829,7 @@
 | 0 | 115406 |  | 18/12/2024 | ID 0 | - |
 | 0 | 115405 |  | 18/12/2024 | ID 0 | - |
 | 0 | 115404 |  | 18/12/2024 | ID 0 | - |
-| 102524 | 115402 |  | 18/12/2024 | Aguardando Resposta do Coordenador de Módulos DEMO | Efetuar baixas autom�ticas referente matriz e filial onde possa identificar as p |
+| 102524 | 115402 |  | 18/12/2024 | Retorno de Teste | Efetuar baixas autom�ticas referente matriz e filial onde possa identificar as p |
 | 92527 | 115385 |  | 17/12/2024 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar uma mensagem de aviso quando o usu�rio realizar importa��o de arquiv |
 | 0 | 115384 |  | 17/12/2024 | ID 0 | - |
 | 0 | 115383 |  | 17/12/2024 | ID 0 | - |
@@ -1580,7 +1853,6 @@
 | 0 | 115111 |  | 05/12/2024 | ID 0 | - |
 | 0 | 115096 |  | 05/12/2024 | ID 0 | - |
 | 0 | 115094 |  | 05/12/2024 | ID 0 | - |
-| 94566 | 115090 |  | 05/12/2024 | Retorno de Teste | Contabilidade Digital: Implementar no sistema para que n�o apare�a no extrato ba |
 | 0 | 115057 |  | 03/12/2024 | ID 0 | - |
 | 0 | 115043 |  | 03/12/2024 | ID 0 | - |
 | 0 | 115034 |  | 03/12/2024 | ID 0 | - |
@@ -1631,7 +1903,6 @@
 | 0 | 114430 |  | 08/11/2024 | ID 0 | - |
 | 101022 | 114414 |  | 07/11/2024 | Retorno de Teste | RS-Importar para o produto o cr�dito presumido sobre produtos farmac�uticos prev |
 | 0 | 114413 |  | 07/11/2024 | ID 0 | - |
-| 90200 | 114399 |  | 07/11/2024 | Retorno de Teste | Realizar um estudo para identificar em alguns casos n�o s�o retornadas notas da  |
 | 0 | 114392 |  | 07/11/2024 | ID 0 | - |
 | 0 | 114390 |  | 07/11/2024 | ID 0 | - |
 | 0 | 114387 |  | 07/11/2024 | ID 0 | - |
@@ -2199,7 +2470,7 @@
 | 0 | 108648 |  | 12/04/2024 | ID 0 | - |
 | 0 | 108647 |  | 12/04/2024 | ID 0 | - |
 | 0 | 108645 |  | 12/04/2024 | ID 0 | - |
-| 98024 | 108644 |  | 12/04/2024 | Aguardando Resposta do Coordenador de Módulos DEMO | Permitir inserir de uma vez todas as contas filhas da sint�tica de �ltimo n�vel  |
+| 98024 | 108644 |  | 12/04/2024 | Retorno de Teste | Permitir inserir de uma vez todas as contas filhas da sint�tica de �ltimo n�vel  |
 | 0 | 108643 |  | 12/04/2024 | ID 0 | - |
 | 0 | 108642 |  | 12/04/2024 | ID 0 | - |
 | 0 | 108614 |  | 11/04/2024 | ID 0 | - |
@@ -2213,7 +2484,6 @@
 | 0 | 108602 |  | 11/04/2024 | ID 0 | - |
 | 0 | 108601 |  | 11/04/2024 | ID 0 | - |
 | 0 | 108600 |  | 11/04/2024 | ID 0 | - |
-| 96695 | 108599 |  | 11/04/2024 | Retorno de Teste | Realizar estudo para ajustar a gera��o de macros no Excel gerado pelo Gerenciado |
 | 0 | 108586 |  | 10/04/2024 | ID 0 | - |
 | 0 | 108585 |  | 10/04/2024 | ID 0 | - |
 | 0 | 108583 |  | 10/04/2024 | ID 0 | - |
@@ -2345,7 +2615,6 @@
 | 0 | 107986 |  | 26/03/2024 | ID 0 | - |
 | 0 | 107982 |  | 26/03/2024 | ID 0 | - |
 | 0 | 107980 |  | 26/03/2024 | ID 0 | - |
-| 0 | 107979 |  | 26/03/2024 | ID 0 | - |
 | 0 | 107966 |  | 25/03/2024 | ID 0 | - |
 | 0 | 107965 |  | 25/03/2024 | ID 0 | - |
 | 0 | 107961 |  | 25/03/2024 | ID 0 | - |
@@ -2468,7 +2737,6 @@
 | 0 | 107450 |  | 12/03/2024 | ID 0 | - |
 | 0 | 107444 |  | 11/03/2024 | ID 0 | - |
 | 0 | 107431 |  | 11/03/2024 | ID 0 | - |
-| 85435 | 107404 |  | 08/03/2024 | Retorno de Teste | Remover a mensagem de "Atualiza��o da tabela Selic" no servidor de "Agente de Ex |
 | 0 | 107400 |  | 08/03/2024 | ID 0 | - |
 | 0 | 107395 |  | 08/03/2024 | ID 0 | - |
 | 0 | 107392 |  | 08/03/2024 | ID 0 | - |
@@ -2681,7 +2949,6 @@
 | 0 | 105285 |  | 12/01/2024 | ID 0 | - |
 | 0 | 105276 |  | 12/01/2024 | ID 0 | - |
 | 0 | 105231 |  | 12/01/2024 | ID 0 | - |
-| 102447 | 105229 |  | 12/01/2024 | Aguardando Resposta do Coordenador de Módulos DEMO | SC-Importar a NFC-e atrav�s do Web Service do estado de Santa Catarina no Busca  |
 | 0 | 105226 |  | 12/01/2024 | ID 0 | - |
 | 0 | 105127 |  | 10/01/2024 | ID 0 | - |
 | 83853 | 105103 |  | 10/01/2024 | Retorno de Teste | Considerar a mesma conta cont�bil quando ocorrer mais de um cadastro de clientes |
@@ -2738,7 +3005,6 @@
 | 0 | 104363 |  | 19/12/2023 | ID 0 | - |
 | 0 | 104342 |  | 18/12/2023 | ID 0 | - |
 | 0 | 104339 |  | 18/12/2023 | ID 0 | - |
-| 101642 | 104337 |  | 18/12/2023 | Aguardando Resposta do Coordenador de Módulos DEMO | Permitir informar de 1 a 12 colunas nos relat�rios de An�lise horizontal do bala |
 | 0 | 104332 |  | 18/12/2023 | ID 0 | - |
 | 0 | 104331 |  | 18/12/2023 | ID 0 | - |
 | 0 | 104326 |  | 18/12/2023 | ID 0 | - |
@@ -3027,7 +3293,6 @@
 | 0 | 100723 |  | 22/08/2023 | ID 0 | - |
 | 0 | 100719 |  | 21/08/2023 | ID 0 | - |
 | 0 | 100717 |  | 21/08/2023 | ID 0 | - |
-| 84283 | 100716 |  | 21/08/2023 | Retorno de Teste | Criar op��o "Emitir contas com saldo zero" no relat�rio "Comparativo de Moviment |
 | 0 | 100715 |  | 21/08/2023 | ID 0 | - |
 | 0 | 100714 |  | 21/08/2023 | ID 0 | - |
 | 0 | 100713 |  | 21/08/2023 | ID 0 | - |
@@ -3481,7 +3746,6 @@
 | 0 | 96796 |  | 12/04/2023 | ID 0 | - |
 | 0 | 96795 |  | 12/04/2023 | ID 0 | - |
 | 0 | 96789 |  | 12/04/2023 | ID 0 | - |
-| 0 | 96777 |  | 12/04/2023 | ID 0 | - |
 | 0 | 96762 |  | 11/04/2023 | ID 0 | - |
 | 0 | 96718 |  | 10/04/2023 | ID 0 | - |
 | 0 | 96716 |  | 10/04/2023 | ID 0 | - |
@@ -3678,7 +3942,7 @@
 | 0 | 95340 |  | 14/02/2023 | ID 0 | - |
 | 0 | 95338 |  | 14/02/2023 | ID 0 | - |
 | 0 | 95303 |  | 13/02/2023 | ID 0 | - |
-| 102252 | 95259 |  | 10/02/2023 | Aguardando Resposta do Coordenador de Módulos DEMO | Alterar o comportamento do sistema para que seja gerado o valor da parcela via U |
+| 102252 | 95259 |  | 10/02/2023 | Retorno de Teste | Alterar o comportamento do sistema para que seja gerado o valor da parcela via U |
 | 0 | 95225 |  | 09/02/2023 | ID 0 | - |
 | 0 | 95223 |  | 09/02/2023 | ID 0 | - |
 | 0 | 95222 |  | 09/02/2023 | ID 0 | - |
@@ -3874,7 +4138,6 @@
 | 0 | 93489 |  | 16/11/2022 | ID 0 | - |
 | 0 | 93487 |  | 16/11/2022 | ID 0 | - |
 | 0 | 93486 |  | 16/11/2022 | ID 0 | - |
-| 0 | 93485 |  | 16/11/2022 | ID 0 | - |
 | 0 | 93484 |  | 16/11/2022 | ID 0 | - |
 | 0 | 93483 |  | 16/11/2022 | ID 0 | - |
 | 0 | 93482 |  | 16/11/2022 | ID 0 | - |
@@ -4000,7 +4263,6 @@
 | 0 | 93049 |  | 25/10/2022 | ID 0 | - |
 | 0 | 93048 |  | 25/10/2022 | ID 0 | - |
 | 0 | 93029 |  | 25/10/2022 | ID 0 | - |
-| 0 | 93019 |  | 24/10/2022 | ID 0 | - |
 | 0 | 93015 |  | 21/10/2022 | ID 0 | - |
 | 0 | 93014 |  | 21/10/2022 | ID 0 | - |
 | 0 | 93013 |  | 21/10/2022 | ID 0 | - |
@@ -4057,7 +4319,6 @@
 | 0 | 92843 |  | 14/10/2022 | ID 0 | - |
 | 0 | 92841 |  | 14/10/2022 | ID 0 | - |
 | 0 | 92836 |  | 14/10/2022 | ID 0 | - |
-| 0 | 92833 |  | 14/10/2022 | ID 0 | - |
 | 0 | 92830 |  | 14/10/2022 | ID 0 | - |
 | 0 | 92828 |  | 14/10/2022 | ID 0 | - |
 | 0 | 92827 |  | 14/10/2022 | ID 0 | - |
@@ -4097,7 +4358,6 @@
 | 0 | 92764 |  | 13/10/2022 | ID 0 | - |
 | 0 | 92763 |  | 13/10/2022 | ID 0 | - |
 | 0 | 92760 |  | 13/10/2022 | ID 0 | - |
-| 0 | 92759 |  | 13/10/2022 | ID 0 | - |
 | 0 | 92758 |  | 13/10/2022 | ID 0 | - |
 | 0 | 92753 |  | 13/10/2022 | ID 0 | - |
 | 0 | 92750 |  | 13/10/2022 | ID 0 | - |
@@ -4242,7 +4502,6 @@
 | 0 | 91106 |  | 06/07/2022 | ID 0 | - |
 | 0 | 91105 |  | 06/07/2022 | ID 0 | - |
 | 0 | 91103 |  | 06/07/2022 | ID 0 | - |
-| 0 | 90996 |  | 28/06/2022 | ID 0 | - |
 | 0 | 90995 |  | 28/06/2022 | ID 0 | - |
 | 0 | 90993 |  | 28/06/2022 | ID 0 | - |
 | 0 | 90944 |  | 24/06/2022 | ID 0 | - |
@@ -4450,7 +4709,6 @@
 | 0 | 87334 |  | 03/01/2022 | ID 0 | - |
 | 0 | 87333 |  | 03/01/2022 | ID 0 | - |
 | 0 | 87275 |  | 28/12/2021 | ID 0 | - |
-| 102660 | 87274 | 10.6A-07 | 28/12/2021 | Respondido Gerente de Produto | Criar op��o para indicar onde ser� informado o valor da diferen�a do rateio do f |
 | 73436 | 87256 |  | 27/12/2021 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimizar as DW's 'ds_sped_blocoC_regC850' e 'ds_sped_blocok_regk200' na gera��o  |
 | 0 | 87228 |  | 23/12/2021 | ID 0 | - |
 | 73435 | 87196 |  | 21/12/2021 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimizar as DW's 'ds_sped_notas_entradas', 'ds_sped_blocoC_regC190_e_ES', 'ds_sp |
@@ -4896,7 +5154,6 @@
 | 0 | 84424 |  | 27/07/2021 | ID 0 | - |
 | 0 | 84423 |  | 27/07/2021 | ID 0 | - |
 | 0 | 84422 |  | 27/07/2021 | ID 0 | - |
-| 0 | 84421 |  | 27/07/2021 | ID 0 | - |
 | 0 | 84404 |  | 26/07/2021 | ID 0 | - |
 | 0 | 84403 |  | 26/07/2021 | ID 0 | - |
 | 0 | 84401 |  | 26/07/2021 | ID 0 | - |
@@ -5312,7 +5569,6 @@
 | 0 | 80415 |  | 19/01/2021 | ID 0 | - |
 | 0 | 80326 |  | 14/01/2021 | ID 0 | - |
 | 0 | 80325 |  | 14/01/2021 | ID 0 | - |
-| 93960 | 80324 |  | 14/01/2021 | Retorno de Teste | Alterar o sistema para n�o considerar o ICMS Desonerado no valor cont�bil da not |
 | 0 | 80323 |  | 14/01/2021 | ID 0 | - |
 | 0 | 80320 |  | 14/01/2021 | ID 0 | - |
 | 0 | 80297 |  | 13/01/2021 | ID 0 | - |
@@ -5514,7 +5770,7 @@
 | 0 | 78512 |  | 26/10/2020 | ID 0 | - |
 | 0 | 78511 |  | 26/10/2020 | ID 0 | - |
 | 0 | 78489 |  | 23/10/2020 | ID 0 | - |
-| 0 | 78488 |  | 23/10/2020 | ID 0 | - |
+| 104070 | 78488 |  | 23/10/2020 | Aguardando Resposta do Coordenador de Módulos DEMO | Permitir alterar a "Taxa da deprecia��o fiscal" do cadastro da Conta Patrimonial |
 | 0 | 78487 |  | 23/10/2020 | ID 0 | - |
 | 0 | 78486 |  | 23/10/2020 | ID 0 | - |
 | 0 | 78458 |  | 22/10/2020 | ID 0 | - |
@@ -5781,6 +6037,7 @@
 | 0 | 73992 |  | 07/04/2020 | ID 0 | - |
 | 0 | 73972 |  | 07/04/2020 | ID 0 | - |
 | 0 | 73970 |  | 07/04/2020 | ID 0 | - |
+| 0 | 73849 |  | 01/04/2020 | ID 0 | - |
 | 0 | 73830 |  | 31/03/2020 | ID 0 | - |
 | 0 | 73828 |  | 31/03/2020 | ID 0 | - |
 | 0 | 73801 |  | 30/03/2020 | ID 0 | - |
@@ -6524,7 +6781,7 @@
 | 0 | 68247 |  | 26/09/2019 | ID 0 | - |
 | 0 | 68246 |  | 26/09/2019 | ID 0 | - |
 | 0 | 68245 |  | 26/09/2019 | ID 0 | - |
-| 79960 | 68240 | 10.6A-07 | 26/09/2019 | Respondido Gerente de Produto | Realizar um estudo no servidor do Busca NF-e para melhorar a parformance do rece |
+| 79960 | 68240 |  | 26/09/2019 | Retorno de Teste | Realizar um estudo no servidor do Busca NF-e para melhorar a parformance do rece |
 | 0 | 68237 |  | 26/09/2019 | ID 0 | - |
 | 0 | 68229 |  | 26/09/2019 | ID 0 | - |
 | 0 | 68186 |  | 25/09/2019 | ID 0 | - |
@@ -6786,7 +7043,6 @@
 | 0 | 64181 |  | 15/05/2019 | ID 0 | - |
 | 0 | 64180 |  | 15/05/2019 | ID 0 | - |
 | 0 | 64098 |  | 13/05/2019 | ID 0 | - |
-| 0 | 64077 |  | 13/05/2019 | ID 0 | - |
 | 0 | 64067 |  | 13/05/2019 | ID 0 | - |
 | 0 | 64066 |  | 13/05/2019 | ID 0 | - |
 | 0 | 64060 |  | 10/05/2019 | ID 0 | - |
@@ -7078,7 +7334,7 @@
 | 0 | 62381 |  | 19/03/2019 | ID 0 | - |
 | 0 | 62379 |  | 19/03/2019 | ID 0 | - |
 | 0 | 62377 |  | 19/03/2019 | ID 0 | - |
-| 0 | 62366 |  | 19/03/2019 | ID 0 | - |
+| 104753 | 62366 |  | 19/03/2019 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar op��o para definir o acumulador pelo tipo de ISS na importa��o de servi�os |
 | 0 | 62364 |  | 19/03/2019 | ID 0 | - |
 | 0 | 62363 |  | 19/03/2019 | ID 0 | - |
 | 0 | 62350 |  | 18/03/2019 | ID 0 | - |
@@ -8065,7 +8321,6 @@
 | 0 | 56096 |  | 17/07/2018 | ID 0 | - |
 | 0 | 56085 |  | 16/07/2018 | ID 0 | - |
 | 0 | 56084 |  | 16/07/2018 | ID 0 | - |
-| 102295 | 56080 |  | 16/07/2018 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar a op��o Identificador na listagem e busca do cadastro de produtos. |
 | 0 | 56040 |  | 13/07/2018 | ID 0 | - |
 | 0 | 55995 |  | 12/07/2018 | ID 0 | - |
 | 0 | 55974 |  | 11/07/2018 | ID 0 | - |
@@ -8535,7 +8790,6 @@
 | 0 | 53730 |  | 13/04/2018 | ID 0 | - |
 | 0 | 53725 |  | 13/04/2018 | ID 0 | - |
 | 0 | 53690 |  | 13/04/2018 | ID 0 | - |
-| 0 | 53674 |  | 12/04/2018 | ID 0 | - |
 | 0 | 53670 |  | 12/04/2018 | ID 0 | - |
 | 0 | 53669 |  | 12/04/2018 | ID 0 | - |
 | 0 | 53636 |  | 11/04/2018 | ID 0 | - |
@@ -8736,7 +8990,6 @@
 | 0 | 52221 |  | 26/02/2018 | ID 0 | - |
 | 0 | 52220 |  | 26/02/2018 | ID 0 | - |
 | 0 | 52218 |  | 26/02/2018 | ID 0 | - |
-| 94046 | 52202 |  | 26/02/2018 | Retorno de Teste | Alterar o sistema para considerar a al�quota informada nas defini��es do imposto |
 | 0 | 52201 |  | 26/02/2018 | ID 0 | - |
 | 0 | 52199 |  | 26/02/2018 | ID 0 | - |
 | 0 | 52188 |  | 23/02/2018 | ID 0 | - |
@@ -8833,7 +9086,6 @@
 | 0 | 51703 |  | 31/01/2018 | ID 0 | - |
 | 0 | 51701 |  | 31/01/2018 | ID 0 | - |
 | 0 | 51700 |  | 31/01/2018 | ID 0 | - |
-| 101746 | 51698 |  | 31/01/2018 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar cadastro de Dirigentes e Conselheiros para preenchimento do registro Y612  |
 | 0 | 51695 |  | 31/01/2018 | ID 0 | - |
 | 0 | 51693 |  | 31/01/2018 | ID 0 | - |
 | 0 | 51686 |  | 31/01/2018 | ID 0 | - |
@@ -9265,7 +9517,6 @@
 | 0 | 50328 |  | 21/12/2017 | ID 0 | - |
 | 0 | 50327 |  | 21/12/2017 | ID 0 | - |
 | 0 | 50326 |  | 21/12/2017 | ID 0 | - |
-| 84388 | 50325 |  | 21/12/2017 | Retorno de Teste | Apresentar em negrito as contas cont�beis sint�ticas na janela "Vincular estrutu |
 | 0 | 50324 |  | 21/12/2017 | ID 0 | - |
 | 0 | 50323 |  | 21/12/2017 | ID 0 | - |
 | 0 | 50322 |  | 21/12/2017 | ID 0 | - |
@@ -9824,7 +10075,6 @@
 | 0 | 46808 |  | 11/07/2017 | ID 0 | - |
 | 0 | 46788 |  | 10/07/2017 | ID 0 | - |
 | 0 | 46782 |  | 10/07/2017 | ID 0 | - |
-| 0 | 46781 |  | 10/07/2017 | ID 0 | - |
 | 0 | 46735 |  | 07/07/2017 | ID 0 | - |
 | 0 | 46734 |  | 07/07/2017 | ID 0 | - |
 | 0 | 46733 |  | 07/07/2017 | ID 0 | - |
@@ -10192,7 +10442,6 @@
 | 0 | 43865 |  | 03/03/2017 | ID 0 | - |
 | 52031 | 43856 |  | 02/03/2017 | Aguardando Resposta do Coordenador de Módulos DEMO | Otimizar a importa��o de NF-e via Portal, quando o movimento de produtos � impor |
 | 0 | 43850 |  | 02/03/2017 | ID 0 | - |
-| 0 | 43847 |  | 02/03/2017 | ID 0 | - |
 | 0 | 43844 |  | 02/03/2017 | ID 0 | - |
 | 0 | 43843 |  | 02/03/2017 | ID 0 | - |
 | 0 | 43840 |  | 02/03/2017 | ID 0 | - |
@@ -10290,7 +10539,6 @@
 | 0 | 43301 |  | 13/02/2017 | ID 0 | - |
 | 0 | 43298 |  | 13/02/2017 | ID 0 | - |
 | 0 | 43283 |  | 10/02/2017 | ID 0 | - |
-| 83454 | 43269 |  | 10/02/2017 | Retorno de Teste | Criar op��o para ativar todas as contas sint�ticas e anal�ticas do mesmo grupo.  |
 | 0 | 43268 |  | 10/02/2017 | ID 0 | - |
 | 0 | 43267 |  | 10/02/2017 | ID 0 | - |
 | 0 | 43265 |  | 10/02/2017 | ID 0 | - |
@@ -10678,7 +10926,6 @@
 | 0 | 39363 |  | 01/09/2016 | ID 0 | - |
 | 0 | 39349 |  | 01/09/2016 | ID 0 | - |
 | 0 | 39337 |  | 01/09/2016 | ID 0 | - |
-| 0 | 39334 |  | 31/08/2016 | ID 0 | - |
 | 0 | 39325 |  | 31/08/2016 | ID 0 | - |
 | 0 | 39322 |  | 31/08/2016 | ID 0 | - |
 | 0 | 39258 |  | 29/08/2016 | ID 0 | - |
@@ -11218,7 +11465,6 @@
 | 0 | 30192 |  | 02/03/2016 | ID 0 | - |
 | 0 | 30191 |  | 02/03/2016 | ID 0 | - |
 | 0 | 30189 |  | 02/03/2016 | ID 0 | - |
-| 0 | 30187 |  | 02/03/2016 | ID 0 | - |
 | 0 | 30186 |  | 02/03/2016 | ID 0 | - |
 | 0 | 30172 |  | 01/03/2016 | ID 0 | - |
 | 0 | 30157 |  | 01/03/2016 | ID 0 | - |
@@ -11229,7 +11475,6 @@
 | 0 | 30123 |  | 01/03/2016 | ID 0 | - |
 | 0 | 30122 |  | 01/03/2016 | ID 0 | - |
 | 0 | 30121 |  | 01/03/2016 | ID 0 | - |
-| 0 | 30120 |  | 01/03/2016 | ID 0 | - |
 | 0 | 30113 |  | 01/03/2016 | ID 0 | - |
 | 0 | 30110 |  | 29/02/2016 | ID 0 | - |
 | 0 | 30108 |  | 29/02/2016 | ID 0 | - |
@@ -11386,7 +11631,7 @@
 | 0 | 28609 |  | 14/01/2016 | ID 0 | - |
 | 0 | 28608 |  | 14/01/2016 | ID 0 | - |
 | 0 | 28607 |  | 14/01/2016 | ID 0 | - |
-| 93388 | 28606 |  | 14/01/2016 | Retorno de Teste | Ajustar o sistema para apresentar uma mensagem amig�vel na guia "Erros" quando h |
+| 93388 | 28606 | APerformance Es | 14/01/2016 | Respondido Gerente de Produto | Ajustar o sistema para apresentar uma mensagem amig�vel na guia "Erros" quando h |
 | 0 | 28571 |  | 13/01/2016 | ID 0 | - |
 | 0 | 28569 |  | 13/01/2016 | ID 0 | - |
 | 42216 | 28568 |  | 13/01/2016 | Aguardando Resposta do Coordenador de Módulos DEMO | Disponibilizar no importador as tabelas  "BETHADBA.EFMVEPRO_DIFAL_NC", "BETHADBA |
@@ -12253,7 +12498,7 @@
 | 0 | 21954 |  | 22/06/2015 | ID 0 | - |
 | 0 | 21953 |  | 22/06/2015 | ID 0 | - |
 | 0 | 21949 |  | 22/06/2015 | ID 0 | - |
-| 0 | 21941 |  | 22/06/2015 | ID 0 | - |
+| 104528 | 21941 |  | 22/06/2015 | Aguardando Resposta do Coordenador de Módulos DEMO | Alterar a tela e o processo de zeramento para incluir as op��es de zeramento Men |
 | 0 | 21939 |  | 22/06/2015 | ID 0 | - |
 | 0 | 21937 |  | 22/06/2015 | ID 0 | - |
 | 0 | 21935 |  | 19/06/2015 | ID 0 | - |
@@ -13100,7 +13345,6 @@
 | 0 | 17159 |  | 29/01/2015 | ID 0 | - |
 | 0 | 17158 |  | 29/01/2015 | ID 0 | - |
 | 0 | 17157 |  | 29/01/2015 | ID 0 | - |
-| 0 | 17152 |  | 29/01/2015 | ID 0 | - |
 | 0 | 17149 |  | 29/01/2015 | ID 0 | - |
 | 0 | 17111 |  | 28/01/2015 | ID 0 | - |
 | 0 | 17069 |  | 27/01/2015 | ID 0 | - |
@@ -14399,7 +14643,7 @@
 | 0 | 7078 |  | 01/08/2013 | ID 0 | - |
 | 42925 | 7077 |  | 01/08/2013 | Retorno de Teste | Criar op��o para informar compet�ncia inicial e final e per�odo anterior no rela |
 | 0 | 7076 |  | 01/08/2013 | ID 0 | - |
-| 89354 | 7072 |  | 01/08/2013 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar filtro "Per�odo inicial" e "Final" na tela de "Lan�amentos do Extrato Banc |
+| 89354 | 7072 |  | 01/08/2013 | Aguardando Resposta do Coordenador de Módulos DEMO | Incluir bot�o "Busca avan�ada..." na tela "Lan�amentos de Extrato Banc�rio".  |
 | 0 | 7071 |  | 01/08/2013 | ID 0 | - |
 | 0 | 7066 |  | 31/07/2013 | ID 0 | - |
 | 0 | 7039 |  | 31/07/2013 | ID 0 | - |
@@ -14477,7 +14721,7 @@
 | 0 | 6527 |  | 21/06/2013 | ID 0 | - |
 | 0 | 6526 |  | 21/06/2013 | ID 0 | - |
 | 0 | 6524 |  | 21/06/2013 | ID 0 | - |
-| 0 | 6522 |  | 21/06/2013 | ID 0 | - |
+| 104119 | 6522 |  | 21/06/2013 | Aguardando Resposta do Coordenador de Módulos DEMO | Incluir os �ndices de Margem de Contribui��o e Ponto de Equil�brio nos Coeficien |
 | 0 | 6521 |  | 20/06/2013 | ID 0 | - |
 | 0 | 6514 |  | 20/06/2013 | ID 0 | - |
 | 0 | 6511 |  | 20/06/2013 | ID 0 | - |

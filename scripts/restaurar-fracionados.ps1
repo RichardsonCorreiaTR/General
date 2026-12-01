@@ -29,7 +29,7 @@ if ($UsarMonolitico -ne "" -and (Test-Path $UsarMonolitico)) {
     Write-Host "[1/4] Usando monolitico ja mesclado: $cacheFile" -ForegroundColor Cyan
 } else {
     $candidatosBase = @(
-        "C:\1 - A\B\Programas\BuscaSAI",
+        "C:\CursorEscrita\BuscaSAI",
         (Join-Path $env:USERPROFILE "OneDrive - Thomson Reuters Incorporated\Aplicacoes Cursor\BuscaSAI")
     )
     $dirCache = $null
@@ -43,7 +43,7 @@ if ($UsarMonolitico -ne "" -and (Test-Path $UsarMonolitico)) {
         }
     }
     if (-not $dirCache) {
-        Write-Host "ERRO: BuscaSAI sem data/cache/sai-psai-*.json. Clone em C:\1 - A\B\Programas\BuscaSAI" -ForegroundColor Red
+        Write-Host "ERRO: BuscaSAI sem data/cache/sai-psai-*.json. Clone em C:\CursorEscrita\BuscaSAI" -ForegroundColor Red
         exit 1
     }
 

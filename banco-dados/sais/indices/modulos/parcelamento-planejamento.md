@@ -1,16 +1,14 @@
 ﻿# Parcelamento e planejamento tributario
 
 > Dominio Escrita Fiscal | slug `parcelamento-planejamento`
-> Atualizado em: 14/07/2026 18:03
-> Pendentes: 5 | Liberadas: 163 | Descartadas: 19 | Total SAIs: 187
+> Atualizado em: 01/12/2026 11:25
+> Pendentes: 3 | Liberadas: 166 | Descartadas: 20 | Total SAIs: 189
 
-## Pendentes (5)
+## Pendentes (3)
 
 | SAI | PSAI | Tipo | Gravidade | Cadastro | Resumo |
 |-----|------|------|-----------|----------|--------|
-| 101726 | 130453 | NE | Normal | 29/04/2026 | Est� sendo gerado indevidamente o registro F120 (Bens Incorporados ao Ativo Imob |
-| 102214 | 130318 | SAIL | Normal | 23/04/2026 | Implementar o c�lculo dos impostos 183-IBS e 184-CBS na incorpora��o imobili�ria |
-| 101036 | 129802 | NE | Normal | 02/04/2026 | N�o est�o sendo calculados os impostos 110-CSLL/SCP e 111-IRPJ/SCP na apura��o,  |
+| 105483 | 132800 | SAIL | Normal | 28/07/2026 | Implementar o c�lculo do IBS e da CBS na aliena��o de im�vel decorrente de parce |
 | 45773 | 40384 | SAM | Normal | 17/10/2016 | Ajustar a importa��o dos impostos CSLL Lalur e IRPJ Lalur quando houver parcelam |
 | 45433 | 18568 | SAM | Normal | 12/03/2015 | Ajustar a importa��o do imposto Contribui��o Social do m�dulo Escrita Fiscal qua |
 
@@ -18,7 +16,10 @@
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
-| 102888 | 132136 | NE | 02/07/2026 | Não está sendo feito o cálculo correto do imposto 7-IRPJ, quando no período poss |
+| 103161 | 132200 | SAL | 07/07/2026 | RS-Gerar a GIA-Autom�tica para estabelecimentos com atividade econ�mica principa |
+| 101726 | 130453 | NE | 29/04/2026 | Est� sendo gerado indevidamente o registro F120 (Bens Incorporados ao Ativo Imob |
+| 102214 | 130318 | SAIL | 23/04/2026 | Implementar o c�lculo dos impostos 183-IBS e 184-CBS na incorpora��o imobili�ria |
+| 101036 | 129802 | NE | 02/04/2026 | N�o est�o sendo calculados os impostos 110-CSLL/SCP e 111-IRPJ/SCP na apura��o,  |
 | 99860 | 127928 | SAM | 11/02/2026 | Apoio em auxilio na demanda da POC do visual expert ao time do Plataforma. |
 | 96731 | 122427 | NE | 08/09/2025 | Est� ocorrendo erro de banco de dados ao realizar o pagamento de parcelas dos im |
 | 94549 | 119027 | NE | 06/05/2025 | Est� sendo demonstrada a data de pagamento incorreta no relat�rio de Parcelament |
@@ -45,23 +46,20 @@
 | 72589 | 86084 | NE | 19/10/2021 | Esta ocorre erro "Null object reference at line 18 in ue_edit event of object sl |
 | 72613 | 85868 | NE | 07/10/2021 | Est� apresentando o erro "O bico '11' informado n�o pertence ao produto '4'." ao |
 | 72487 | 85774 | SAL | 01/10/2021 | Alterar o parcelamento do Simples Nacional permitindo efetuar o parcelamento em  |
-| 72534 | 85698 | NE | 28/09/2021 | N�o est� sendo demonstrado na central de pagamentos o encargo, quando houver par |
-| 72224 | 85631 | NE | 24/09/2021 | Est� sendo gerado o valor incorreto nas colunas "Saldo devedor", "Em aberto" e " |
-| 72100 | 85342 | NE | 10/09/2021 | Est� sendo deduzido indevidamente o valor pago referente ao parcelamento do simp |
 
 ## Temas Frequentes
 
 | Tema | Ocorrencias |
 |------|-------------|
-| parcelamento | 128 |
-| pert | 36 |
+| parcelamento | 129 |
+| pert | 39 |
 | refis | 3 |
-| provisão | 1 |
 
 ## Descartadas Recentes (10 mais recentes)
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
+| 105470 | 135200 | SAM | 05/11/2026 | Preencher as informações do Template no Planejamento Tributário. |
 | 85948 | 108276 | SAL | 03/04/2024 | N�o est�o sendo parcelados os impostos municipais do Simples Nacional, quando ex |
 | 76007 | 91723 | NE | 10/08/2022 | Est� sendo apresentando erro ao gerar o relat�rio Comparativo de movimento, quan |
 | 69947 | 82034 | NE | 06/04/2021 | N�o est� sendo demonstrado o d�bito do imposto para parcelamento, quando no per� |
@@ -71,7 +69,6 @@
 | 58242 | 64037 | NE | 10/05/2019 | Est� sendo apresentada indevidamente a mensagem "O valor principal do detalhamen |
 | 57881 | 63487 | NE | 22/04/2019 | Em alguns casos est� apresentando mensagem "Executa thead, Error accessing exter |
 | 57011 | 61806 | NE | 25/02/2019 | Em alguns casos est� sendo demonstrada a mensagem "Contabil.exe parou de funcion |
-| 56679 | 61134 | NE | 05/02/2019 | Est�o sendo exclu�das indevidamente as informa��es da baixa de parcelas referent |
 
 ## Busca Completa
 

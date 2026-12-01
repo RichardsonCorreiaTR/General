@@ -324,6 +324,18 @@
                   ]
     },
     {
+        "nome":  "Marilha Pires",
+        "email":  "marilia.pires2@thomsonreuters.com",
+        "github":  "MariliaPiresTR",
+        "codigo_id":  "0181209",
+        "pasta_log":  "marilha-pires",
+        "areas":  [
+                      "Escrita",
+                      "Importação",
+                      "Onvio Escrita"
+                  ]
+    },
+    {
         "nome":  "Patricia Kuerten Guizoni",
         "email":  "Patricia.Guizoni@thomsonreuters.com",
         "github":  "PatriciaGuizoniTR",

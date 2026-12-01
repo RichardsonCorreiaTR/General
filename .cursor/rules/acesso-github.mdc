@@ -10,7 +10,7 @@ alwaysApply: true
 Sempre que a IA precisar:
 - Acessar o codigo-fonte do BR Contabil (`tr/brtap-dominio_contabil`).
 - Orientar o gestor sobre Team, conta TR, ou `gh CLI`.
-- Atualizar/ler o codigo-fonte local via `scripts/atualizar-codigo.ps1`.
+- Ler o codigo-fonte via GitHub (`gh api`). O script local `atualizar-codigo.ps1` foi aposentado (ver `scripts/obsoleto/`).
 
 ## Regras duras de seguranca
 
@@ -35,7 +35,7 @@ A IA NAO precisa clonar tudo. Dois modos:
 **Modo A -- Codigo local** (preferido para investigacao profunda):
 - Padrao: `C:\1 - A\B\Programas\brtap-dominio\escrita` (tree completa do
   Dominio Contabil) ou pastas legacy do gestor.
-- Atualizado via `scripts/atualizar-codigo.ps1` (ja le branch do config).
+- Script local aposentado (`scripts/obsoleto/atualizar-codigo.ps1`); a branch continua declarada no config.
 
 **Modo B -- `gh api` (sem clonar)**: fallback quando local indisponivel
 ou para olhar outra branch.

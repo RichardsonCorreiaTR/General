@@ -1,37 +1,162 @@
 ﻿# SAL Liberadas - Escrita Fiscal
 
-> Atualizado em: 14/07/2026 18:03
-> Total SAIs unicas: 7140
+> Atualizado em: 01/12/2026 11:25
+> Total SAIs unicas: 7272
 
 | SAI | PSAI | Versao | Cadastro | Situacao | Descricao (resumo) |
 |-----|------|--------|----------|----------|-------------------|
-| 102553 | 131600 | 10.6A-07 | 12/06/2026 | Respondido Gerente de Testes | Tornar opcional a geração do tipo de isenção '12' para a natureza de rendimento  |
-| 102350 | 131231 | 10.6A-07 | 29/05/2026 | Aguardando Resposta do Desenvolvimento | Atualizar as tabelas do SPED ECF, registro M350, conforme tabela dinâmica de 28/ |
-| 102349 | 131230 | 10.6A-07 | 29/05/2026 | Aguardando Resposta do Desenvolvimento | Atualizar as tabelas do SPED ECF, registro M350, conforme tabela dinâmica de 28/ |
+| 105401 | 135310 | 10.6A-11 | 10/11/2026 | Em Teste DEMO | Atualizar a vers�o do arquivo XSD do evento "D-1011-Plano Geral de Contas Coment |
+| 105532 | 135203 | 10.6A-12 | 06/11/2026 | Respondido Gerente de Produto | Ajustar o comportamento do sistema para atender a necessidade de informar o valo |
+| 105423 | 135115 | 10.6A-11 | 04/11/2026 | Em Teste DEMO | GO-Alterar o sistema para n�o gerar o c�digo GO000064 no registro E115 do SPED F |
+| 105208 | 135061 | 10.6A-11 | 03/11/2026 | Em Teste DEMO | Ajustar a forma de gerar a inscri��o da empresa na montagem do lote dos eventos  |
+| 105137 | 134972 | 10.6A-11 | 28/10/2026 | Em Teste DEMO | Atualizar a vers�o do arquivo XSD do evento "D-1011-Plano Geral de Contas Coment |
+| 104853 | 134640 | 10.6A-10 | 13/10/2026 | Em Teste DEMO | Atualizar a tabela de C�digos de Tributa��o (CodTrib) para o DeRE, conforme a ve |
+| 104813 | 134589 | 10.6A-10 | 08/10/2026 | Em Teste DEMO | Alterar o sistema para incluir as contas do grupo 3 - Contas de Resultado do ele |
+| 104882 | 134512 | 10.6A-11 | 06/10/2026 | Em Teste DEMO | Incluir o Plano Referencial do COFI para o Informativo DeRE. |
+| 104935 | 134472 | 10.6A-11 | 05/10/2026 | Em Teste DEMO | Atualizar a tabela do imposto 64-SIMEI incluindo IBS e CBS e alterar o limite da |
+| 104948 | 134460 | 10.6A-11 | 02/10/2026 | Em Teste DEMO | Atualizar a "Tabela de Classifica��o Tribut�ria IBS e CBS" conforme as atualiza� |
+| 104911 | 134455 | 10.6A-11 | 02/10/2026 | Em Teste DEMO | Atualizar as valida��es e o evento D-1011, conforme vers�o 1.3.0 da documenta��o |
+| 104651 | 134353 | 10.6A-10 | 29/09/2026 | Em Teste DEMO | Atualizar o endere�o do webservice da DeRE para enviar os eventos no ambiente of |
+| 104650 | 134263 | 10.6A-10 | 24/09/2026 | Em Teste DEMO | Atualizar o endere�o do webservice da DeRE para enviar os eventos no ambiente of |
+| 104475 | 133768 | 10.6A-11 | 03/09/2026 | Em Teste DEMO | PR-Incluir o c�digo de ajuste PR012000 em Movimentos/Outros/Impostos Lan�ados/Es |
+| 104881 | 133739 | 10.6A-11 | 02/09/2026 | Em Teste DEMO | Ajustar o sistema para acessar o portal de 'Servi�os da Receita Federal' em subs |
+| 104184 | 133730 | 10.6A-09 | 02/09/2026 | Em Teste DEMO | Adequar o sistema �s mudan�as ocorridas no Portal e-CAC, para que n�o apresente  |
+| 104798 | 133413 | 10.6A-11 | 19/08/2026 | Em Teste DEMO | Incluir o Plano Referencial da PREVIC para o informativo DeRE. |
+| 103890 | 133357 | 10.6A-10 | 18/08/2026 | Em Teste DEMO | Atualizar os arquivos XSD utilizados na valida��o da estrutura dos XMLs da EFD-R |
+| 104350 | 133317 | 10.6A-10 | 17/08/2026 | Em Teste DEMO | CE-Alterar o c�lculo do 8-DIFALI para opera��es destinadas a contribuinte do ICM |
+| 104722 | 133314 | 10.6A-11 | 14/08/2026 | Em Teste DEMO | MS-Atualizar os c�digos das tabelas 5.1.1 e 5.3 do ICMS, conforme Resolu��o SEFA |
+| 103848 | 133256 | 10.6A-10 | 13/08/2026 | Em Teste DEMO | Permitir informar mais de um s�cio como "Benefici�rio Final" no "Quadro Societ�r |
+| 103801 | 133207 | 10.6A-09 | 12/08/2026 | Em Teste DEMO | RJ-Alterar o sistema para n�o gerar mais o registro E113 do SPED Fiscal, quando  |
+| 104195 | 133203 | 10.6A-10 | 12/08/2026 | Em Teste DEMO | PE-Ajustar a escritura��o da NF-e de transfer�ncia de cr�dito fiscal entre matri |
+| 103899 | 133108 | 10.6A-09 | 07/08/2026 | Em Teste DEMO | MS-Gerar o registro E115 com os c�digos MS000001 e MS000002, conforme Resolu��o  |
+| 103934 | 133077 | 10.6A-09 | 07/08/2026 | Em Teste DEMO | MT-Incluir o c�digo de ajuste MT020027 em Movimentos/Outros/Impostos Lan�ados/Es |
+| 103884 | 133075 | 10.6A-09 | 07/08/2026 | Em Teste DEMO | GO-Incluir novos dispositivos para os c�digos GO020025, GO020026 e GO020027 para |
+| 103888 | 133072 | 10.6A-09 | 07/08/2026 | Em Teste DEMO | SP-Gerar os registros E112 e E113 vinculados ao ajuste lan�ado no E111 referente |
+| 103957 | 132994 | 10.6A-09 | 04/08/2026 | Em Teste DEMO | DF-Incluir o c�digo de ajuste DF020451 na tela de Impostos Lan�ados Estaduais, q |
+| 103594 | 132921 | 10.6A-10 | 31/07/2026 | Em Teste DEMO | Remover a op��o "Gerar os registros U100 e U150 com o Balan�o patrimonial e a De |
+| 103498 | 132877 | 10.6A-08 | 30/07/2026 | Em Teste DEMO | RJ-Alterar o sistema para incluir novos c�digos de valores declarat�rios e retir |
+| 104434 | 132839 | 10.6A-11 | 28/07/2026 | Em Teste DEMO | TO-Adequar o sistema para gerar o novo campo 'IND_BENEFICIO' no informativo SPED |
+| 104288 | 132827 | 10.6A-10 | 28/07/2026 | Em Teste DEMO | RS-Adequar o sistema para gerar o novo campo 'IND_BENEFICIO' no informativo SPED |
+| 104377 | 132824 | 10.6A-11 | 28/07/2026 | Em Teste DEMO | PI-Adequar o sistema para gerar o novo campo 'IND_BENEFICIO' no informativo SPED |
+| 104474 | 132822 | 10.6A-11 | 28/07/2026 | Em Teste DEMO | PE-Adequar o sistema para gerar o novo campo 'IND_BENEFICIO' no informativo SPED |
+| 104494 | 132821 | 10.6A-11 | 28/07/2026 | Em Teste DEMO | PR-Adequar o sistema para gerar o novo campo "IND_BENEFICIO" no informativo SPED |
+| 104300 | 132820 | 10.6A-10 | 28/07/2026 | Em Teste DEMO | PB-Adequar o sistema para gerar o novo campo 'IND_BENEFICIO' no informativo SPED |
+| 104286 | 132818 | 10.6A-10 | 28/07/2026 | Em Teste DEMO | PA-Adequar o sistema para gerar o novo campo 'IND_BENEFICIO' no informativo SPED |
+| 104283 | 132817 | 10.6A-10 | 28/07/2026 | Em Teste DEMO | MG-Adequar o sistema para gerar o novo campo 'IND_BENEFICIO' no informativo SPED |
+| 104531 | 132816 | 10.6A-11 | 28/07/2026 | Em Teste DEMO | MS-Adequar o sistema para gerar o novo campo "IND_BENEFICIO" do SPED Fiscal a pa |
+| 104598 | 132811 | 10.6A-11 | 28/07/2026 | Em Teste DEMO | DF-Adequar o sistema para gerar o novo campo "IND_BENEFICIO" do SPED Fiscal a pa |
+| 104586 | 132809 | 10.6A-11 | 28/07/2026 | Em Teste DEMO | BA-Adequar o sistema para gerar o novo campo "IND_BENEFICIO" do SPED Fiscal a pa |
+| 104311 | 132808 | 10.6A-10 | 28/07/2026 | Em Teste DEMO | AM-Adequar o sistema para gerar o novo campo 'IND_BENEFICIO' no informativo SPED |
+| 104459 | 132807 | 10.6A-11 | 28/07/2026 | Em Teste DEMO | AP-Adequar o sistema para gerar o novo campo 'IND_BENEFICIO' no informativo SPED |
+| 104465 | 132805 | 10.6A-11 | 28/07/2026 | Em Teste DEMO | AL-Adequar o sistema para gerar o novo campo "IND_BENEFICIO" do SPED Fiscal a pa |
+| 104496 | 132804 | 10.6A-11 | 28/07/2026 | Em Teste DEMO | AC-Adequar o sistema para gerar o novo campo "IND_BENEFICIO" do SPED Fiscal a pa |
+| 103842 | 132765 | 10.6A-09 | 27/07/2026 | Em Teste DEMO | Atualizar os v�nculos de cClassTrib e CST dos NCMs na tabela padr�o "Tabela cCla |
+| 103348 | 132691 | 10.6A-08 | 23/07/2026 | Em Teste DEMO | Atualizar o registro 0000 do SPED ECF conforme a atualiza��o de 23/07/2026. |
+| 103555 | 132681 | 10.6A-08 | 23/07/2026 | Em Teste DEMO | PR-Alterar o sistema com os c�digos de ajustes conforme Tabela 5.1.1 - Tabela de |
+| 103404 | 132609 | 10.6A-09 | 22/07/2026 | Em Teste DEMO | MT-Criar a op��o "Cr�dito ICMS Ativo Imobilizado vinculado ao PRODEIC Investe -  |
+| 103329 | 132604 | 10.6A-08 | 21/07/2026 | Em Teste DEMO | PR-Atualizar a rela��o de ajustes dispon�veis na coluna Valores Declarat�rios do |
+| 103360 | 132563 | 10.6A-09 | 21/07/2026 | Em Teste DEMO | Atualizar a tabela de c�digo de receita do registro Y570 do SPED ECF.  |
+| 103745 | 132552 | 10.6A-09 | 21/07/2026 | Em Teste DEMO | CE-Incluir o c�digo de ajuste CE030012 no registro E111 do SPED Fiscal quando la |
+| 103808 | 132551 | 10.6A-09 | 21/07/2026 | Em Teste DEMO | Criar op��o para adotar a base direta no c�lculo dos impostos 133-PIS Importa��o |
+| 103615 | 132488 | 10.6A-09 | 17/07/2026 | Em Teste DEMO | Incluir uma nova coluna de 'Redu��o de 75%' para c�lculo do Lucro da Explora��o  |
+| 103585 | 132450 | 10.6A-09 | 16/07/2026 | Em Teste DEMO | MT-Alterar a escritura��o no SPED Fiscal do cr�dito do ICMS monof�sico para os p |
+| 103176 | 132431 | 10.6A-08 | 15/07/2026 | Em Teste DEMO | Atualizar as tabelas do SPED ECF, registro M300 e M350, conforme tabela din�mica |
+| 104952 | 132409 | 10.6A-11 | 15/07/2026 | Em Teste DEMO | Ajustar o Simples Nacional para considerar os 12 meses antecedentes ao m�s anter |
+| 103192 | 132267 | 10.6A-09 | 08/07/2026 | Em Teste DEMO | Ajustar importa��o dos registros M010 e M410 do SPED ECF quando se tratar do inc |
+| 103023 | 132247 | 10.6A-07 | 08/07/2026 | Em Teste DEMO | MT-Gerar o ajuste MT10001003 referente ao cr�dito presumido de 20% do valor do I |
+| 103161 | 132200 | 10.6A-08 | 07/07/2026 | Em Teste DEMO | RS-Gerar a GIA-Autom�tica para estabelecimentos com atividade econ�mica principa |
+| 103110 | 132178 | 10.6A-08 | 06/07/2026 | Em Teste DEMO | PR-Alterar o sistema para gerar o registro E113 no SPED Fiscal para os lan�ament |
+| 103198 | 132177 | 10.6A-08 | 06/07/2026 | Em Teste DEMO | MS-Alterar a escritura��o do Cr�dito Presumido de Hortifrutigranjeiros, para ger |
+| 103131 | 132159 | 10.6A-08 | 03/07/2026 | Em Teste DEMO | Atualizar a 'Tabela de Classifica��o Tribut�ria IBS e CBS', a 'Tabela de V�nculo |
+| 103095 | 132158 | 10.6A-08 | 03/07/2026 | Em Teste DEMO | Atualizar registros P200, P400, X375, X371 e planos referenciais do SPED ECF con |
+| 104214 | 132143 | 10.6A-10 | 03/07/2026 | Em Teste DEMO | Ajustar a apura��o, pagamento de impostos, relat�rios e contabiliza��o do impost |
+| 104634 | 132115 | 10.6A-11 | 02/07/2026 | Em Teste DEMO | Retirar a mensagem interrogativa apresentada na gera��o do SPED Fiscal, para emp |
+| 103950 | 132005 | 10.6A-09 | 29/06/2026 | Em Teste DEMO | SP-Gerar o c�digo SP120702 para o lan�amento de ajustes de Outros cr�ditos de SU |
+| 103376 | 131986 | 10.6A-09 | 26/06/2026 | Em Teste DEMO | Atualizar o plano referencial do Banco Central (a partir de 2025), conforme as I |
+| 104191 | 131979 | 10.6A-10 | 26/06/2026 | Em Teste DEMO | MT-Alterar o sistema referente � apropria��o do cr�dito de ICMS em 1/48, e gerar |
+| 104346 | 131835 | 10.6A-11 | 22/06/2026 | Em Teste DEMO | Permitir excluir da base de c�lculo estimada do IRPJ 75% das receitas provenient |
+| 103912 | 131815 | 10.6A-09 | 22/06/2026 | Em Teste DEMO | Alterar o sistema para permitir, por meio de op��o no acumulador, que determinad |
+| 102644 | 131811 | 10.6A-07 | 22/06/2026 | Em Teste DEMO | MT-Atualizar a tabela de c�digo de ajuste na tela de Lan�amentos de Valores Decl |
+| 102767 | 131804 | 10.6A-07 | 19/06/2026 | Em Teste DEMO | Atualizar tabelas do informativo SPED ECF atualiza��o 22/06/2026. |
+| 103032 | 131742 | 10.6A-08 | 18/06/2026 | Em Teste DEMO | Alterar o sistema para que a op��o 'N�o considerar saldo credor de per�odos ante |
+| 103439 | 131738 | 10.6A-09 | 18/06/2026 | Em Teste DEMO | SC-Alterar a descri��o da base legal relacionada ao Cr�dito Presumido Bares, Res |
+| 104139 | 131700 | 10.6A-11 | 17/06/2026 | Em Teste DEMO | RS-Gerar o c�digo de ajuste RS030040 no registro E115 do SPED Fiscal quando houv |
+| 102553 | 131600 | 10.6A-07 | 12/06/2026 | Em Teste DEMO | Tornar opcional a gera��o do tipo de isen��o '12' para a natureza de rendimento  |
+| 104147 | 131578 | 10.6A-10 | 11/06/2026 | Em Teste DEMO | MT - Possibilitar o aproveitamento de cr�dito de ICMS a partir do in�cio efetivo |
+| 103120 | 131481 | 10.6A-08 | 09/06/2026 | Em Teste DEMO | Atualizar a tabela de produtos para gera��o do I-SIMP, conforme Tabela de C�digo |
+| 102593 | 131344 | 10.6A-07 | 03/06/2026 | Em Teste DEMO | RS-Alterar o sistema para que atualize as vig�ncias dos c�digos do anexo VA e VB |
+| 103082 | 131340 | 10.6A-08 | 02/06/2026 | Em Teste DEMO | Permitir o aproveitamento dos cr�ditos das devolu��es maiores que as vendas no c |
+| 103311 | 131301 | 10.6A-10 | 02/06/2026 | Em Teste DEMO | Implementar o plano referencial de Entidades Fechadas de Previd�ncia Complementa |
+| 102414 | 131249 | 10.6A-08 | 01/06/2026 | Em Teste DEMO | Impedir os lan�amentos dos incentivos PRONON e PRONAS/PCD a partir de 01/2027 co |
+| 102350 | 131231 | 10.6A-07 | 29/05/2026 | Em Teste DEMO | Atualizar as tabelas do SPED ECF, registro M350, conforme tabela din�mica de 28/ |
+| 102349 | 131230 | 10.6A-07 | 29/05/2026 | Em Teste DEMO | Atualizar as tabelas do SPED ECF, registro M350, conforme tabela din�mica de 28/ |
+| 103634 | 131201 | 10.6A-09 | 28/05/2026 | Em Teste DEMO | Alterar o sistema para considerar o NCM 8505.90.19 na guia INSS Receita Bruta do |
+| 104394 | 131158 | 10.6A-10 | 27/05/2026 | Em Teste DEMO | RN-Alterar o percentual de cr�dito de ICMS nas entradas de fornecedor atacadista |
 | 102068 | 131055 | 10.6A-06 | 25/05/2026 | Em Teste DEMO | Ajustar a comunica��o com o webservice no envio da DIRBI via API. |
+| 102844 | 130978 | 10.6A-08 | 21/05/2026 | Em Teste DEMO | MT-Atualizar a listagem de c�digos de ajuste dos lan�amentos realizados em Movim |
+| 103517 | 130928 | 10.6A-09 | 20/05/2026 | Em Teste DEMO | Permitir efetuar lan�amento de distribui��o de lucros e dividendos tributados pa |
 | 101806 | 130832 |  | 18/05/2026 | Aguardando Resposta do Desenvolvimento DEMO | Ajustar o envio da guia DAS conforme as altera��es ocorridas no Captcha do PGDAS |
+| 101942 | 130830 | 10.6A-07 | 18/05/2026 | Em Teste DEMO | RN-Atualizar a Tabela de C�digos de Ajustes do SPED Fiscal nos lan�amentos efetu |
+| 103351 | 130828 | 10.6A-08 | 18/05/2026 | Em Teste DEMO | MS-Alterar o c�digo de ajuste do Incentivo do Programa de Fomento � Industrializ |
+| 102419 | 130808 | 10.6A-07 | 15/05/2026 | Em Teste DEMO | Criar simula��o de c�lculo da CSLL e do IRPJ desconsiderando exclus�es de benef� |
 | 101853 | 130794 | 10.6A-06 | 15/05/2026 | Em Teste DEMO | Remover linhas de c�lculo referente ao Programa Perse no registro N610 do SPED E |
+| 102558 | 130762 | 10.6A-07 | 14/05/2026 | Em Teste DEMO | RJ-Ajustar os c�digos dos registros E111/E115 do SPED Fiscal para o Regime espec |
+| 103332 | 130726 | 10.6A-09 | 13/05/2026 | Em Teste DEMO | MG-Alterar o sistema para desconsiderar os lan�amentos de entradas realizados co |
+| 102639 | 130722 | 10.6A-07 | 13/05/2026 | Em Teste DEMO | Incluir no sistema o NCM 5903.90.90 conforme retifica��o do Ato Declarat�rio Exe |
+| 103186 | 130685 | 10.6A-09 | 12/05/2026 | Em Teste DEMO | Controlar o aproveitamento do incentivo fiscal PAT, limitando sua utiliza��o aos |
+| 103465 | 130680 | 10.6A-09 | 12/05/2026 | Em Teste DEMO | MS-Alterar o c�lculo do estorno do cr�dito presumido de hortifrutigranjeiros con |
+| 102721 | 130659 | 10.6A-08 | 11/05/2026 | Em Teste DEMO | RJ-Adequar o sistema para permitir realizar lan�amentos de ajustes de 'Outros cr |
 | 101810 | 130657 | 10.6A-06 | 11/05/2026 | Em Teste DEMO | Atualizar os c�digos de Natureza da Receita para o CST 07, conforme vers�o 1.0.4 |
 | 101855 | 130630 | 10.6A-06 | 08/05/2026 | Em Teste DEMO | Gerar a TAG 'rendIsento' no informativo EFD-Reinf, para rendimentos isentos que  |
+| 102580 | 130613 | 10.6A-07 | 07/05/2026 | Em Teste DEMO | PR-Disponibilizar os c�digos de ajuste PR021087 e PR011087 para lan�amento em Mo |
+| 103736 | 130592 | 10.6A-09 | 06/05/2026 | Em Teste DEMO | SC-Alterar o c�lculo do Cr�dito presumido ao estabelecimento abatedor de gado bo |
+| 102337 | 130591 | 10.6A-07 | 06/05/2026 | Em Teste DEMO | BA-Incluir o c�digo de ajuste BA040050 na tela de Impostos Lan�ados. |
 | 101885 | 130585 | 10.6A-06 | 05/05/2026 | Em Teste DEMO | Adequar os c�lculos do Lucro da Explora��o e dos incentivos fiscais conforme a L |
+| 103759 | 130566 | 10.6A-09 | 05/05/2026 | Em Teste DEMO | RS-Gerar o registro G605 da DeSTDA com os valores de devolu��es do imposto 8-DIF |
 | 101592 | 130556 | 10.6A-05 | 05/05/2026 | Em Teste DEMO | Atualizar tabelas do informativo SPED ECF conforme tabela din�mica de 30/04/2026 |
+| 102699 | 130535 | 10.6A-08 | 04/05/2026 | Em Teste DEMO | SP-Gerar o registro do DIFAL E300 para a UF Origem mesmo a partir de 2019, evita |
+| 102438 | 130517 | 10.6A-07 | 04/05/2026 | Em Teste DEMO | RO-Permitir o c�lculo do imposto 165-FIDER para o cr�dito presumido nas sa�das i |
+| 102325 | 130494 | 10.6A-07 | 30/04/2026 | Em Teste DEMO | Alterar as dedu��es de impostos da base de c�lculo da CBS no per�odo igual ou po |
+| 102671 | 130479 | 10.6A-07 | 29/04/2026 | Em Teste DEMO | BA-Alterar o sistema para gerar os documentos com esp�cie NFCom - modelo 62 no r |
 | 101668 | 130465 | 10.6A-05 | 29/04/2026 | Em Teste DEMO | Considerar as devolu��es de vendas e os devidos valores dos CT-es substitutos e  |
 | 101928 | 130442 | 10.6A-06 | 28/04/2026 | Em Teste DEMO | Realizar altera��es da Lei Complementar 224/2025 no SPED ECF (Leiaute 12), confo |
+| 101584 | 130433 | 10.6A-07 | 28/04/2026 | Em Teste DEMO | RO-Gerar o registro E112 no SPED Fiscal para lan�amentos de ajustes gerados no r |
+| 103326 | 130402 | 10.6A-08 | 27/04/2026 | Em Teste DEMO | SP-Alterar o sistema para que ao calcular o Cr�dito Outorgado de Empresas T�xtei |
+| 103323 | 130399 | 10.6A-08 | 27/04/2026 | Em Teste DEMO | PR-Alterar o sistema para gerar no SPED Fiscal as notas fiscais com CFOP 5-601. |
 | 101790 | 130298 | 10.6A-06 | 22/04/2026 | Em Teste DEMO | Adequar os informativos aos reflexos decorrentes das altera��es na redu��o linea |
 | 101561 | 130179 | 10.6A-06 | 17/04/2026 | Em Teste DEMO | MS-Alterar a escritura��o do Cr�dito Presumido de Hortifrutigranjeiros, conforme |
 | 101605 | 130149 | 10.6A-06 | 16/04/2026 | Em Teste DEMO | Atualizar a 'Tabela de Classifica��o Tribut�ria IBS e CBS', a 'Tabela de V�nculo |
 | 101313 | 130132 | 10.6A-05 | 15/04/2026 | Em Teste DEMO | Criar contas para o plano referencial Pessoa Jur�dica Financeira (A partir de 20 |
-| 101706 | 130025 | 10.6A-07 | 13/04/2026 | Respondido Gerente de Testes | PR-Habilitar a guia 'Detalhamento' para alguns códigos nos lançamentos de ajuste |
+| 101706 | 130025 | 10.6A-07 | 13/04/2026 | Em Teste DEMO | PR-Habilitar a guia 'Detalhamento' para alguns c�digos nos lan�amentos de ajuste |
+| 102702 | 129983 | 10.6A-08 | 10/04/2026 | Em Teste DEMO | Incluir na tabela de servi�os da guia SPED do cadastro de Produtos o servi�o 11. |
+| 103733 | 129967 | 10.6A-09 | 09/04/2026 | Em Teste DEMO | SP-Alterar o sistema referente � apropria��o do cr�dito do estoque de mercadoria |
 | 101796 | 129931 | 10.6A-06 | 08/04/2026 | Em Teste DEMO | Calcular a redu��o linear de 10% nos incentivos e benef�cios tribut�rios de isen |
+| 103493 | 129835 | 10.6A-09 | 06/04/2026 | Em Teste DEMO | MT-Incluir o cr�dito de CIAP (Controle de Cr�dito de ICMS do Ativo Permanente) n |
 | 101048 | 129824 | 10.6A-04 | 02/04/2026 | Em Teste DEMO | Atualizar tabelas do informativo SPED ECF. |
+| 101696 | 129812 | 10.6A-07 | 02/04/2026 | Em Teste DEMO | Alterar o c�lculo do cr�dito presumido da Lei 12.865/13, conforme a redu��o line |
 | 101044 | 129794 | 10.6A-04 | 01/04/2026 | Em Teste DEMO | Atualizar tabelas do informativo SPED ECF. |
 | 101046 | 129742 | 10.6A-04 | 01/04/2026 | Em Teste DEMO | Adequar a tela de ajustes de PIS/COFINS incluindo as novas origens observando a  |
+| 102125 | 129680 | 10.6A-07 | 30/03/2026 | Em Teste DEMO | RJ-Alterar o sistema permitindo definir a al�quota do imposto 154-FOT no acumula |
+| 102975 | 129635 | 10.6A-08 | 30/03/2026 | Em Teste DEMO | SC-Alterar o sistema para calcular o FUNDOSOCIAL quando possuir lan�amento de aj |
+| 102822 | 129598 | 10.6A-08 | 27/03/2026 | Em Teste DEMO | SC-Considerar os lan�amentos realizamos para CFOP 7949 no quadro 48 da DIME quan |
+| 101653 | 129554 | 10.6A-07 | 26/03/2026 | Em Teste DEMO | Alterar a nomenclatura de alguns benef�cios da DIRBI conforme IN RFB n� 2198/202 |
+| 103053 | 129522 | 10.6A-09 | 25/03/2026 | Em Teste DEMO | MG-Calcular o estorno do FEM nas devolu��es internas de vendas e gerar o ajuste  |
+| 102785 | 129520 | 10.6A-08 | 25/03/2026 | Em Teste DEMO | GO-Alterar o sistema para n�o gerar o registro E115 com o ajuste GO000099 quando |
 | 100726 | 129393 | 10.6A-04 | 23/03/2026 | Em Teste DEMO | Ajustar o sistema para que consiga seguir no captcha do portal na DEFIS no Dom�n |
+| 101011 | 129356 | 10.6A-07 | 20/03/2026 | Em Teste DEMO | SP-Adequar o sistema para permitir realizar lan�amentos de ajustes de 'Outros d� |
+| 102507 | 129278 | 10.6A-07 | 19/03/2026 | Em Teste DEMO | RJ-Alterar o sistema para n�o gerar o registro C197 com o c�digo RJ71000002 quan |
+| 102531 | 129165 | 10.6A-07 | 17/03/2026 | Em Teste DEMO | GO-Alterar o sistema para que as notas de servi�os tomados n�o sejam considerada |
 | 100757 | 129164 | 10.6A-04 | 17/03/2026 | Em Teste DEMO | Atualizar a tabela de NCM conforme Ato Declarat�rio Executivo RFB N� 001, de 30  |
+| 101951 | 129142 | 10.6A-07 | 16/03/2026 | Em Teste DEMO | CE-Alterar o comportamento da Transfer�ncia de saldo credor do ICMS para que con |
 | 100741 | 129097 | 10.6A-05 | 13/03/2026 | Em Teste DEMO | MS-Alterar o sistema para gerar os ajustes MS10080000 e MS010011 no SPED Fiscal, |
+| 103068 | 129060 | 10.6A-08 | 12/03/2026 | Em Teste DEMO | Permitir escriturar lan�amentos de sa�das e servi�os com o imposto 169-PMC/SCP,  |
+| 103028 | 129059 | 10.6A-08 | 12/03/2026 | Em Teste DEMO | PR-Permitir o aproveitamento do cr�dito de ICMS monof�sico sobre combust�veis pa |
+| 102646 | 129024 | 10.6A-08 | 11/03/2026 | Em Teste DEMO | Ajustar o evento R-4020 da EFD-Reinf para que a base de c�lculo seja gerada nas  |
+| 102486 | 128940 | 10.6A-08 | 10/03/2026 | Em Teste DEMO | Alterar o sistema para permitir gravar o lan�amento de entrada com o imposto 63- |
 | 101354 | 128938 | 10.6A-05 | 10/03/2026 | Em Teste DEMO | PI-Incluir o c�digo de ajuste PI020062 na tela de Impostos Lan�ados Estaduais, q |
 | 100423 | 128936 |  | 10/03/2026 | Aguardando Resposta do Desenvolvimento DEMO | Ajustar o sistema para que consiga seguir no captcha para emiss�o do DAS, DEFIS  |
 | 100418 | 128885 | 10.6A-04 | 06/03/2026 | Em Teste DEMO | SC-Atualizar os c�digos de ajuste do SPED Fiscal referente Cr�dito Presumido ao  |
+| 102323 | 128859 | 10.6A-07 | 06/03/2026 | Em Teste DEMO | Alterar as dedu��es de impostos da base de c�lculo da CBS no per�odo de 2027 do  |
 | 100445 | 128857 | 10.6A-04 | 05/03/2026 | Em Teste DEMO | MG-Ajustar o sistema para atender a prorroga��o dos prazos tribut�rios para empr |
 | 101384 | 128845 | 10.6A-06 | 05/03/2026 | Em Teste DEMO | SC-Atualizar os c�digos de ajuste de ICMS da Tabela 5.2, conforme Correio Eletr� |
 | 101299 | 128827 | 10.6A-05 | 05/03/2026 | Em Teste DEMO | Alterar o sistema para permitir a utiliza��o do tipo de isen��o 2 - Di�ria de vi |
@@ -41,20 +166,26 @@
 | 101058 | 128657 | 10.6A-05 | 02/03/2026 | Em Teste DEMO | Ajustar o comprovante anual para que gere os rendimentos isentos de distribui��o |
 | 100297 | 128624 | 10.6A-03 | 27/02/2026 | Em Teste DEMO | TO-Ajustar o sistema para n�o gerar o segmento G no informativo DIF para os CNAE |
 | 100499 | 128590 | 10.6A-04 | 27/02/2026 | Em Teste DEMO | MS-Alterar o sistema para adequa��o �s novas IE's do estado do Mato Grosso do Su |
+| 102109 | 128578 | 10.6A-07 | 26/02/2026 | Em Teste DEMO | Gerar as informa��es de despesas com plano de sa�de lan�adas na escrita no quadr |
 | 100773 | 128556 | 10.6A-04 | 26/02/2026 | Em Teste DEMO | Criar novas al�quotas de CSLL a partir de 04/2026 conforme Lei Complementar 224/ |
+| 102224 | 128540 | 10.6A-07 | 26/02/2026 | Em Teste DEMO | MS-Alterar o sistema para gerar o Bloco K do SPED Fiscal, quando o imposto 1-ICM |
 | 100608 | 128452 | 10.6A-05 | 25/02/2026 | Em Teste DEMO | Alterar a al�quota do imposto 28-FUNRURAL aplicando a majora��o de 10% conforme  |
 | 100110 | 128384 | 10.6A-03 | 24/02/2026 | Em Teste DEMO | Atualizar a vers�o do programa de envio da DIOPS. |
 | 100853 | 128376 | 10.6A-05 | 24/02/2026 | Em Teste DEMO | RS-Alterar o sistema para que seja gerado o registro E311 do SPED Fiscal pelo la |
 | 100847 | 128299 | 10.6A-05 | 23/02/2026 | Em Teste DEMO | MT-Ajustar a escritura��o das opera��es de devolu��es de mercadorias do ativo im |
+| 102786 | 128238 | 10.6A-07 | 20/02/2026 | Em Teste DEMO | Permitir a importa��o dos contratos de intermedia��o na DIMOB pela data do contr |
+| 102222 | 128200 | 10.6A-07 | 19/02/2026 | Em Teste DEMO | MG-Alterar o sistema para gerar o ajuste MG23000998 no SPED Fiscal, para empresa |
 | 100104 | 128116 | 10.6A-04 | 18/02/2026 | Em Teste DEMO | Atualizar as bases legais dos Comprovantes Anuais de Reten��o, substituindo a re |
 | 100658 | 128115 | 10.6A-04 | 18/02/2026 | Em Teste DEMO | Adequar o sistema ao encerramento do benef�cio fiscal PERSE a partir de 04/2025, |
 | 100236 | 128036 | 10.6A-04 | 13/02/2026 | Em Teste DEMO | Aplicar redu��o linear de 10% aos incentivos fiscais a partir de 2026, conforme  |
+| 102150 | 127975 | 10.6A-07 | 13/02/2026 | Em Teste DEMO | SC-Alterar o comportamento do sistema para permitir efetuar o lan�amento de CT-e |
 | 99880 | 127945 | 10.6A-03 | 12/02/2026 | Em Teste DEMO | Atualizar o informativo SPED ECF para o leiaute 12 conforme manual de orienta��o |
 | 100858 | 127709 | 10.6A-04 | 06/02/2026 | Em Teste DEMO | Adequar SPED ECF ao encerramento do Programa PERSE a partir de 04/2025, conforme |
 | 100615 | 127678 | 10.6A-05 | 06/02/2026 | Em Teste DEMO | Alterar o sistema para n�o deduzir a reten��o de CSLL no campo 04 do registro F6 |
 | 99883 | 127671 | 10.6A-03 | 06/02/2026 | Em Teste DEMO | RS-Alterar o sistema para que atualize as vig�ncias dos c�digos do anexo VA e VB |
 | 99772 | 127605 | 10.6A-02 | 05/02/2026 | Em Teste DEMO | SC-Alterar os percentuais do Cr�dito Presumido ao estabelecimento abatedor de ga |
 | 99915 | 127541 | 10.6A-03 | 04/02/2026 | Em Teste DEMO | RN-Alterar o percentual de cr�dito nas aquisi��es de produtos da ind�stria local |
+| 102148 | 127538 | 10.6A-07 | 04/02/2026 | Em Teste DEMO | MG-Alterar o sistema para gerar a escritura��o consolidada no SPED Fiscal, para  |
 | 100483 | 127536 | 10.6A-04 | 04/02/2026 | Em Teste DEMO | Gerar os registros C500 e C600 para notas modelo 'Nota Fiscal da �gua e Saneamen |
 | 99656 | 127399 | 10.6A-02 | 02/02/2026 | Em Teste DEMO | Ajustar o sistema para observar as altera��es recentes do MIT no site. |
 | 99870 | 127359 | 10.6A-03 | 02/02/2026 | Em Teste DEMO | RJ-Alterar o sistema para n�o calcular o estorno do cr�dito presumido RIOLOG - L |
@@ -93,6 +224,7 @@
 | 98947 | 125271 | 10.6A-02 | 10/12/2025 | Em Teste DEMO | BA/RS/SC/SP-Alterar o sistema para gerar a escritura��o consolidada no SPED Fisc |
 | 98616 | 125182 | 10.6A-01 | 08/12/2025 | Em Teste DEMO | Atualizar automaticamente os valores das Tabelas do MEI conforme o Sal�rio M�nim |
 | 100988 | 125146 | 10.6A-05 | 08/12/2025 | Em Teste DEMO | Alterar o sistema para calcular o valor dos contratos de Empresas Simples de Cr� |
+| 104384 | 125088 | 10.6A-10 | 05/12/2025 | Em Teste DEMO | Ajustar a base de c�lculo do IBS e da CBS para considerar o IS.   |
 | 98664 | 125077 | 10.6A-04 | 05/12/2025 | Em Teste DEMO | MT-Alterar o sistema para tornar opcionais os campos referentes � GIA-ICMS para  |
 | 99837 | 125027 | 10.6A-03 | 03/12/2025 | Em Teste DEMO | RS-Alterar o c�lculo do imposto 8-DIFALI por produto, referente a aquisi��o de f |
 | 100020 | 124951 | 10.6A-04 | 02/12/2025 | Em Teste DEMO | GO-Alterar o sistema para que o 'Cr�dito presumido PROTEGE' e os lan�amentos rea |

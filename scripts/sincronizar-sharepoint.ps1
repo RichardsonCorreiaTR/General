@@ -4,7 +4,7 @@
 # faz upload automatico para o site SharePoint.
 #
 # CONTEXTO:
-#   Repo Git principal: C:\1 - A\B\Programas\General  (NAO sincronizado)
+#   Repo Git principal: C:\CursorEscrita\General  (NAO sincronizado)
 #   Espelho SharePoint: C:\Users\<user>\OneDrive - Thomson Reuters Incorporated\
 #                       CursorEscrita - CursorEscrita\General  (sincronizado)
 #
@@ -87,7 +87,6 @@ $arqsCopia = @(
     "scripts\Publicar-LogAnalista.ps1",
     "scripts\agendar-atualizacao.ps1",
     "scripts\atualizar-silencioso.ps1",
-    "scripts\atualizar-codigo.ps1",                 # v2.4.38: -BranchConceito + config
     # --- Projeto-filho config ---
     "projeto-filho\config\VERSION.json",
     "projeto-filho\config\analista.json",

@@ -1,14 +1,12 @@
 ﻿# SAIL Descartadas - Escrita Fiscal
 
-> Atualizado em: 14/07/2026 18:03
-> Total SAIs unicas: 82
+> Atualizado em: 01/12/2026 11:25
+> Total SAIs unicas: 80
 
 | SAI | PSAI | Versao | Cadastro | Situacao | Descricao (resumo) |
 |-----|------|--------|----------|----------|-------------------|
-| 0 | 130262 |  | 22/04/2026 | ID 0 | - |
+| 0 | 135465 |  | 17/11/2026 | ID 0 | - |
 | 101157 | 129940 |  | 08/04/2026 | SAI Aprovada | Implementar o arquivo de envio do 'Evento: 211120 - Destina��o de item para cons |
-| 98466 | 119542 |  | 22/05/2025 | Aguardando Resposta do Desenvolvimento DEMO | Implementar a estrutura e emissão do Demonstrativo de Fluxo de Caixa (DFC) pelo  |
-| 97772 | 119540 |  | 22/05/2025 | Aguardando Resposta do Desenvolvimento DEMO | Implementar a estrutura e emissão do Demonstrativo de Fluxo de Caixa (DFC) pelo  |
 | 91722 | 116008 |  | 21/01/2025 | SAI Aprovada | Garantir que o novo modelo de Nota Fiscal Fatura de Servi�os de Comunica��o Elet |
 | 90935 | 114573 |  | 14/11/2024 | SAI Aprovada | RJ-Implementar a escritura��o do FECP por meio de sub-apura��o - Resolu��o SEFAZ |
 | 90675 | 107262 |  | 05/03/2024 | SAI Aprovada | RS-Implementar o c�lculo do Fundo de Reforma conforme Instru��o Normativa RE 30/ |

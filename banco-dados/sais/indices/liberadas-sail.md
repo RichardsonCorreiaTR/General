@@ -1,19 +1,72 @@
 ﻿# SAIL Liberadas - Escrita Fiscal
 
-> Atualizado em: 14/07/2026 18:03
-> Total SAIs unicas: 1708
+> Atualizado em: 01/12/2026 11:25
+> Total SAIs unicas: 1760
 
 | SAI | PSAI | Versao | Cadastro | Situacao | Descricao (resumo) |
 |-----|------|--------|----------|----------|-------------------|
+| 105642 | 135590 | 10.6A-12 | 23/11/2026 | Respondido Gerente de Produto | Liberar as funcionalidades da API de débitos da apuração assistida da CBS e demo |
+| 105463 | 135401 | 10.6A-11 | 13/11/2026 | Em Teste DEMO | Liberar o tempo trabalhado na vers�o nas altera��es do evento D-2101 da DeRE. |
+| 105402 | 135333 | 10.6A-11 | 11/11/2026 | Em Teste DEMO | Liberar o envio dos eventos "D-1198-Reabertura de Per�odo de Apura��o" e "D-1199 |
+| 105072 | 134894 | 10.6A-11 | 23/10/2026 | Em Teste DEMO | Realizar testes no SPED Cont�bil e SPED ECF devido a implementa��o da NF-e ABI p |
+| 104990 | 134799 | 10.6A-11 | 20/10/2026 | Em Teste DEMO | Liberar o envio do evento D-1106-Identifica��o de Aplica��es Financeiras para o  |
+| 104988 | 134795 | 10.6A-11 | 20/10/2026 | Em Teste DEMO | Implementar o envio do evento D-1101-Balancete Mensal para o informativo Declara |
+| 104969 | 134774 | 10.6A-11 | 20/10/2026 | Em Teste DEMO | Implementar a comunica��o com webservice para envio do evento D-1199-Fechamento  |
+| 104904 | 134702 | 10.6A-11 | 15/10/2026 | Em Teste DEMO | Implementar o evento D-1121-Rela��o de Dedu��es Utilizadas na Apura��o no inform |
+| 104946 | 134587 | 10.6A-11 | 08/10/2026 | Em Teste DEMO | Implementar no sistema a Nota Fiscal Eletr�nica de Aliena��o de Bens Im�veis (NF |
+| 104478 | 134138 | 10.6A-10 | 18/09/2026 | Em Teste DEMO | Implementar a comunica��o com webservice para envio do evento D-1199-Fechamento  |
+| 104410 | 134045 | 10.6A-10 | 16/09/2026 | Em Teste DEMO | Implementar o envio dos eventos de D-1198-Reabertura de Per�odo de Apura��o e D- |
+| 104951 | 133970 | 10.6A-11 | 11/09/2026 | Em Teste DEMO | Implementar o lan�amento das notas de d�bito 01, 02, 03, 07, 08 e 09 cfe NT 2025 |
+| 104514 | 133935 | 10.6A-10 | 11/09/2026 | Em Teste DEMO | Implementar o evento D-1121-Rela��o de Dedu��es Utilizadas na Apura��o no inform |
+| 104914 | 133891 | 10.6A-11 | 09/09/2026 | Em Teste DEMO | Liberar a funcionalidade de envio dos eventos para clientes e excluir o evento:  |
+| 104524 | 133781 | 10.6A-10 | 03/09/2026 | Em Teste DEMO | Implementar o envio do evento D-1106-Identifica��o de Aplica��es Financeiras, pa |
+| 104543 | 133627 | 10.6A-10 | 27/08/2026 | Em Teste DEMO | Implementar o envio do evento D-2101-D�bito em Opera��es com T�tulos de D�vida c |
+| 104480 | 133491 | 10.6A-10 | 24/08/2026 | Em Teste DEMO | Implementar Nota de D�bito 04-Multa e Juros, Nota de Cr�dito 03-Retorno por Recu |
+| 103953 | 133438 | 10.6A-09 | 20/08/2026 | Em Teste DEMO | Implementar no sistema a apura��o assistida da Reforma Tribut�ria do Consumo. |
+| 104940 | 133316 | 10.6A-11 | 17/08/2026 | Em Teste DEMO | Implementar o envio do 'Evento: 211130 - Imobiliza��o de item' pela tela da Apur |
+| 104488 | 133296 | 10.6A-11 | 14/08/2026 | Em Teste DEMO | Implementar no sistema a Nota Fiscal Eletr�nica de Aliena��o de Bens Im�veis (NF |
+| 103786 | 133239 | 10.6A-09 | 12/08/2026 | Em Teste DEMO | Implementar a comunica��o com webservice para envio dos eventos de tabela no inf |
+| 103784 | 133237 | 10.6A-09 | 12/08/2026 | Em Teste DEMO | Implementar os arquivos para envio dos eventos de tabela no informativo Declara� |
+| 103785 | 133236 | 10.6A-09 | 12/08/2026 | Em Teste DEMO | Implementar as telas para consulta dos eventos de tabela no informativo Declara� |
+| 104484 | 133030 | 10.6A-10 | 05/08/2026 | Em Teste DEMO | Implementar a natureza do movimento no cadastro das contas cont�beis e a guia "D |
+| 104479 | 133004 | 10.6A-10 | 04/08/2026 | Em Teste DEMO | Implementar o novo 'Evento: 112120-Importa��o em ALC/ZFM n�o convertida em isen� |
+| 103876 | 133001 | 10.6A-09 | 04/08/2026 | Em Teste DEMO | Incluir o Plano Referencial da SUSEP para o informativo DeRE. |
+| 104375 | 132942 | 10.6A-10 | 03/08/2026 | Em Teste DEMO | Implementar a compensa��o de PIS e COFINS do regime cumulativo no imposto 184-CB |
+| 104476 | 132668 | 10.6A-11 | 23/07/2026 | Em Teste DEMO | Implementar o c�lculo do cr�dito presumido do IBS/CBS para a revenda de ve�culos |
+| 104343 | 132433 | 10.6A-10 | 15/07/2026 | Em Teste DEMO | Implementar a compensa��o de PIS e COFINS do regime n�o-cumulativo no imposto 18 |
+| 103787 | 132231 | 10.6A-10 | 07/07/2026 | Em Teste DEMO | Implementar o envio do 'Evento: 211150 - Solicita��o de apropria��o de cr�dito p |
+| 102685 | 131752 | 10.6A-07 | 18/06/2026 | Em Teste DEMO | Implementar a forma de tributa��o 'TEF - Tributa��o Espec�fica de Futebol' no In |
+| 102556 | 131749 | 10.6A-07 | 18/06/2026 | Em Teste DEMO | Implementar o novo 'Evento: 112150 - Atualiza��o da data de previs�o de entrega' |
+| 102563 | 131709 | 10.6A-07 | 17/06/2026 | Em Teste DEMO | Implementar o plano referencial TEF - Tributa��o Espec�fica do Futebol e ajustar |
+| 102900 | 131309 | 10.6A-09 | 02/06/2026 | Em Teste DEMO | Implementar o envio do 'Evento: 112110 - Informa��o de efetivo pagamento integra |
+| 104891 | 131105 | 10.6A-11 | 26/05/2026 | Em Teste DEMO | Implementar o novo modelo de Nota Fiscal Eletr�nica do G�s - NFG�s, modelo 76. |
+| 103728 | 130982 | 10.6A-10 | 21/05/2026 | Em Teste DEMO | Implementar o c�lculo dos impostos IBS e CBS na importa��o de bens e servi�os. |
+| 104487 | 130917 | 10.6A-11 | 20/05/2026 | Em Teste DEMO | Implementar o tratamento do IBS e CBS monof�sico no sistema, conforme disposi��e |
+| 102484 | 130864 | 10.6A-08 | 18/05/2026 | Em Teste DEMO | Implementar o c�lculo do cr�dito presumido na aquisi��o de produtor n�o contribu |
+| 102214 | 130318 | 10.6A-08 | 23/04/2026 | Em Teste DEMO | Implementar o c�lculo dos impostos 183-IBS e 184-CBS na incorpora��o imobili�ria |
 | 101593 | 130263 | 10.6A-06 | 22/04/2026 | Em Teste DEMO | GO-Implementar o campo C�digo de Benef�cio Fiscal (cBenef) informado em NF-e e N |
+| 102874 | 130258 | 10.6A-09 | 22/04/2026 | Em Teste DEMO | Implementar o envio do 'Evento: 211130 - Imobiliza��o de item' conforme LC 214/2 |
 | 101369 | 130191 | 10.6A-06 | 17/04/2026 | Em Teste DEMO | Criar campo 'Adicional ao SENAI' na janela 'Consulta Apura��o de Tributos federa |
+| 101310 | 130088 | 10.6A-07 | 14/04/2026 | Em Teste DEMO | Implementar o arquivo de envio do 'Evento: 112140 - Fornecimento n�o realizado c |
+| 101306 | 130042 | 10.6A-08 | 13/04/2026 | Em Teste DEMO | Implementar o arquivo de envio do 'Evento: 112150 - Atualiza��o da data de previ |
 | 101159 | 129936 | 10.6A-05 | 08/04/2026 | Em Teste DEMO | Implementar os reflexos do envio do 'Evento: 211120 - Destina��o de item para co |
+| 100983 | 129508 | 10.6A-07 | 25/03/2026 | Em Teste DEMO | Implementar o arquivo de envio do 'Evento: 112130 - Perecimento, perda, roubo ou |
+| 100987 | 129486 | 10.6A-07 | 24/03/2026 | Em Teste DEMO | Implementar o arquivo de envio do 'Evento: 211124 - Perecimento, perda, roubo ou |
 | 101789 | 128974 | 10.6A-06 | 10/03/2026 | Em Teste DEMO | Implementar o c�lculo dos impostos 183-IBS e 184-CBS na aliena��o de bem im�vel  |
+| 103652 | 128579 | 10.6A-09 | 26/02/2026 | Em Teste DEMO | Implementar os eventos de tabela para envio no informativo Declara��o de Regimes |
+| 102774 | 128220 | 10.6A-09 | 19/02/2026 | Em Teste DEMO | Implementar o envio do 'Evento: 211150 - Solicita��o de apropria��o de cr�dito p |
+| 101309 | 128218 | 10.6A-07 | 19/02/2026 | Em Teste DEMO | Implementar a escritura��o da Nota de D�bito do tipo '06-Pagamento antecipado' e |
+| 102939 | 128137 | 10.6A-08 | 18/02/2026 | Em Teste DEMO | Implementar no sistema o modelo Nota Fiscal de Servi�o Eletr�nica de Explora��o  |
+| 99944 | 128045 | 10.6A-07 | 14/02/2026 | Em Teste DEMO | Criar a comunica��o para o Webservice de envio dos Eventos da Reforma Tribut�ria |
 | 99843 | 127551 | 10.6A-03 | 04/02/2026 | Em Teste DEMO | Implementar a gera��o dos benef�cios da DIRBI pela API integra contador, conform |
+| 103590 | 127545 | 10.6A-10 | 04/02/2026 | Em Teste DEMO | Implementar o c�lculo do IBS e da CBS para incorporadora optante pelo RET - Art. |
 | 101291 | 127448 | 10.6A-06 | 03/02/2026 | Em Teste DEMO | SC-Implementar sub-apura��o e limitador do Cr�dito Presumido de ICMS para abated |
+| 101226 | 126219 | 10.6A-08 | 08/01/2026 | Em Teste DEMO | Implementar no sistema a apura��o assistida da Reforma Tribut�ria do Consumo. |
 | 101305 | 125948 | 10.6A-06 | 30/12/2025 | Em Teste DEMO | Implementar o campo "Entrega" na tela de lan�amento das notas de sa�das, conform |
 | 100555 | 125883 | 10.6A-04 | 26/12/2025 | Em Teste DEMO | Implementar o envio do 'Evento: 211124 - Perecimento, perda, roubo ou furto dura |
+| 104436 | 125839 | 10.6A-11 | 23/12/2025 | Em Teste DEMO | Implementar o envio do 'Evento: 110001 - Cancelamento de evento' cfe Dec. 12.955 |
 | 98693 | 125691 | 10.5A-12 | 19/12/2025 | Em Teste DEMO | Liberar tempos das SAIs que foram trabalhadas durante o ano de 2025 por�m n�o fo |
+| 103639 | 125683 | 10.6A-09 | 19/12/2025 | Em Teste DEMO | Implementar as telas de envio dos eventos de tabela no informativo Declara��o de |
 | 100574 | 125613 | 10.6A-04 | 17/12/2025 | Em Teste DEMO | Implementar o novo 'Evento: 112130 - Perecimento, perda, roubo ou furto durante  |
 | 98995 | 125535 | 10.6A-02 | 16/12/2025 | Em Teste DEMO | Implementar novos benef�cios na DIRBI conforme IN RFB 2.294/2025. |
 | 99942 | 125133 | 10.6A-03 | 08/12/2025 | Em Teste DEMO | Implementar a tela para envio do 'Evento: 211120 - Destina��o de item para consu |
@@ -29,8 +82,6 @@
 | 96440 | 119623 | 10.5A-11 | 27/05/2025 | Em Teste DEMO | Aumentar a quantidade de caracteres da guia "Saldo inicial" do par�metros para o |
 | 96514 | 119610 | 10.5A-10 | 26/05/2025 | Em Teste DEMO | RS-Implementar a gera��o do c�digo de ajuste RS10001706 no informativo SPED Fisc |
 | 96083 | 119577 | 10.5A-09 | 26/05/2025 | Em Teste DEMO | TO-Implementar o c�lculo do cr�dito presumido com base em 3% nas opera��es inter |
-| 98466 | 119542 |  | 22/05/2025 | Aguardando Resposta do Desenvolvimento DEMO | Implementar a estrutura e emissão do Demonstrativo de Fluxo de Caixa (DFC) pelo  |
-| 97772 | 119540 |  | 22/05/2025 | Aguardando Resposta do Desenvolvimento DEMO | Implementar a estrutura e emissão do Demonstrativo de Fluxo de Caixa (DFC) pelo  |
 | 94851 | 119165 | 10.5A-07 | 12/05/2025 | Em Teste DEMO | Preparar o sistema para calcular o Imposto sobre Bens e Servi�os-IBS e a Contrib |
 | 99204 | 118044 | 10.6A-02 | 27/03/2025 | Em Teste DEMO | MA-Implementar o c�lculo de cr�dito presumido estabelecimento atacadista por pro |
 | 96572 | 117985 | 10.5A-10 | 25/03/2025 | Em Teste DEMO | RJ-Implementar no lan�amento de nota um campo para informar o valor do ICMS ST d |
@@ -48,6 +99,7 @@
 | 91126 | 115379 | 10.5A-01 | 17/12/2024 | Em Teste DEMO | Ajustar o sistema para apresentar os valores dos tributos federais unificado con |
 | 92901 | 115271 | 10.5A-04 | 12/12/2024 | Em Teste DEMO | ES-Alterar a gera��o do registro 1400 no SPED Fiscal, conforme Portaria n� 095-R |
 | 91180 | 114912 | 10.5A-02 | 28/11/2024 | Em Teste DEMO | Implementar a gera��o do arquivo do informativo MIT - M�dulo de Inclus�o de Trib |
+| 101804 | 114629 | 10.6A-07 | 19/11/2024 | Em Teste DEMO | Implementar rotina para reconhecer a receita pelo POC com valor atualizado do co |
 | 91469 | 113962 | 10.5A-02 | 22/10/2024 | Em Teste DEMO | Implementar no sistema a Nota Fiscal Fatura de Servi�os de Comunica��o Eletr�nic |
 | 90909 | 113898 | 10.5A-02 | 21/10/2024 | Em Teste DEMO | Implementar a gera��o da DEFIS via API Integra Contador. |
 | 90153 | 113851 | 10.5A-01 | 17/10/2024 | Em Teste DEMO | Implementar plano referencial para o Banco Central a partir de 2025. |

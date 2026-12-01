@@ -1,20 +1,24 @@
 ﻿# Patrimônio
 
 > Dominio Escrita Fiscal | slug `patrimonio`
-> Atualizado em: 14/07/2026 18:03
-> Pendentes: 2 | Liberadas: 151 | Descartadas: 6 | Total SAIs: 159
+> Atualizado em: 01/12/2026 11:25
+> Pendentes: 1 | Liberadas: 156 | Descartadas: 6 | Total SAIs: 163
 
-## Pendentes (2)
+## Pendentes (1)
 
 | SAI | PSAI | Tipo | Gravidade | Cadastro | Resumo |
 |-----|------|------|-----------|----------|--------|
-| 101807 | 130597 | NE | Normal | 06/05/2026 | Est� ocorrendo erro de banco de dados: "Algum dado n�o cadastrado!" ao importar  |
-| 101726 | 130453 | NE | Normal | 29/04/2026 | Est� sendo gerado indevidamente o registro F120 (Bens Incorporados ao Ativo Imob |
+| 105095 | 134872 | NE | Normal | 23/10/2026 | Est� apresentando indevidamente a mensagem "Bem n�o possui c�lculo na compet�nci |
 
 ## Liberadas Recentes (30 mais recentes)
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
+| 104961 | 133449 | NE | 21/08/2026 | AC-Est� sendo gerado incorretamente o lan�amento de zeramento para o imposto "1- |
+| 103404 | 132609 | SAL | 22/07/2026 | MT-Criar a op��o "Cr�dito ICMS Ativo Imobilizado vinculado ao PRODEIC Investe -  |
+| 101807 | 130597 | NE | 06/05/2026 | Est� ocorrendo erro de banco de dados: "Algum dado n�o cadastrado!" ao importar  |
+| 101726 | 130453 | NE | 29/04/2026 | Est� sendo gerado indevidamente o registro F120 (Bens Incorporados ao Ativo Imob |
+| 102975 | 129635 | SAL | 30/03/2026 | SC-Alterar o sistema para calcular o FUNDOSOCIAL quando possuir lan�amento de aj |
 | 100847 | 128299 | SAL | 23/02/2026 | MT-Ajustar a escritura��o das opera��es de devolu��es de mercadorias do ativo im |
 | 97238 | 122900 | NE | 24/09/2025 | ES-Est� sendo gerado incorretamente o lan�amento de zeramento de ICMS na Integra |
 | 96308 | 121816 | SAL | 15/08/2025 | PR-Alterar comportamento do sistema para gerar o ajuste PR000040 no SPED Fiscal  |
@@ -40,18 +44,13 @@
 | 67918 | 78762 | NE | 06/11/2020 | Esta sendo integrado de forma incorreta o cr�dito de PIS/COFINS de ativo imobili |
 | 67645 | 78268 | SAL | 13/10/2020 | MG-Alterar a escritura��o do SPED Fiscal referente ao imposto 96-FEM ICMS Normal |
 | 65527 | 74817 | SAL | 12/05/2020 | RS-Alterar a forma de gerar o Registro E111 do Sped Fiscal dos lan�amentos de cr |
-| 64262 | 73197 | SAL | 10/03/2020 | SC-Criar op��o no lan�amento de ajuste com opera��o 'Cr�dito Ativo Imobilizado'  |
-| 63305 | 72079 | NE | 06/02/2020 | N�o est� sendo gerado o registro 1010 no informativo EFD Contribui��es, quando f |
-| 63302 | 72009 | NE | 04/02/2020 | Est� ocorrendo erro de sistema ao realizar uma baixa de bem, quando o bem possui |
-| 62954 | 71428 | NE | 20/01/2020 | Est� ocorrendo erro no objeto "w_cad_credito_imobilizado" ao acessar a janela "O |
-| 62743 | 71116 | NE | 07/01/2020 | Est� sendo gerado o valor incorreto no campo "Deprecia��o Societ�ria acumulada"  |
 
 ## Temas Frequentes
 
 | Tema | Ocorrencias |
 |------|-------------|
-| imobilizado | 142 |
-| ativo imobilizado | 110 |
+| imobilizado | 147 |
+| ativo imobilizado | 115 |
 | valor residual | 6 |
 | baixa de bem | 3 |
 

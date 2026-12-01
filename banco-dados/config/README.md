@@ -14,7 +14,7 @@ Define os **slugs de dominio** (alinhados a `regras-negocio/README.md` e ao prod
 **Regenerar o JSON** (mescla legado Folha — se slugs antigos ainda existirem no arquivo — + conteudo **v2 atual** por slug + extras Escrita):
 
 ```powershell
-cd "C:\1 - A\B\Programas\General"
+cd "C:\CursorEscrita\General"
 .\scripts\build-modulos-keywords-escrita.ps1
 ```
 
@@ -25,7 +25,7 @@ O script grava backup em `modulos-keywords.v1-folha.backup.json` antes de sobres
 Rodar **fora do Cursor** (pico de RAM ~550 MB; ver `protecao-oom.mdc`):
 
 ```powershell
-cd "C:\1 - A\B\Programas\General"
+cd "C:\CursorEscrita\General"
 .\scripts\importar-sais.ps1
 .\scripts\gerar-indices-sais.ps1
 ```

@@ -1,15 +1,13 @@
 ﻿# Onvio Contábil
 
 > Dominio Escrita Fiscal | slug `onvio-contabil`
-> Atualizado em: 14/07/2026 18:03
-> Pendentes: 4 | Liberadas: 3 | Descartadas: 0 | Total SAIs: 7
+> Atualizado em: 01/12/2026 11:25
+> Pendentes: 2 | Liberadas: 3 | Descartadas: 0 | Total SAIs: 5
 
-## Pendentes (4)
+## Pendentes (2)
 
 | SAI | PSAI | Tipo | Gravidade | Cadastro | Resumo |
 |-----|------|------|-----------|----------|--------|
-| 102957 | 132224 | SAM | Normal | 07/07/2026 | Receber a alteração do Cadastro de empresas para os novos regimes tributários im |
-| 0 | 132079 | SAM | Normal | 01/07/2026 | - |
 | 98079 | 122821 | SAM | Normal | 23/09/2025 | Listar as contas cont�beis e hist�ricos do Onvio Contabilidade no DW Escrita. |
 | 99525 | 121260 | SAM | Normal | 28/07/2025 | Criar e integrar as contas cont�beis e hist�ricos entre DW Escrita e Onvio Conta |
 

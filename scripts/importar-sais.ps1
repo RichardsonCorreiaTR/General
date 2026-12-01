@@ -216,7 +216,7 @@ if (-not $FonteBuscaSai -and (Test-Path $extrairScript) -and (Test-Path $configO
 if (-not $usouOdbc) {
     $possiveisCaminhos = @(
         $FonteBuscaSai,
-        "C:\1 - A\B\Programas\BuscaSAI",
+        "C:\CursorEscrita\BuscaSAI",
         (Join-Path $env:USERPROFILE "OneDrive - Thomson Reuters Incorporated\Aplicacoes Cursor\BuscaSAI"),
         "C:\Users\$($env:USERNAME)\OneDrive - Thomson Reuters Incorporated\Aplicacoes Cursor\BuscaSAI"
     )

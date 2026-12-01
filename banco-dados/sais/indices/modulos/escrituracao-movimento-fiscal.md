@@ -1,92 +1,117 @@
 ﻿# Escrituracao e movimento fiscal
 
 > Dominio Escrita Fiscal | slug `escrituracao-movimento-fiscal`
-> Atualizado em: 14/07/2026 18:03
-> Pendentes: 236 | Liberadas: 10831 | Descartadas: 1108 | Total SAIs: 12174
+> Atualizado em: 01/12/2026 11:25
+> Pendentes: 260 | Liberadas: 11054 | Descartadas: 1116 | Total SAIs: 12427
 
-## Pendentes (236)
+## Pendentes (260)
 
 | SAI | PSAI | Tipo | Gravidade | Cadastro | Resumo |
 |-----|------|------|-----------|----------|--------|
-| 0 | 132387 | NE | Normal | 14/07/2026 | - |
-| 102947 | 132209 | SAM | Normal | 07/07/2026 | Preparar o servidor do Busca NF-e para receber os arquivos compactados. |
-| 102924 | 132180 | SAM | Normal | 06/07/2026 | Corrigir as novas pendências "Medium" e "High" apresentadas pelo SNYK no servido |
-| 102706 | 131886 | NE | Normal | 23/06/2026 | Est� sendo apresentada indevidamente a op��o "NF-e SEFAZ SC" nas "Permiss�es dos |
-| 102644 | 131811 | SAL | Normal | 22/06/2026 | MT-Atualizar a tabela de c�digo de ajuste na tela de Lan�amentos de Valores Decl |
-| 102584 | 131756 | NE | Normal | 18/06/2026 | Est�o sendo gerados indevidamente os registros M225 e M625 referente � redu��o l |
-| 102556 | 131749 | SAIL | Normal | 18/06/2026 | Implementar o novo 'Evento: 112150 - Atualiza��o da data de previs�o de entrega' |
-| 102595 | 131627 | NE | Normal | 12/06/2026 | Est� importando incorretamente a al�quota do imposto 28-FUNRURAL nas notas de en |
-| 102456 | 131580 | SAM | Normal | 11/06/2026 | Importar as Informa��es de Pagamento das NF-e e NFC-e. |
-| 102485 | 131577 | SAM | Normal | 11/06/2026 | Realizar a importa��o dos dados de cr�dito presumido para nota fiscal com IBS e  |
-| 102450 | 131559 | SAM | Normal | 11/06/2026 | Liberar tabelas de informa��es de pagamentos de notas de entradas e sa�das - Ino |
-| 102404 | 131553 | NE | Normal | 11/06/2026 | Em alguns casos n�o est� sendo gerado o valor correto nos campos "06-VL_BC_ICMS" |
-| 102693 | 131546 | NE | Normal | 11/06/2026 | SP-N�o est�o sendo gerados os registros "5315" e "5350" no informativo Cr�dito A |
-| 102455 | 131500 | NE | Normal | 09/06/2026 | Est� importando indevidamente valor de "Desconto" nas notas que n�o possuem desc |
-| 102448 | 131445 | NE | Normal | 08/06/2026 | Est� importando incorretamente o "Valor cont�bil" na linha do imposto 1-ICMS qua |
-| 102682 | 131364 | SAM | Normal | 03/06/2026 | Alterar o comportamento da tela "Documentos Fiscais Armazenados na API" para bus |
-| 102694 | 131334 | NE | Normal | 02/06/2026 | SC-Em alguns casos est� sendo gerado incorretamente o valor no campo "Cr�ditos p |
-| 102330 | 131332 | NE | Normal | 02/06/2026 | Em alguns casos est� ocorrendo erro de sistema ao gravar o cadastro de produtos  |
-| 102695 | 131331 | NE | Normal | 02/06/2026 | Est�o sendo gerados valores incorretos nos campos "Base de c�lculo Total" e "Bas |
-| 102523 | 131168 | NE | Normal | 27/05/2026 | Est� apresentando indevidamente a cr�tica de estrutura "Emitente e Destinat�rio  |
-| 102452 | 131167 | NE | Normal | 27/05/2026 | MG-N�o est� importando os valores do imposto 31-ICMS ST/AT na guia estoque da no |
-| 102044 | 131166 | SAM | Normal | 27/05/2026 | MG- Otimizar as DW's 'ds_sped_blocoC_regC190_s_MG' e 'ds_sped_blocoE_regE510' na |
-| 102264 | 131103 | NE | Normal | 26/05/2026 | N�o est� sendo salvo corretamente os relat�rios do Simples Nacional nas rotinas  |
-| 102294 | 131039 | NE | Normal | 25/05/2026 | ES-Est� sendo gerado incorretamente o registro C197 com o c�digo de ajuste "ES10 |
-| 102184 | 131031 | NE | Normal | 22/05/2026 | Est� importando o cliente/Fornecedor incorreto para guia "Complementar/Documento |
-| 101945 | 131013 | SAM | Normal | 22/05/2026 | Otimizar a gera��o dos arquivos de confer�ncia R4010 e R4020 da EFD REINF. |
-| 102605 | 131008 | NE | Normal | 22/05/2026 | N�o est�o sendo repetidos os campos "cClassTrib", "CST" e "Al�quota" da nota ant |
+| 0 | 135787 | SAL | Normal | 01/12/2026 | - |
+| 105780 | 135770 | NE | Normal | 01/12/2026 | Não está sendo emitido de forma correta o relatório cadastral de Produtos ao faz |
+| 105639 | 135595 | SAM | Normal | 23/11/2026 | Corrigir as novas pend�ncias apresentadas pelo SNYK no servidor do Busca NF-e. |
+| 105569 | 135496 | NE | Normal | 17/11/2026 | N�o est� sendo gerada corretamente a contabiliza��o dos impostos "183-IBS" e "18 |
+| 105475 | 135424 | SAM | Normal | 13/11/2026 | Armazenar em cache o retorno do SGD no servidor do Busca NF-e e consult�-lo quan |
+| 105513 | 135415 | NE | Normal | 13/11/2026 | MT - Est� sendo apresentada uma diferen�a de centavos na apura��o do "1-ICMS" e  |
+| 105547 | 135398 | NE | Normal | 12/11/2026 | Em alguns casos est� ocorrendo encerramento do sistema ao abrir o hist�rico do B |
+| 105668 | 135354 | NE | Normal | 11/11/2026 | Em alguns casos est� gravando incorretamente o n�mero 24 no campo "Origem" das n |
+| 105534 | 135346 | SAM | Normal | 11/11/2026 | Realizar a importa��o das informa��es referente � situa��es espec�ficas da tribu |
+| 105607 | 135306 | SAIL | Normal | 10/11/2026 | Implementar os eventos D-2201, D-2202 e D-2211 no informativo Declara��o de Regi |
+| 105444 | 135288 | NE | Normal | 09/11/2026 | N�o est� sendo gerada corretamente a contabiliza��o dos impostos "183-IBS" e "18 |
+| 105391 | 135201 | SAM | Normal | 05/11/2026 | Implementar o envio dos dados tabulares dos principais relat�rios dos m�dulos Es |
+| 105392 | 135199 | SAM | Normal | 05/11/2026 | Trocar a LLM do Planejamento Tribut�rio para outra mais econ�mica. |
+| 105464 | 135166 | NE | Normal | 05/11/2026 | Est� ocorrendo indevidamente o erro "Destinat�rio da NF-e � diferente da empresa |
+| 105599 | 135155 | NE | Normal | 05/11/2026 | SC - Est� sendo gerado incorretamente o valor na linha "Estorno do ICMS nas oper |
+| 105368 | 135145 | NE | Normal | 05/11/2026 | N�o est� sendo obtido o XML da nota na Receita Federal quando a confirma��o � fe |
+| 105609 | 135136 | SAIL | Normal | 05/11/2026 | Implementar os eventos D-3201 e D-4201 no informativo Declara��o de Regimes Espe |
+| 105500 | 135088 | NE | Normal | 03/11/2026 | N�o est� sendo demonstrada a nota de devolu��o de venda no relat�rio "Demonstrat |
+| 105655 | 135076 | SAL | Normal | 03/11/2026 | Alterar o Comprovante de Rendimentos para gerar os valores conforme a natureza d |
+| 105508 | 135013 | SAM | Normal | 29/10/2026 | Implementar a importa��o no sistema a Nota Fiscal Eletr�nica de Aliena��o de Ben |
+| 105602 | 135010 | SAIL | Normal | 29/10/2026 | Implementar os eventos D-2221, D-2251 e D-2252 no informativo Declara��o de Regi |
+| 105600 | 135009 | SAIL | Normal | 29/10/2026 | Implementar os eventos D-2231, D-2241 e D-2242 no informativo Declara��o de Regi |
+| 105195 | 134984 | NE | Normal | 28/10/2026 | N�o est�o sendo setados os valores corretos na janela "Bases de Impostos por Par |
+| 105164 | 134971 | NE | Normal | 28/10/2026 | PB-Est� sendo demonstrada desabilitada a op��o "Estornar d�bito dos impostos nas |
+| 105313 | 134965 | SAM | Normal | 27/10/2026 | Atualizar o campo "Forma de apura��o do IBS/CBS" no cadastro de fornecedores con |
+| 105301 | 134944 | NE | Normal | 27/10/2026 | RS-Est� importando incorretamente a base de c�lculo e o valor do imposto 8-DIFAL |
+| 105428 | 134868 | SAM | Normal | 22/10/2026 | Ratear a base de c�lculo e o valor de IBS e CBS dos produtos com classifica��o i |
+| 105045 | 134861 | SAM | Normal | 22/10/2026 | Reconectar automaticamente as inst�ncias bn1 e bn2 do Busca NF-e quando a inst�n |
+| 105501 | 134857 | NE | Normal | 22/10/2026 | MG-N�o est�o sendo gerados os registros C180 no informativo SPED Fiscal, quando  |
+| 105227 | 134765 | NE | Normal | 19/10/2026 | MG-Est� importando em branco as colunas "C�d. Rec." e "Descri��o" na guia "Estoq |
+| 104906 | 134696 | NE | Normal | 15/10/2026 | SC-Est� interrompendo a sequ�ncia de notas ao realizar o download quando ocorre  |
+| 105096 | 134680 | SAM | Normal | 14/10/2026 | Importar a NF-e ABI, modelo 77, por arquivo XML, lan�ando as notas em Notas de E |
+| 105122 | 134663 | NE | Normal | 14/10/2026 | RS-Est�o sendo gerados indevidamente os registros E112 e E113 vinculados sao reg |
+| 105136 | 134634 | NE | Normal | 13/10/2026 | Est� ocorrendo o erro de banco de dados "Algum dado n�o cadastrado!" ao importar |
+| 104928 | 134577 | SAM | Normal | 07/10/2026 | TRIA - Incluir quebra gelo nos relat�rios padr�es, com as tarefas pr� definidas. |
+| 105584 | 134569 | SAM | Normal | 07/10/2026 | Realizar a importa��o da nota de cr�dito 06 nas rotinas NF-e Arquivo XML, Portal |
+| 105351 | 134563 | SAIL | Normal | 07/10/2026 | Implementar o lan�amento da nota de cr�dito '06-Retorno por recusa parcial na en |
+| 105278 | 134542 | NE | Normal | 07/10/2026 | Est� deduzindo indevidamente o ped�gio da base do imposto 1-ICMS quando a op��o  |
+| 105061 | 134513 | NE | Normal | 06/10/2026 | Est� gravando o cClassTrib e o CST do item imediatamente anterior da nota no cad |
+| 105309 | 134501 | NE | Normal | 06/10/2026 | Com a op��o "Considerar a data de emiss�o da nota como fator gerador do imposto  |
+| 105057 | 134469 | NE | Normal | 05/10/2026 | RS-Est� reduzindo a base de c�lculo e o valor do imposto 8-DIFALI ao descontar o |
+| 105288 | 134468 | NE | Normal | 05/10/2026 | Est�o sendo gerado o valor incorreto na linha "Receita bruta do per�odo de Apura |
+| 104835 | 134446 | NE | Normal | 01/10/2026 | Est� sendo apresentada indevidamente a mensagem "N�o � permitido configurar o me |
+| 104711 | 134444 | NE | Normal | 01/10/2026 | SC-N�o est� sendo calculado corretamente o valor da linha "Cr�d. presumido nas v |
+| 104910 | 134437 | NE | Normal | 01/10/2026 | Est� demonstrando na guia Relacionamento de produtos do Resumo dos Dados apenas  |
+| 105230 | 134436 | NE | Normal | 01/10/2026 | GO-N�o est�o sendo gerados os valores nos campos "13-VL_BC_ICMS" e "15-VL_ICMS"  |
+| 105469 | 134432 | SAM | Normal | 01/10/2026 | Ajustar a importa��o dos impostos IBS e CBS observando as novas considera��es de |
+| 104699 | 134387 | NE | Normal | 29/09/2026 | N�o est� sendo considerado na matriz os valores de cr�dito de ICMS creditados pe |
+| 104970 | 134358 | SAM | Normal | 29/09/2026 | Implementar a importa��o do novo modelo "Nota Fiscal Eletr�nica do G�s - NFG�s,  |
+| 104909 | 134355 | NE | Normal | 29/09/2026 | Est� considerando o produto incorreto na tabela de relacionamento quando a exist |
+| 104864 | 134311 | NE | Normal | 25/09/2026 | RS-N�o est� sendo calculado o imposto 56-AMPARA ST na importa��o de nota de sa�d |
+| 105229 | 134192 | NE | Normal | 22/09/2026 | Est� sendo gerado o valor incorreto da linha "Simples Nacional" do grupo "Tribut |
+| 104953 | 134136 | SAM | Normal | 18/09/2026 | Realizar a importa��o das notas de d�bito 01, 02, 03, 07, 08 e 09 nas rotinas NF |
+| 104463 | 134134 | SAM | Normal | 18/09/2026 | Realizar um estudo e implementa��o de uma nova tabela para o cat�logo de notas,  |
+| 104529 | 134094 | NE | Normal | 17/09/2026 | MT-N�o est� sendo importado os dados do FETHAB na guia "Estoque" da nota, quando |
+| 104440 | 134093 | NE | Normal | 17/09/2026 | Esta ocorrendo erro indevidamente ao importar cliente com inscri��o CPF e Inscri |
+| 105468 | 134056 | SAL | Normal | 16/09/2026 | Ajustar a apura��o do Simples Nacional para deduzir IBS e CBS apurados e recolhi |
+| 105575 | 134044 | SAL | Normal | 16/09/2026 | N�o considerar na EFD-Reinf as notas nas situa��es "Documento cancelado", "NF-e, |
+| 105025 | 134007 | NE | Normal | 15/09/2026 | ES-N�o est� sendo gerado o valor correto das linhas "Cr�dito Presumido - Benef�c |
+| 104689 | 133972 | NE | Normal | 14/09/2026 | N�o est� limitando a al�quota de ISS no c�lculo do Planejamento Tribut�rio do Si |
+| 104862 | 133969 | NE | Normal | 11/09/2026 | Est� sendo cadastrado indevidamente um novo produto quando possuir mais de 80.00 |
+| 104462 | 133955 | NE | Normal | 11/09/2026 | Est� importando como servi�o tomado as NFS-e que n�o possuem o grupo "toma" no a |
+| 105185 | 133931 | SAM | Normal | 11/09/2026 | Implementar campo para informar a op��o pelo Simples Nacional IBS e CBS dentro d |
+| 104444 | 133900 | NE | Normal | 09/09/2026 | Est� ocorrendo indevidamente o erro de importa��o "N�o foi encontrada a rela��o  |
+| 104223 | 133744 | NE | Normal | 02/09/2026 | Est� gravando incorretamente o mesmo c�digo sequencial no campo "Identificador"  |
+| 104572 | 133726 | NE | Normal | 02/09/2026 | N�o est� sendo demonstrada a mensagem de aviso de que a empresa ultrapassou o li |
+| 105371 | 133610 | NE | Normal | 27/08/2026 | Est� sendo apresentada indevidamente a mensagem "Existe(m) produto(s) com data d |
+| 104207 | 133574 | NE | Normal | 26/08/2026 | CE-N�o est� importando as informa��es do ICMS monof�sico na guia Estoque da nota |
+| 105087 | 133362 | SAL | Normal | 18/08/2026 | MT-Incluir os c�digos MT001402, MT001403 e MT001131 em 'Movimentos/Outros/Lan�am |
+| 105663 | 133010 | SAL | Normal | 05/08/2026 | SC-Alterar a observa��o gerada para o aproveitamento da SUBTRI no registro C170  |
+| 103665 | 132976 | NE | Normal | 04/08/2026 | Est� ocorrendo erro de banco de dados ao gravar a op��o "Gerar parcelas para not |
+| 103339 | 132712 | SAM | Normal | 24/07/2026 | Realizar um estudo para cria��o de um EndPoint para recebimento das notas no BOX |
+| 103388 | 132677 | NE | Normal | 23/07/2026 | Est� gerando incorretamente os lan�amentos cont�beis do cr�dito de ICMS na tela  |
+| 103717 | 132602 | SAL | Normal | 21/07/2026 | SC-Alterar o sistema para n�o considerar no c�lculo e nas escritura��es do cr�di |
+| 103788 | 132517 | SAM | Normal | 20/07/2026 | Incluir no comparativo de regimes tribut�rios do 'Planejamento Tribut�rio' o c�l |
+| 104987 | 132442 | SAL | Normal | 16/07/2026 | SP-Considerar a venda em consigna��o mercantil sem destaque de ICMS (CFOP 5.113  |
+| 105098 | 132376 | SAL | Normal | 14/07/2026 | RS-N�o gerar o valor dos produtos e o valor cont�bil das notas com CFOP 5.116/6. |
+| 104432 | 132292 | SAM | Normal | 09/07/2026 | Implementar barra de progress�o na atualiza��o do Busca NF-e Cliente |
+| 102987 | 132256 | SAM | Normal | 08/07/2026 | MG- Otimizar as DW's 'ds_sped_blocoC_regC197_MG e 'ds_sped_bloco0_reg0175' na ge |
+| 104644 | 132040 | SAL | Normal | 30/06/2026 | RO-Criar op��o no acumulador para definir se a opera��o entra ou n�o para o c�lc |
+| 103731 | 132014 | SAM | Normal | 29/06/2026 | Realizar a importa��o dos impostos IBS Importa��o e CBS Importa��o conforme a re |
+| 102753 | 131954 | SAM | Normal | 25/06/2026 | Otimizar a consulta da query no processo do Regerar Lan�amentos Cont�beis. |
+| 102718 | 131931 | SAM | Normal | 24/06/2026 | RJ- Otimizar a 'ds_sped_blocoC_regC100_130_175_RJ' na gera��o do SPED Fiscal.    |
+| 104789 | 131670 | SAL | Normal | 16/06/2026 | MT-Considerar os documentos fiscais do tipo CT-e - modelo 57, no c�lculo do cr�d |
+| 103773 | 131667 | SAM | Normal | 16/06/2026 | Est� sendo gerado o valor incorreto na linha "Receita Bruta do m�s (Regime de Ca |
+| 104716 | 131558 | SAL | Normal | 11/06/2026 | SP-Alterar a gera��o do informativo e-CredAc ajustando a listagem de CFOPs consi |
+| 104386 | 130998 | SAL | Normal | 22/05/2026 | SC-Ajustar o informativo DIME para que os itens 038 e 076 do quadro 09 e os iten |
 | 102010 | 130974 | SAM | Normal | 21/05/2026 | SP- Otimizar as DW's 'ds_sped_blocoC_regC100_130_175_SP', 'ds_sped_blocoC_regC19 |
-| 102136 | 130927 | NE | Normal | 20/05/2026 | Em alguns casos esta demonstrando indevidamente a mensagem de erro "N�o foi info |
-| 102189 | 130885 | NE | Normal | 19/05/2026 | Est� sendo atribu�do o status "Aguardando nota fiscal" para transa��es de empres |
-| 102484 | 130864 | SAIL | Normal | 18/05/2026 | Implementar o c�lculo do cr�dito presumido na aquisi��o de produtor n�o contribu |
-| 102176 | 130845 | NE | Normal | 18/05/2026 | N�o est�o sendo demonstrados os valores dos impostos "133-PIS-I" e "134-COFINS-I |
-| 102559 | 130818 | SAM | Normal | 18/05/2026 | RJ-Atualizar a vig�ncia dos c�digos da tabela 5.2 Valores Declarat�rios do ICMS  |
-| 102308 | 130803 | NE | Normal | 15/05/2026 | Est�o ocorrendo os erros "N�o foi poss�vel verificar o Pa�s" e erro de banco de  |
-| 102428 | 130782 | NE | Normal | 15/05/2026 | N�o est�o sendo exclu�dos os lan�amentos cont�beis com origem "Extempor�neo EF"  |
-| 102558 | 130762 | SAL | Normal | 14/05/2026 | RJ-Ajustar os c�digos dos registros E111/E115 do SPED Fiscal para o Regime espec |
-| 102530 | 130735 | NE | Normal | 13/05/2026 | Est� ocorrendo erro de sistema ao importar notas, quando no acumulador est� sele |
-| 102639 | 130722 | SAL | Normal | 13/05/2026 | Incluir no sistema o NCM 5903.90.90 conforme retifica��o do Ato Declarat�rio Exe |
-| 102246 | 130721 | NE | Normal | 13/05/2026 | SC-N�o est� sendo gerado o quadro 46 na DIME, quando houver lan�amento referente |
-| 101754 | 130691 | SAM | Normal | 12/05/2026 | Realizar compacta��o em zip no envio de notas do Busca NF-e Cliente para o Busca |
-| 102608 | 130678 | NE | Normal | 12/05/2026 | N�o est�o sendo gerados os registros C190, C191, C195 e C199 relativos a notas d |
-| 101521 | 130484 | SAM | Normal | 29/04/2026 | Utilizar a Intelig�ncia Artificial (IA) para emitir um relat�rio gerencial no si |
-| 101998 | 130337 | NE | Normal | 24/04/2026 | RJ-Est� reduzindo a base de c�lculo do imposto 154-FOT indevidamente quando n�o  |
-| 101425 | 130331 | NE | Normal | 24/04/2026 | Em alguns casos est� travando o sistema ao gerar o relat�rio do Simples Nacional |
-| 102204 | 130284 | SAM | Normal | 22/04/2026 | Validar os pontos de integra��o e demais impactos com a Folha de Pagamento, cons |
-| 101767 | 130265 | NE | Normal | 22/04/2026 | Est� exibindo valores incorretos nos relat�rios ICMS Creditado e Resumo ICMS Cre |
-| 102320 | 130213 | NE | Normal | 20/04/2026 | Est� importando a al�quota incorreta do imposto 28-Funrural quando a empresa for |
-| 101713 | 130208 | NE | Normal | 20/04/2026 | Est� sendo demonstrado incorretamente o valor de "Al�quota Efetiva por imposto"  |
-| 101811 | 130201 | NE | Normal | 17/04/2026 | Est� sendo realizado indevidamente consulta/download de notas fora do hor�rio de |
+| 103172 | 130878 | SAM | Normal | 19/05/2026 | TRIA - Implementar a gera��o de Dashboards Gerenciais baseados em IA a partir de |
+| 104113 | 130662 | SAL | Normal | 11/05/2026 | Gerar os registros 0450 e C110 na EFD Contribui��es conforme a Nota T�cnica n� 0 |
+| 103256 | 130660 | SAL | Normal | 11/05/2026 | GO-Permitir aproveitar o cr�dito no imposto 08-DIFALI no m�s corrente e posterio |
 | 102697 | 130146 | SAM | Normal | 16/04/2026 | Demonstrar no Relat�rio Al�quota Efetiva do Per�odo Seguinte Simples Nacional o  |
-| 101979 | 130053 | NE | Normal | 13/04/2026 | SC-N�o est� sendo gerado valor do Cr�dito Presumido estabelecimento abatedor de  |
-| 101307 | 129788 | SAM | Normal | 01/04/2026 | Realizar a importa��o do campo "Entrega" no lan�amento de nota fiscal de sa�da. |
-| 101277 | 129722 | SAM | Normal | 31/03/2026 | Implementar a gera��o do relat�rio de precifica��o de produtos e servi�os para a |
-| 101043 | 129701 | NE | Normal | 31/03/2026 | Em alguns casos est� ocorrendo encerramento do sistema quando importado grande v |
-| 101653 | 129554 | SAL | Normal | 26/03/2026 | Alterar a nomenclatura de alguns benef�cios da DIRBI conforme IN RFB n� 2198/202 |
-| 101011 | 129356 | SAL | Normal | 20/03/2026 | SP-Adequar o sistema para permitir realizar lan�amentos de ajustes de 'Outros d� |
+| 104917 | 129876 | SAM | Normal | 07/04/2026 | Atualizar os meios de pagamento conforme Informe T�cnico 2024.002 - v.1.11 das i |
 | 100746 | 129351 | SAM | Normal | 20/03/2026 | Criar SQL para rodar no DW para buscar dados para defini��o de SAI de IA. |
-| 102507 | 129278 | SAL | Normal | 19/03/2026 | RJ-Alterar o sistema para n�o gerar o registro C197 com o c�digo RJ71000002 quan |
-| 101951 | 129142 | SAL | Normal | 16/03/2026 | CE-Alterar o comportamento da Transfer�ncia de saldo credor do ICMS para que con |
-| 102109 | 128578 | SAL | Normal | 26/02/2026 | Gerar as informa��es de despesas com plano de sa�de lan�adas na escrita no quadr |
 | 100182 | 128563 | SAM | Normal | 26/02/2026 | Realizar a importa��o a importa��o de NF-e e NFC-e fora do servidor de sess�o no |
-| 102224 | 128540 | SAL | Normal | 26/02/2026 | MS-Alterar o sistema para gerar o Bloco K do SPED Fiscal, quando o imposto 1-ICM |
-| 100287 | 128438 | NE | Normal | 25/02/2026 | Est� sendo importado incorretamente o valor da "Diferen�a entre o valor cont�bil |
-| 100139 | 128280 | SAM | Normal | 20/02/2026 | Implementar ferramenta para precifica��o de produtos e servi�os. |
-| 101309 | 128218 | SAIL | Normal | 19/02/2026 | Implementar a escritura��o da Nota de D�bito do tipo '06-Pagamento antecipado' e |
-| 102149 | 128199 | SAM | Normal | 19/02/2026 | MG-Ajustar a importa��o das notas modelo 'Nota Fiscal de Fatura de Servi�os de C |
-| 102150 | 127975 | SAL | Normal | 13/02/2026 | SC-Alterar o comportamento do sistema para permitir efetuar o lan�amento de CT-e |
-| 102148 | 127538 | SAL | Normal | 04/02/2026 | MG-Alterar o sistema para gerar a escritura��o consolidada no SPED Fiscal, para  |
 | 101828 | 127424 | SAM | Normal | 02/02/2026 | Implementar controle de observabilidade da API de consulta de NCM e NBS. |
 | 100691 | 126797 | SAM | Normal | 21/01/2026 | Remover todas as refer�ncias do Dom�nio Atendimento no Dom�nio Escrita. |
 | 98888 | 125949 | SAM | Normal | 30/12/2025 | Realizar testes conforme nova funcionalidade de gerenciamento de certificados di |
 | 98666 | 125642 | SAM | Normal | 18/12/2025 | Realizar um estudo para realizar a importa��o de NF-e e NFC-e fora do servidor d |
 | 98793 | 125639 | SAM | Normal | 18/12/2025 | Otimizar as DWs 'dws_pis_cofins_nc_soma_debitos_dados_entradas' e 'dws_pis_cofin |
-| 98302 | 124798 | SAM | Normal | 27/11/2025 | MG-Otimizar as DWs 'dw_mg_demonstrativo_credito_presumido_ret_dados_saidas' e 'd |
 | 98907 | 124455 | SAM | Normal | 19/11/2025 | Criar API no Onvio para ser poss�vel que sistemas externos consultem NCM/NBS e s |
 | 98705 | 123987 | SAM | Normal | 04/11/2025 | N�o est� sendo gerada a base de cr�dito correta para os impostos PIS e COFINS, q |
 | 97740 | 123880 | SAM | Normal | 30/10/2025 | Incluir a forma de pagamento "c�digo 91 = Pagamento Posterior" conforme Informe  |
 | 97609 | 123708 | SAM | Normal | 23/10/2025 | Subir a vers�o do Manifesta��o NF-e para java 17+. |
-| 98239 | 123522 | SAM | Normal | 17/10/2025 | Implementar a importa��o de Nota Fiscal da �gua e Saneamento Eletr�nica (NFAg) m |
 | 96928 | 122664 | NE | Normal | 16/09/2025 | RJ-Est� ocorrendo erro de banco de dados "Algum dado n�o cadastrado !" ao gravar |
 | 98558 | 122660 | SAM | Normal | 16/09/2025 | Permitir salvar todos os relat�rios da escrita com a extens�o '.xlsx' no bot�o ' |
 | 96211 | 121862 | NE | Normal | 18/08/2025 | RS - N�o est� calculando o cr�dito de ICMS, quando efetuado o rec�lculo para os  |
@@ -98,6 +123,7 @@
 | 94964 | 120257 | NE | Normal | 23/06/2025 | CE-Est� apurando incorretamente o ICMS Monof�sico mesmo sem a informa��o no esto |
 | 94934 | 120189 | SAM | Normal | 18/06/2025 | Contabilidade Digital: Possibilitar buscar a parcela da nota fiscal com uma marg |
 | 94645 | 119888 | SAM | Normal | 06/06/2025 | Alterar o comportamento do Regerar Lan�amentos Cont�beis pelo utilit�rio para n� |
+| 103037 | 119863 | SAM | Normal | 05/06/2025 | Realizar a importa��o de NFCom - "Nota Fiscal Fatura de Servi�o de Comunica��o E |
 | 94271 | 119452 | SAM | Normal | 20/05/2025 | Atualizar build do Gerenciador de Bancos de Dados Sybase 17. |
 | 93436 | 117901 | SAM | Normal | 21/03/2025 | Criar relat�rios detalhados de Clientes e Fornecedores por regime de apura��o no |
 | 91711 | 115713 | SAIL | Normal | 07/01/2025 | Alterar o sistema com a atualiza��o da tabela de NCM, conforme Informe T�cnico 2 |
@@ -113,7 +139,6 @@
 | 84304 | 105879 | SAIL | Normal | 29/01/2024 | Criar tela para visualizar o arquivo xml das NF-e modelo 55. |
 | 88919 | 105843 | SAIL | Normal | 29/01/2024 | Implementar o c�lculo dos Anexos I e II do Simples Nacional no Onvio. |
 | 101021 | 105563 | SAIL | Normal | 19/01/2024 | RS-Implementar o c�lculo do Cr�dito presumido sobre produtos farmac�uticos previ |
-| 102447 | 105229 | SAM | Normal | 12/01/2024 | SC-Importar a NFC-e atrav�s do Web Service do estado de Santa Catarina no Busca  |
 | 84438 | 104553 | SAIL | Normal | 26/12/2023 | Permitir gerar lan�amentos cont�beis de forma centralizada na empresas matriz e  |
 | 90331 | 103539 | SAIL | Normal | 22/11/2023 | Implementar a gera��o dos campos da DEFIS no Onvio referente a NF-e por meio da  |
 | 83041 | 103199 | NE | Normal | 13/11/2023 | N�o est� habilitando o campo "Natureza Jur�dica" na altera��o contratual, quando |
@@ -148,7 +173,6 @@
 | 71492 | 84224 | SAM | Normal | 16/07/2021 | Permitir ao suporte realizar o zeramento de notas do cat�logo, podendo seleciona |
 | 70759 | 83328 | SAM | Normal | 09/06/2021 | Refatorar parte do c�digo fonte onde � realizado a importa��o por Threads para N |
 | 99159 | 82538 | SAM | Normal | 28/04/2021 | Implementar filtros e relat�rios na tela de listagem de NF-e API para visualizar |
-| 93960 | 80324 | SAM | Normal | 14/01/2021 | Alterar o sistema para n�o considerar o ICMS Desonerado no valor cont�bil da not |
 | 66595 | 77085 | SAM | Normal | 24/08/2020 | Considerar o adicional de INSS Retido na importa��o das parcelas para Portal NF- |
 | 64523 | 74119 | SAM | Normal | 14/04/2020 | N�o est� sendo considerado o retorno C�digo "296" - Mensagem "Rejei��o: Certific |
 | 95794 | 73657 | SAM | Normal | 24/03/2020 | Alterar o sistema para n�o somar o valor do ICMS ST ao valor cont�bil das notas  |
@@ -184,7 +208,6 @@
 | 53724 | 54932 | SAM | Normal | 07/06/2018 | Alterar o sistema para que o Busca NF-e n�o salve o arquivo XML no banco "banco_ |
 | 52923 | 54244 | SAM | Normal | 09/05/2018 | Alterar a importa��o Busca NF-e para utilizar o protocolo HTTPS.  |
 | 52032 | 52285 | SAM | Normal | 28/02/2018 | Otimizar a importa��o de NF-e via portal.   |
-| 94046 | 52202 | SAM | Normal | 26/02/2018 | Alterar o sistema para considerar a al�quota informada nas defini��es do imposto |
 | 75159 | 49549 | SAM | Normal | 01/12/2017 | Criar o campo "Hist�rico" no cadastro do imposto 1-ICMS que ser�o utilizados na  |
 | 48444 | 46819 | SAM | Normal | 12/07/2017 | Ajustar o Busca NF-e para que n�o baixe notas canceladas ap�s a altera��o do end |
 | 78955 | 46633 | SAM | Normal | 04/07/2017 | Importar nota fiscal de servi�o substitu�da como cancelada (tag "NfseSubstituido |
@@ -224,6 +247,7 @@
 | 36995 | 23811 | SAM | Normal | 17/08/2015 | MG - Preencher o c�digo de recolhimento do imposto 27-ICMSA quando efetuado a im |
 | 37096 | 21036 | SAM | Normal | 26/05/2015 | Considerar o munic�pio da tag "CodigoMunicipio" filha da tag "PrestadorServico"  |
 | 36138 | 20290 | SAM | Normal | 06/05/2015 | Preencher o campo 'Al�q. Interest.' na importa��o das notas de entradas via port |
+| 103077 | 20069 | SAIL | Normal | 28/04/2015 | Tributar no Simples Nacional - regime de caixa as parcelas em aberto oriundas do |
 | 37455 | 18799 | SAM | Normal | 18/03/2015 | Importar a CST na aba "Situa��o Tribut�ria" dos lan�amentos de Redu��es Z confor |
 | 37088 | 18305 | SAM | Normal | 06/03/2015 | Disponibilizar op��o para configurar a atualiza��o da vers�o no Dom�nio Cliente. |
 | 36225 | 18125 | SAM | Normal | 04/03/2015 | Gerar a diferen�a entre o valor cont�bil e a base de c�lculo do imposto 1-ICMS c |
@@ -249,61 +273,61 @@
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
-| 103017 | 132319 | NE | 10/07/2026 | Desfazimento da SAI 102079. |
-| 102944 | 132191 | NE | 06/07/2026 | SC-Estão sendo gerados os valores incorretos na apuração e sub-apuração do ICMS  |
-| 102888 | 132136 | NE | 02/07/2026 | Não está sendo feito o cálculo correto do imposto 7-IRPJ, quando no período poss |
-| 102928 | 132128 | NE | 02/07/2026 | Está apresentando indevidamente mensagem de validação no cálculo do LALUR, quand |
-| 102862 | 132058 | NE | 30/06/2026 | Em alguns casos está apresentando indevidamente na apuração a mensagem 'Foram id |
-| 102797 | 132015 | NE | 29/06/2026 | Não está sendo demonstrado o acumulador utilizado nas notas no utilitários "Alte |
-| 102677 | 131884 | NE | 23/06/2026 | Está gerando indevidamente valores de PIS e COFINS nos impostos normais referent |
-| 102683 | 131874 | NE | 23/06/2026 | Está replicando indevidamente as linhas de acumuladores da guia "Serviços/Acumul |
-| 102651 | 131822 | SAM | 22/06/2026 | Alterar o sistema para emitir uma mensagem interrogativa ao realizar importação  |
-| 102221 | 131359 | NE | 03/06/2026 | SP-N�o est� importando o C�digo do Benef�cio Fiscal na guia Estoque das notas fi |
-| 102182 | 131337 | NE | 02/06/2026 | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
-| 102326 | 131335 | NE | 02/06/2026 | N�o est� sendo demonstrada corretamente a descri��o da op��o "N�o somar o valor  |
-| 102418 | 131290 | SAM | 02/06/2026 | Criar uma opção no utilitário 'Utilitários/Alterar Produtos para Cálculo de PIS  |
-| 102048 | 131148 | NE | 26/05/2026 | Est� importando incorretamente a op��o do campo "Calcular redu��o conf. LC 224/2 |
-| 102033 | 131136 | SAM | 26/05/2026 | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
-| 102215 | 131134 | NE | 26/05/2026 | N�o est� sendo zerada a guia "IVA" das notas canceladas de sa�das de CT-e, quand |
-| 101936 | 130901 | NE | 19/05/2026 | Não estão sendo importados os valores do bloco P do SPED ECF, quando no módulo E |
-| 101823 | 130820 | NE | 18/05/2026 | Est� gerando incorretamente o valor no campo "13-VL_SERV" do registro D700 do SP |
-| 101723 | 130731 | SAM | 13/05/2026 | Corrigir as pend�ncias de vulnerabilidade no servidor do Busca NF-e. |
-| 101718 | 130663 | NE | 11/05/2026 | Est�o sendo corrompidos os arquivos XML com o atributo de namespace inserido inc |
-| 101810 | 130657 | SAL | 11/05/2026 | Atualizar os c�digos de Natureza da Receita para o CST 07, conforme vers�o 1.0.4 |
-| 101678 | 130623 | SAM | 07/05/2026 | Importar nos lan�amentos de entradas de devolu��o a op��o relacionada ao c�lculo |
-| 101691 | 130537 | NE | 04/05/2026 | Em alguns casos o sistema fecha ao gerar o arquivo Excel do Relat�rio de Confer� |
-| 101594 | 130428 | SAM | 27/04/2026 | GO-Importar o C�digo do Benef�cio Fiscal na guia Estoque das notas fiscais de en |
-| 101432 | 130369 | NE | 24/04/2026 | N�o est�o sendo enviadas para o Busca NF-e Escrit�rio as NFS-e baixadas quando n |
-| 101388 | 130336 | NE | 24/04/2026 | Corrigir erros implementados no desenvolvimento da SAI 99330. |
-| 101593 | 130263 | SAIL | 22/04/2026 | GO-Implementar o campo C�digo de Benef�cio Fiscal (cBenef) informado em NF-e e N |
-| 101321 | 130237 | NE | 20/04/2026 | RS-Est� ocorrendo erro de banco de dados ao alterar o CST de ICMS na guia Estoqu |
-| 101727 | 130209 | NE | 20/04/2026 | SP-Est� sendo gerada incorretamente a descri��o no campo "Tipo de d�bito" da gui |
-| 101283 | 130181 | NE | 17/04/2026 | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 7-IRPJ e 6-CSLL |
+| 105665 | 135503 | NE | 18/11/2026 | Está ocorrendo indevidamente o erro de importação "Não foi encontrada relação de |
+| 105507 | 135394 | NE | 12/11/2026 | N�o est� importando os documentos referenciados nas entradas quando o emitente d |
+| 105420 | 135339 | NE | 11/11/2026 | Est� encerrando o sistema na etapa "1/7" ao importar notas de entradas, quando o |
+| 105348 | 135289 | SAM | 09/11/2026 | Alterar as consultas ao Web Service de NFS-e quando ocorrer o erro interno 400 n |
+| 105274 | 135073 | NE | 03/11/2026 | Em alguns casos o sistema est� encerrando ao gravar as configura��es de importa� |
+| 105110 | 134942 | SAM | 27/10/2026 | Realizar testes ap�s a atualiza��o de seguran�a no Busca NF-e envolvendo vulnera |
+| 105194 | 134910 | NE | 26/10/2026 | Est� sendo demonstrada indevidamente mais de uma linha para a mesma nota fiscal  |
+| 105072 | 134894 | SAIL | 23/10/2026 | Realizar testes no SPED Cont�bil e SPED ECF devido a implementa��o da NF-e ABI p |
+| 105056 | 134847 | NE | 22/10/2026 | Em alguns casos est� quebrando a assinatura do XML da NFS-e no download e no env |
+| 105026 | 134845 | NE | 22/10/2026 | Est� apresentando a mensagem "Nenhum servidor de transfer�ncia de notas dispon�v |
+| 104998 | 134798 | SAM | 20/10/2026 | Criar relat�rio de confer�ncia do Fechamento (D-1199) do informativo DeRE. |
+| 104999 | 134797 | SAM | 20/10/2026 | Criar relat�rio de confer�ncia do evento D-2101 do informativo DeRE. |
+| 105000 | 134793 | SAM | 20/10/2026 | Criar relat�rio de confer�ncia do evento D-1106 do informativo DeRE. |
+| 104966 | 134771 | SAM | 19/10/2026 | Corrigir as novas pend�ncias apresentadas pelo SNYK no servidor do Busca NF-e. |
+| 104989 | 134731 | NE | 16/10/2026 | N�o est� sendo gerada corretamente a contabiliza��o dos impostos "183-IBS" e "18 |
+| 104922 | 134715 | NE | 16/10/2026 | Desfazer a implementa��o da SAI 102459. |
+| 104949 | 134714 | SAM | 16/10/2026 | Criar o relat�rio de confer�ncia dos eventos de tabela do informativo DeRE. |
+| 104904 | 134702 | SAIL | 15/10/2026 | Implementar o evento D-1121-Rela��o de Dedu��es Utilizadas na Apura��o no inform |
+| 104895 | 134666 | NE | 14/10/2026 | PR-N�o est� sendo gerado o valor correto no campo "07-VL_ICMS" do registro C197  |
+| 104950 | 134660 | SAM | 14/10/2026 | Criar o relat�rio de confer�ncia do evento D-1121-Rela��o de Dedu��es Utilizadas |
+| 104959 | 134654 | SAM | 13/10/2026 | Implementar as telas/configura��es para importa��o da Nota Fiscal Eletr�nica de  |
+| 104912 | 134593 | NE | 08/10/2026 | N�o est� armazenando a NF-e da empresa com inscri��o CAEPF quando o respons�vel  |
+| 104946 | 134587 | SAIL | 08/10/2026 | Implementar no sistema a Nota Fiscal Eletr�nica de Aliena��o de Bens Im�veis (NF |
+| 104861 | 134484 | NE | 05/10/2026 | Est� importando incorretamente o cr�dito outorgado do dispositivo 16 com 9% quan |
+| 104705 | 134434 | SAM | 01/10/2026 | Realizar testes na atualiza��o da vers�o do Tomcat no servidor do Busca NF-e. |
+| 104701 | 134412 | NE | 30/09/2026 | PR-N�o est�o sendo gerados os registros 0460, C195 e C197 no informativo SPED Fi |
+| 104603 | 134314 | SAM | 25/09/2026 | Ampliar o envio em lote (compacta��o em ZIP de at� 50 notas) do Busca NF-e Clien |
+| 104566 | 134222 | SAM | 23/09/2026 | Incluir op��o de contrata��o de certificado digital nas mensagens que fazem refe |
+| 104579 | 134218 | NE | 23/09/2026 | PR-Est� sendo gerado incorretamente um registro E113 com valor incorreto e outro |
+| 104834 | 134217 | NE | 23/09/2026 | GO-N�o est� sendo gerada corretamente a apura��o do imposto 27-ICMS Antecipado,  |
 
 ## Temas Frequentes
 
 | Tema | Ocorrencias |
 |------|-------------|
-| icms | 3862 |
-| nf-e | 1651 |
-| nota fiscal | 1589 |
-| simples | 1305 |
-| simples nacional | 1148 |
+| icms | 3927 |
+| nf-e | 1719 |
+| nota fiscal | 1609 |
+| simples | 1319 |
+| simples nacional | 1162 |
 
 ## Descartadas Recentes (10 mais recentes)
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
-| 102859 | 132081 | NE | 01/07/2026 | Estão sendo geradas indevidamente as notas de "Operação considerada no cálculo d |
-| 101052 | 129803 | NE | 02/04/2026 | Em alguns casos está apresentando a mensagem "Data inferior a data de fechamento |
+| 105026 | 134845 | NE | 22/10/2026 | Est� apresentando a mensagem "Nenhum servidor de transfer�ncia de notas dispon�v |
+| 103936 | 133414 | SAM | 19/08/2026 | Caso de teste interno. Nao implementar. Validacao do fluxo de cadastro SAM ate S |
+| 103931 | 133406 | SAM | 19/08/2026 | Corrigir as novas pend�ncias "Medium" e "High" apresentadas pelo SNYK no servido |
+| 103554 | 132958 | NE | 03/08/2026 | Est� apresentando indevidamente o erro: "Ocorreu um erro ao buscar os clientes,  |
+| 103226 | 132499 | SAM | 17/07/2026 | Criar mensagem de alerta sobre o in�cio do preenchimento de IBS e CBS em documen |
+| 103194 | 132257 | NE | 08/07/2026 | RS-Est� importando incorretamente os valores do imposto 57-FCP-ST quando o arqui |
+| 102859 | 132081 | NE | 01/07/2026 | Est�o sendo geradas indevidamente as notas de "Opera��o considerada no c�lculo d |
+| 102757 | 131961 | NE | 25/06/2026 | SC-Est� sendo gerado incorretamente o valor dos cr�ditos pelas entradas na sub-a |
+| 101425 | 130331 | NE | 24/04/2026 | Em alguns casos est� travando o sistema ao gerar o relat�rio do Simples Nacional |
 | 101010 | 129811 | SAM | 02/04/2026 | Implementar o AlertCont�bil nas rotinas autom�ticas das importa��es NF-e Arquivo |
-| 101695 | 129731 | NE | 01/04/2026 | TO-N�o est�o sendo gerados corretamente os quadros 3 e 4 do informativo DIF, qua |
-| 100943 | 129661 | NE | 30/03/2026 | Est� habilitando indevidamente a guia "Relacionamento de produtos" no resumo de  |
-| 99213 | 126395 | SAL | 13/01/2026 | SP - Garantir funcionamento da integra��o do Cr�dito de ICMS com Escrita devido  |
-| 98904 | 125645 | NE | 18/12/2025 | Em alguns casos est� travando o sistema ao executar as "Rotinas autom�ticas" qua |
-| 98423 | 125124 | SAM | 05/12/2025 | Realizar testes ap�s atualiza��es das builds do TomCat e NginX no Busca NF-e. |
-| 97955 | 124194 | SAM | 11/11/2025 | Criar um servi�o do eSocial e demais threads que tire o processamento de todas a |
-| 98238 | 124148 | NE | 07/11/2025 | Em alguns casos est�o sendo gerados diferentes de uma compet�ncia para outra no  |
 
 ## Busca Completa
 

@@ -1,157 +1,484 @@
 ﻿# NEs Liberadas - Recentes (2022+)
 
-> Atualizado em: 14/07/2026 18:03
-> Total SAIs unicas: 3548
+> Atualizado em: 01/12/2026 11:25
+> Total SAIs unicas: 3885
 
 | SAI | PSAI | Versao | Gravidade | Cadastro | Situacao | Descricao (resumo) |
 |-----|------|--------|-----------|----------|----------|-------------------|
-| 103017 | 132319 | 10.6A-07 | Grave | 10/07/2026 | Respondido Gerente de Produto | Desfazimento da SAI 102079. |
-| 102944 | 132191 | 10.6A-07 | Normal | 06/07/2026 | Respondido Gerente de Produto | SC-Estão sendo gerados os valores incorretos na apuração e sub-apuração do ICMS  |
-| 102888 | 132136 | 10.6A-07 | Normal | 02/07/2026 | Respondido Gerente de Produto | Não está sendo feito o cálculo correto do imposto 7-IRPJ, quando no período poss |
-| 102928 | 132128 | 10.6A-07 | Normal | 02/07/2026 | Respondido Gerente de Testes | Está apresentando indevidamente mensagem de validação no cálculo do LALUR, quand |
-| 102872 | 132110 | 10.6A-07 | Normal | 02/07/2026 | Respondido Gerente de Produto | Está ocorrendo erro de sistema ao realizar uma alteração referente à data de emi |
-| 102841 | 132095 | 10.6A-07 | Grave | 01/07/2026 | Respondido Gerente de Produto | Está ocorrendo erro "Ocorreu um erro ao buscar informações da instituição" ao ac |
-| 102862 | 132058 | 10.6A-07 | Normal | 30/06/2026 | Respondido Gerente de Testes | Em alguns casos está apresentando indevidamente na apuração a mensagem 'Foram id |
-| 102781 | 132030 | 10.6A-07 | Normal | 29/06/2026 | Respondido Gerente de Produto | Ao desconciliar a ultima transação do extrato da competência está travando o sis |
-| 102797 | 132015 | 10.6A-07 | Normal | 29/06/2026 | Respondido Gerente de Produto | Não está sendo demonstrado o acumulador utilizado nas notas no utilitários "Alte |
-| 102736 | 131959 | 10.6A-07 | Grave | 25/06/2026 | Respondido Gerente de Produto | CE-Está ocorrendo erro de sistema ao tentar realizar uma alteração nas notas de  |
-| 102677 | 131884 | 10.6A-07 | Normal | 23/06/2026 | Respondido Gerente de Produto | Está gerando indevidamente valores de PIS e COFINS nos impostos normais referent |
-| 102683 | 131874 | 10.6A-07 | Normal | 23/06/2026 | Respondido Gerente de Produto | Está replicando indevidamente as linhas de acumuladores da guia "Serviços/Acumul |
+| 105769 | 135710 | Escrita -Tribut | Normal | 26/11/2026 | Liberado Antecipadamente | Não estão sendo disponibilizados ao Domínio Contábil os CT-e OS mesmo quando est |
+| 105660 | 135639 | 10.6A-12 | Normal | 24/11/2026 | Respondido Gerente de Produto | Status "Transação atualizada" não aparece na tela após atualização |
+| 105665 | 135503 | 10.6A-12 | Normal | 18/11/2026 | Respondido Gerente de Testes | Está ocorrendo indevidamente o erro de importação "Não foi encontrada relação de |
+| 105539 | 135462 | 10.6A-11 | Normal | 16/11/2026 | Em Teste DEMO | Est� sendo emitida mensagem de envio do evento 112150 na nota de Sa�da, quando a |
+| 105515 | 135461 | 10.6A-11 | Grave | 16/11/2026 | Em Teste DEMO | Valida��o do USUARIO_DIGITAL_BANKING est� for�ando a grava��o de dados |
+| 105552 | 135435 | 10.6A-12 | Normal | 16/11/2026 | Respondido Gerente de Produto | Não está sendo reconhecida cadastro de conta corrente para processamento das tra |
+| 105507 | 135394 | 10.6A-11 | Normal | 12/11/2026 | Em Teste DEMO | N�o est� importando os documentos referenciados nas entradas quando o emitente d |
+| 105420 | 135339 | 10.6A-11 | Grave | 11/11/2026 | Em Teste DEMO | Est� encerrando o sistema na etapa "1/7" ao importar notas de entradas, quando o |
+| 105405 | 135325 | 10.6A-11 | Normal | 10/11/2026 | Em Teste DEMO | Est� sendo gerado o nome incorreto para o grupo "Ajustes da Apura��o Assistida I |
+| 105452 | 135130 | 10.6A-11 | Normal | 04/11/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto para os impostos 6-CSLL, 7-IRPJ, 110-CSLL/ |
+| 105274 | 135073 | 10.6A-11 | Normal | 03/11/2026 | Em Teste DEMO | Em alguns casos o sistema est� encerrando ao gravar as configura��es de importa� |
+| 105196 | 135045 | 10.6A-11 | Normal | 30/10/2026 | Em Teste DEMO | USUARIO_DIGITAL_BANKING inicia apenas com usu�rio gerente |
+| 105384 | 135044 | 10.6A-11 | Normal | 30/10/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto para os impostos 6-CSLL e 110-CSLL/SCP na  |
+| 105206 | 135039 | 10.6A-11 | Normal | 30/10/2026 | Em Teste DEMO | Est� validando incorretamente para o envio da DeRE, os campos de 'Fim Validade'  |
+| 105106 | 134934 | 10.6A-11 | Normal | 27/10/2026 | Em Teste DEMO | Est�o sendo gerados mais de um evento 211150, quando possuir nota de entrada seg |
+| 105108 | 134917 | 10.6A-11 | Normal | 26/10/2026 | Em Teste DEMO | N�o est� sendo habilitada a op��o "Nota de d�bito para fins de ajuste da apura�� |
+| 105194 | 134910 | 10.6A-11 | Normal | 26/10/2026 | Em Teste DEMO | Est� sendo demonstrada indevidamente mais de uma linha para a mesma nota fiscal  |
+| 105071 | 134899 | 10.6A-11 | Normal | 23/10/2026 | Em Teste DEMO | Est�o sendo consideradas indevidamente notas sem os impostos 183-IBS ou 184-CSB  |
+| 105059 | 134882 | 10.6A-11 | Normal | 23/10/2026 | Em Teste DEMO | N�o est� sendo gerada corretamente a integra��o cont�bil dos impostos 6-CSLL e 7 |
+| 105070 | 134879 | 10.6A-11 | Normal | 23/10/2026 | Em Teste DEMO | Est� ocorrendo erro de sistema na emiss�o do informativo DIRB, quando o imposto  |
+| 105048 | 134871 | 10.6A-11 | Normal | 23/10/2026 | Em Teste DEMO | Est� ocorrendo erro de sistema ao abrir a janela de "Consulta do Envio dos Arqui |
+| 105056 | 134847 | 10.6A-11 | Normal | 22/10/2026 | Em Teste DEMO | Em alguns casos est� quebrando a assinatura do XML da NFS-e no download e no env |
+| 105026 | 134845 |  | Grave | 22/10/2026 | Aguardando Resposta do Desenvolvimento DEMO | Est� apresentando a mensagem "Nenhum servidor de transfer�ncia de notas dispon�v |
+| 105107 | 134825 | 10.6A-11 | Normal | 21/10/2026 | Em Teste DEMO | Est� sendo habilitada indevidamente a op��o "03-Retorno por recusa total na entr |
+| 105014 | 134823 | 10.6A-11 | Normal | 21/10/2026 | Em Teste DEMO | N�o est� sendo habilitada a guia "IVA" na janela "Notas de Entrada", quando for  |
+| 104989 | 134731 | 10.6A-11 | Normal | 16/10/2026 | Em Teste DEMO | N�o est� sendo gerada corretamente a contabiliza��o dos impostos "183-IBS" e "18 |
+| 104937 | 134726 | 10.6A-10 | Normal | 16/10/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro de banco de dados ao realizar a integra��o c |
+| 104930 | 134721 | 10.6A-10 | Normal | 16/10/2026 | Em Teste DEMO | Est� sendo apresentada mensagem de bloqueio na tela de lan�amentos cont�beis ao  |
+| 104922 | 134715 | 10.6A-10 | Grave | 16/10/2026 | Em Teste DEMO | Desfazer a implementa��o da SAI 102459. |
+| 104895 | 134666 | 10.6A-10 | Normal | 14/10/2026 | Em Teste DEMO | PR-N�o est� sendo gerado o valor correto no campo "07-VL_ICMS" do registro C197  |
+| 104918 | 134620 | 10.6A-11 | Normal | 13/10/2026 | Em Teste DEMO | SC-N�o est� sendo gerado corretamente o quadro 15 do informativo "DIME", quando  |
+| 104912 | 134593 | Escrita -Tribut | Normal | 08/10/2026 | Liberado Antecipadamente | N�o est� armazenando a NF-e da empresa com inscri��o CAEPF quando o respons�vel  |
+| 104809 | 134582 | 10.6A-10 | Normal | 08/10/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 6-CSLL, 7-IRPJ, |
+| 104837 | 134581 | 10.6A-11 | Normal | 08/10/2026 | Em Teste DEMO | MS-Est�o sendo gerados indevidamente os registros C195 e C197 no informativo SPE |
+| 104920 | 134579 | 10.6A-11 | Normal | 08/10/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto no campo 04-REC_FIN_RET do registro 1800 d |
+| 104861 | 134484 | 10.6A-11 | Normal | 05/10/2026 | Em Teste DEMO | Est� importando incorretamente o cr�dito outorgado do dispositivo 16 com 9% quan |
+| 104766 | 134482 | 10.6A-11 | Normal | 05/10/2026 | Em Teste DEMO | Em alguns casos, o item 6.1 est� demonstrando sem c�digo e como detalhar sim     |
+| 104727 | 134462 | 10.6A-10 | Grave | 05/10/2026 | Em Teste DEMO | MG-Est�o sendo gerados indevidamente os registros 0460, C195 e C197 no informati |
+| 104718 | 134445 | 10.6A-10 | Normal | 01/10/2026 | Em Teste DEMO | Est� sendo calculado incorretamente o valor dos impostos 6-CSLL, 7-IRPJ, 110-CSL |
+| 104874 | 134433 | 10.6A-10 | Normal | 01/10/2026 | Em Teste DEMO | Em alguns casos, est� apresentando a mensagem de erro Column 'LOCAL_ARQUIVOS_TRA |
+| 104803 | 134423 | 10.6A-10 | Normal | 01/10/2026 | Em Teste DEMO | N�o est� importando arquivos na tela "Altera��o plano de contas" do SPED Cont�bi |
+| 104701 | 134412 | 10.6A-10 | Normal | 30/09/2026 | Em Teste DEMO | PR-N�o est�o sendo gerados os registros 0460, C195 e C197 no informativo SPED Fi |
+| 104735 | 134405 | 10.6A-10 | Normal | 30/09/2026 | Em Teste DEMO | N�o est� mantendo os campos do quadro "Imprimir plano Parcial" preenchidos ao tr |
+| 104919 | 134385 | 10.6A-11 | Normal | 29/09/2026 | Em Teste DEMO | N�o est� sendo retornada a guia "PIS/COFINS Importa��o" na janela "Central de Pe |
+| 104646 | 134343 | 10.6A-10 | Normal | 28/09/2026 | Em Teste DEMO | Em alguns casos, est� ocorrendo erro ao acessar os par�metros da contabilidade,  |
+| 104628 | 134337 |  | Normal | 28/09/2026 | Aguardando Resposta do Desenvolvimento DEMO | Est� sendo apresentada indevidamente a mensagem "CNPJ n�o encontrado. Limites de |
+| 104625 | 134328 | 10.6A-10 | Normal | 28/09/2026 | Em Teste DEMO | Em alguns casos, est� ocorrendo o erro Column GERA_DERE_PAR not found, ao execut |
+| 104613 | 134319 | 10.6A-10 | Grave | 25/09/2026 | Em Teste DEMO | Ocorre mensagem de erro ao gravar os lan�amentos da Contabilidade Digital quando |
+| 104750 | 134306 | 10.6A-10 | Normal | 25/09/2026 | Em Teste DEMO | Em alguns casos est� sendo calculado o valor incorreto dos impostos 183-IBS e 18 |
+| 104594 | 134300 | 10.6A-10 | Normal | 25/09/2026 | Em Teste DEMO | Est� sendo apresentada indevidamente a mensagem de erro "Ocorreu um erro ao inse |
+| 104590 | 134287 | 10.6A-10 | Normal | 25/09/2026 | Em Teste DEMO | Est� ocorrendo erro de banco de dados ao realizar a apura��o do per�odo, quando  |
+| 104580 | 134285 | 10.6A-10 | Normal | 24/09/2026 | Em Teste DEMO | PR-Est� sendo gerado incorreto o arquivo do informativo "SPED Fiscal", quando a  |
+| 104565 | 134271 | 10.6A-10 | Normal | 24/09/2026 | Em Teste DEMO | Processamento incorreto de deletes de transa��es com status 'aguardando confirma |
+| 105041 | 134269 | 10.6A-11 | Normal | 24/09/2026 | Em Teste DEMO | N�o emite a mensagem correta no m�s corrente do 'Extrato mensal' Santander |
+| 104537 | 134226 | 10.6A-11 | Normal | 23/09/2026 | Em Teste DEMO | Regra de "Aguardando transa��o na outra conta banc�ria" valida incorretamente po |
+| 104579 | 134218 | 10.6A-10 | Normal | 23/09/2026 | Em Teste DEMO | PR-Est� sendo gerado incorretamente um registro E113 com valor incorreto e outro |
+| 104834 | 134217 | 10.6A-11 | Normal | 23/09/2026 | Em Teste DEMO | GO-N�o est� sendo gerada corretamente a apura��o do imposto 27-ICMS Antecipado,  |
+| 104836 | 134198 | 10.6A-11 | Normal | 22/09/2026 | Em Teste DEMO | SP-N�o est� sendo feita a integra��o do valor do ICMS monof�sico na janela de In |
+| 104508 | 134181 | 10.6A-09 | Normal | 22/09/2026 | Liberado Antecipadamente | N�o est� atualizando o agente de comunica��o no arquivo 10.6A-08-10 |
+| 104517 | 134145 | 10.6A-11 | Normal | 18/09/2026 | Em Teste DEMO | RJ-N�o est� importando a base de c�lculo e o valor do imposto 154-FOT quando no  |
+| 104456 | 134126 | 10.6A-10 | Normal | 18/09/2026 | Em Teste DEMO | Corrigir o gerenciamento USUARIO_DIGITAL_BANK para evitar o ac�mulo de conex�es  |
+| 104467 | 134114 | 10.6A-10 | Normal | 17/09/2026 | Em Teste DEMO | Est� sendo gerado incorretamente o c�lculo do limite dos impostos 6-CSLL, 7-IRPJ |
+| 104468 | 134067 | 10.6A-10 | Normal | 16/09/2026 | Em Teste DEMO | Est� sendo desmarcada indevidamente a op��o "Produto n�o sujeito � redu��o linea |
+| 104411 | 134036 | 10.6A-09 | Normal | 16/09/2026 | Em Teste DEMO | Est� sendo gerada incorretamente a informa��o do campo "Chave NFS-e Via" da jane |
+| 104390 | 134013 | 10.6A-10 | Normal | 15/09/2026 | Em Teste DEMO | Est� sendo gerado o valor incorreto do campo "03-VL_REC_BRT" dos registros M210  |
+| 104363 | 133973 | 10.6A-09 | Normal | 14/09/2026 | Em Teste DEMO | N�o est� sendo mantida a informa��o selecionada no campo "Tipo de Dedu��o" da ja |
+| 104675 | 133971 | 10.6A-11 | Normal | 11/09/2026 | Em Teste DEMO | Status "aguardando confirma��o banc�ria" est� com a Treeview sendo demonstrado i |
+| 104342 | 133963 | 10.6A-09 | Normal | 11/09/2026 | Em Teste DEMO | Em alguns casos o cont�bil n�o est� recebendo as notas do Busca NF-e cliente qua |
+| 104368 | 133940 | 10.6A-10 | Normal | 11/09/2026 | Em Teste DEMO | N�o est� sendo gerado corretamente o relat�rio "Demonstrativo do imposto" para o |
+| 104369 | 133939 | 10.6A-10 | Normal | 11/09/2026 | Em Teste DEMO | Est� ocorrendo erro de banco de dados ao replicar a tabela "V�nculo de NCM/NBS p |
+| 104354 | 133938 | 10.6A-09 | Normal | 11/09/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo o travamento do sistema no processo de apura��o d |
+| 104967 | 133910 | 10.6A-11 | Normal | 10/09/2026 | Em Teste DEMO | N�o est� sendo preenchida a guia "IVA" no lan�amentos das notas fiscais, quando  |
+| 104297 | 133897 | 10.6A-09 | Grave | 09/09/2026 | Em Teste DEMO | N�o est� sendo realizada a baixa dos recebimentos de boletos no m�dulo Honor�rio |
+| 104281 | 133882 | 10.6A-09 | Normal | 09/09/2026 | Em Teste DEMO | Em algumas situa��es est� ocorrendo erro ao atualizar os bancos de dados de clie |
+| 104604 | 133869 | 10.6A-10 | Normal | 09/09/2026 | Em Teste DEMO | SC-N�o est� sendo gerado o lan�amento cont�bil referente a linha "Estorno de ICM |
+| 104317 | 133862 | 10.6A-09 | Normal | 08/09/2026 | Em Teste DEMO | N�o est� sendo feito c�lculo dos impostos 6-CSLL, 7-IRPJ, 110-CSLL/SCP e 1110-IR |
+| 104280 | 133861 | 10.6A-10 | Normal | 08/09/2026 | Em Teste DEMO | N�o est� mantendo setada a op��o "Com certificado digital por procura��o" na jan |
+| 104674 | 133847 | 10.6A-11 | Normal | 08/09/2026 | Em Teste DEMO | Rotina de reprocessamento n�o est� excluindo o lan�amento cont�bil da transa��o  |
+| 104261 | 133840 | 10.6A-09 | Normal | 08/09/2026 | Em Teste DEMO | Est� preenchendo com a informa��o incorreta a tag "folhasSalario" no envio da gu |
+| 104355 | 133795 | 10.6A-10 | Normal | 04/09/2026 | Em Teste DEMO | Est� apresentando o t�tulo incorreto para o relat�rio "Transfer�ncia de Bens ent |
+| 104224 | 133786 | 10.6A-10 | Normal | 03/09/2026 | Em Teste DEMO | Est� sendo deduzido indevidamente o valor do ISS Retido da base de c�lculo do PI |
+| 104213 | 133773 | 10.6A-09 | Normal | 03/09/2026 | Em Teste DEMO | N�o est� sendo demonstrada centralizada a janela "Atualizar Regime de Apura��o d |
+| 104225 | 133760 | 10.6A-09 | Normal | 02/09/2026 | Em Teste DEMO | N�o est� sendo calculado corretamente a majora��o dos impostos 6-CSLL, 7-IRPJ, 1 |
+| 104217 | 133743 | 10.6A-09 | Normal | 02/09/2026 | Em Teste DEMO | Esta sendo demonstrada a mensagem 'Data de consentimento n�o informada no regist |
+| 104181 | 133666 | 10.6A-11 | Normal | 31/08/2026 | Em Teste DEMO | Est� sendo validado incorretamente os valores do registro P150 com o P200/P400 n |
+| 104232 | 133639 | 10.6A-10 | Normal | 28/08/2026 | Em Teste DEMO | Est� sendo apresentada indevidamente a mensagem "CST/CSOSN ICMS Invalido" ao gra |
+| 104122 | 133638 | 10.6A-09 | Normal | 28/08/2026 | Em Teste DEMO | N�o est� sendo demonstrada a op��o "Precifica��o de Produtos" na janela "Configu |
+| 104664 | 133609 | 10.6A-10 | Normal | 27/08/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo correto dos impostos 6-CSLL e 7-IRPJ no relat�rio |
+| 104367 | 133597 | 10.6A-10 | Normal | 26/08/2026 | Em Teste DEMO | Est�o sendo feitas indevidamente altera��es nas notas atrav�s do utilit�rio "Alt |
+| 104076 | 133569 | 10.6A-09 | Grave | 26/08/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro na tabela 'EFIMPORTADOR_FIXO_NFSE_NACIONAL_E |
+| 104063 | 133553 | 10.6A-09 | Normal | 25/08/2026 | Em Teste DEMO | N�o est� limintando a quantidade de conex�es no banco de dados do usu�rio 'USUAR |
+| 104163 | 133550 | Escrita -Tribut | Normal | 25/08/2026 | Liberado Antecipadamente | Est� sendo armazenado incorretamente como sa�da as Notas Fiscais de Consumidor E |
+| 104052 | 133539 | 10.6A-09 | Normal | 25/08/2026 | Em Teste DEMO | N�o est� sendo confirmado o recebimento dos lan�amentos cont�beis j� recebidos d |
+| 104066 | 133493 | 10.6A-11 | Normal | 24/08/2026 | Em Teste DEMO | Est� ocorrendo o erro de sistema ao importar arquivos compactados em .zip quando |
+| 104203 | 133487 | 10.6A-09 | Normal | 24/08/2026 | Em Teste DEMO | Em alguns casos n�o est�o sendo gerados os eventos no informativo EFD-Reinf em a |
+| 104708 | 133455 | 10.6A-10 | Normal | 21/08/2026 | Em Teste DEMO | N�o est�o sendo considerados corretamente os Ajustes de Redu��o de Cr�dito na ap |
+| 104088 | 133454 | 10.6A-09 | Normal | 21/08/2026 | Em Teste DEMO | Em alguns casos o sistema � encerrado indevidamente ao realizar a apura��o da em |
+| 104961 | 133449 | 10.6A-11 | Normal | 21/08/2026 | Em Teste DEMO | AC-Est� sendo gerado incorretamente o lan�amento de zeramento para o imposto "1- |
+| 104649 | 133442 | 10.6A-11 | Normal | 20/08/2026 | Em Teste DEMO | Est� sendo gerado indevidamente o valor de juros, multas e outras no Demonstrati |
+| 104106 | 133432 | 10.6A-11 | Normal | 20/08/2026 | Em Teste DEMO | Est� sendo gerado o valor incorreto no campo "Receita Bruta Total dos �ltimos 12 |
+| 103956 | 133429 | 10.6A-09 | Normal | 20/08/2026 | Em Teste DEMO | Est� ocorrendo erro de sistema ao lan�ar uma nota fiscal de servi�o onde essa no |
+| 104048 | 133420 | 10.6A-10 | Normal | 20/08/2026 | Em Teste DEMO | RJ-Est�o sendo geradas incorretamente as informa��es do imposto 57-FECP-DI no re |
+| 103925 | 133391 | 10.6A-08 | Normal | 19/08/2026 | Em Teste DEMO | Est� ocorrendo um erro interno ao tentar carregar as notas que devem ser enviada |
+| 104391 | 133380 | 10.6A-10 | Normal | 19/08/2026 | Em Teste DEMO | SC-N�o est� sendo gerada corretamente a apura��o e sub-apura��o do imposto 1-ICM |
+| 104050 | 133379 | 10.6A-09 | Normal | 19/08/2026 | Em Teste DEMO | Est� calculando indevidamente a Redu��o da Base de C�lculo da Tabela Municipal p |
+| 104007 | 133377 | 10.6A-10 | Normal | 19/08/2026 | Em Teste DEMO | ES-Est� sendo gerado incorretamente o "Hist�rico" na integra��o cont�bil do impo |
+| 104103 | 133376 | 10.6A-09 | Normal | 19/08/2026 | Em Teste DEMO | SC-N�o est� sendo calculado o imposto "32-FUNDOSOCIAL" na apura��o, quando a emp |
+| 104047 | 133375 | 10.6A-10 | Normal | 19/08/2026 | Em Teste DEMO | N�o est� sendo integrado o valor correto da reten��o referente ao imposto 38-COS |
+| 104241 | 133368 | 10.6A-11 | Normal | 18/08/2026 | Em Teste DEMO | N�o est� importando corretamente a op��o "Calcular redu��o conf. LC 224/2025" na |
+| 103905 | 133345 | 10.6A-09 | Normal | 18/08/2026 | Em Teste DEMO | N�o est� sendo integrado o valor correto dos impostos 6-CSLL e 7-IRPJ na integra |
+| 104102 | 133335 | 10.6A-10 | Normal | 17/08/2026 | Em Teste DEMO | SC-Est� sendo gerada incorretamente a contabiliza��o da linha "Estorno de cr�dit |
+| 104929 | 133334 | 10.6A-11 | Normal | 17/08/2026 | Em Teste DEMO | N�o est�o sendo demonstradas todas as compet�ncias no relat�rio "Anexo" para a " |
+| 103906 | 133321 | 10.6A-09 | Normal | 17/08/2026 | Em Teste DEMO | Est�o sendo geradas indevidamente v�rias vezes as informa��es do lan�amento de L |
+| 103894 | 133313 | 10.6A-11 | Normal | 14/08/2026 | Em Teste DEMO | Est� gerando valor incorreto da adi��o da CSLL, quando o tipo de atividade � "Am |
+| 104065 | 133303 | 10.6A-11 | Normal | 14/08/2026 | Em Teste DEMO | Est� sendo demonstrada indevidamente a NFS-e na janela Importa��o NFS-e API quan |
+| 103843 | 133281 | 10.6A-11 | Normal | 13/08/2026 | Em Teste DEMO | Est� exibindo o valor incorreto na coluna Saldo Anterior dos quadros Saldos da C |
+| 104021 | 133279 | 10.6A-11 | Normal | 13/08/2026 | Em Teste DEMO | Est� calculando incorretamente o valor da compensa��o de per�odos anteriores do  |
+| 103827 | 133277 | 10.6A-10 | Normal | 13/08/2026 | Em Teste DEMO | CONVENIO_ARRECADA��O n�o baixa Tributos Federais quando possui dados na folha e  |
+| 103810 | 133259 | 10.6A-08 | Normal | 13/08/2026 | Em Teste DEMO | SP-Est� sendo baixado indevidamente as NFC-e da empresa filial quando informado  |
+| 103963 | 133210 | 10.6A-10 | Normal | 12/08/2026 | Em Teste DEMO | Em alguns casos est� regerando o Estorno de receita - Anula��o CT-e e/ou CT-eOS  |
+| 103828 | 133191 | 10.6A-08 | Normal | 11/08/2026 | Em Teste DEMO | Ao reprocessar transa��es que estiveram com status Transa��o atualizada ap�s int |
+| 103724 | 133184 | 10.6A-10 | Normal | 11/08/2026 | Em Teste DEMO | N�o est� sendo somado o valor do IPI na base de c�lculo do imposto 38-COSIRF nas |
+| 103726 | 133182 | 10.6A-09 | Normal | 11/08/2026 | Em Teste DEMO | Est� ocorrendo erro de banco de dados ao executar as Rotinas Autom�ticas, quando |
+| 103777 | 133152 | 10.6A-09 | Normal | 11/08/2026 | Em Teste DEMO | N�o est� importando a linha do imposto 3-ISS quando o arquivo n�o cont�m as tags |
+| 103677 | 133148 | 10.6A-08 | Normal | 11/08/2026 | Em Teste DEMO | N�o est� sendo setado o valor correto no campo "Valor da dedu��o" da gui "Nota d |
+| 103806 | 133144 | 10.6A-11 | Normal | 10/08/2026 | Em Teste DEMO | Est� importando incorretamente o valor de CSLL retida nos Lan�amentos de Dedu��e |
+| 103695 | 133134 | 10.6A-08 | Normal | 10/08/2026 | Em Teste DEMO | MS-Est� sendo gerado o valor incorreto do campo 03-COD_AJ_APUR do registro E111  |
+| 104788 | 133121 | 10.6A-11 | Normal | 10/08/2026 | Em Teste DEMO | N�o est� realizando a baixa e contabiliza��o autom�tica de pagamentos de folha m |
+| 104123 | 133120 | 10.6A-10 | Normal | 10/08/2026 | Em Teste DEMO | PE-Est� sendo gerado o valor incorreto da linha  "Cr�dito presumido PRODEPE nas  |
+| 104061 | 133113 | 10.6A-10 | Normal | 07/08/2026 | Em Teste DEMO | SP-N�o esta importando os campos "Al�quota" e "Valor" do ICMS Simples Nacional p |
+| 104751 | 133081 | 10.6A-11 | Normal | 07/08/2026 | Em Teste DEMO | Em alguns casos est� fechando o sistema ao realizar as baixas das notas de sa�da |
+| 103646 | 133080 | 10.6A-09 | Grave | 07/08/2026 | Em Teste DEMO | Chegada de atualiza��es de transa��o antes da configura��o dos par�metros est� t |
+| 103797 | 133049 | Escrita -Tribut | Normal | 06/08/2026 | Liberado Antecipadamente | Em alguns casos n�o est�o sendo habilitadas as caixas de e-mail do BOX-e ao sere |
+| 103630 | 133031 | 10.6A-09 | Normal | 05/08/2026 | Em Teste DEMO | Consentimento n�o configurado est� baixando dados em outros m�dulos |
+| 103602 | 133027 | 10.6A-08 | Normal | 05/08/2026 | Em Teste DEMO | N�o est� sendo considerado o limite correto no c�lculo da majora��o dos impostos |
+| 103792 | 133026 | Escrita -Tribut | Normal | 05/08/2026 | Liberado Antecipadamente | Est� apresentando indevidamente a mensagem: "Essa empresa j� possui uma chave. C |
+| 103587 | 133019 | 10.6A-08 | Normal | 05/08/2026 | Em Teste DEMO | SC-N�o est� sendo  gerada a linha "Devolu��o do cr�dito presumido abatedor de ga |
+| 103692 | 132971 | 10.6A-09 | Normal | 04/08/2026 | Em Teste DEMO | Est� sendo habilitado indevidamente o bot�o "Sele��o" do "Extrator da DIRF". |
+| 104194 | 132962 | 10.6A-11 | Normal | 03/08/2026 | Em Teste DEMO | Est� importando indevidamente mais de um tanque com o mesmo identificador quando |
+| 103554 | 132958 |  | Normal | 03/08/2026 | Aguardando Resposta do Desenvolvimento DEMO | Est� apresentando indevidamente o erro: "Ocorreu um erro ao buscar os clientes,  |
+| 103549 | 132956 | 10.6A-09 | Normal | 03/08/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro na tabela 'EFMOVIMENTO_AJUSTE_ESTADUAL_RS_DE |
+| 103514 | 132947 | 10.6A-08 | Normal | 03/08/2026 | Em Teste DEMO | RJ-Est� ocorrendo erro de sistema ao realizar o c�lculo do per�odo, quando nos p |
+| 103577 | 132928 | 10.6A-08 | Normal | 03/08/2026 | Em Teste DEMO | SC-N�o est�o sendo gerados o registros C195 e C197 com c�digo de ajuste SC540000 |
+| 103655 | 132926 | 10.6A-09 | Normal | 31/07/2026 | Em Teste DEMO | Falha no processo de contabiliza��o e travamento de thread de atualiza��o ao alt |
+| 103706 | 132925 | 10.6A-08 | Normal | 31/07/2026 | Em Teste DEMO | Inscri��o da Receita Federal est� sendo gerada configura��o quando pela tela de  |
+| 103633 | 132911 | 10.6A-11 | Normal | 31/07/2026 | Em Teste DEMO | N�o est� importando corretamente as receitas dos registros P200/400 do informati |
+| 103515 | 132908 | 10.6A-08 | Normal | 31/07/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 7-IRPJ e 6-CSLL |
+| 104054 | 132906 | 10.6A-10 | Normal | 31/07/2026 | Em Teste DEMO | SP-Est� calculando incorretamente a linha "T = M�dia, dos �ltimos 12 meses, incl |
+| 104104 | 132899 | 10.6A-09 | Normal | 30/07/2026 | Em Teste DEMO | Est� sendo gerada a informa��o incorreta nos campos "09-CST_PIS" e "13-CST_COFIN |
+| 103472 | 132891 | 10.6A-08 | Normal | 30/07/2026 | Em Teste DEMO | Est� replicando indevidamente as linhas de produtos das guias "Servi�os/Itens" e |
+| 103497 | 132888 | 10.6A-09 | Normal | 30/07/2026 | Em Teste DEMO | Est� alterando a situa��o dos v�nculos preenchidos automaticamente na tela "Impo |
+| 103461 | 132885 | 10.6A-08 | Normal | 30/07/2026 | Em Teste DEMO | PR-N�o est� sendo gerado o registro E113 no informativo SPED Fiscal, quando efet |
+| 103492 | 132874 | 10.6A-11 | Normal | 29/07/2026 | Em Teste DEMO | Est� bloqueando indevidamente o CNPJ informado no campo "CNPJ da Incorpora��o Af |
+| 103441 | 132870 | 10.6A-08 | Normal | 29/07/2026 | Em Teste DEMO | Est� apresentando erro de banco de dados na atualiza��o da vers�o 10.6A-07, quan |
+| 103435 | 132846 | 10.6A-10 | Normal | 29/07/2026 | Em Teste DEMO | Est� sendo considerado o valor incorreto do valor limite n�o sujeito ao adiciona |
+| 103596 | 132844 | 10.6A-11 | Normal | 28/07/2026 | Em Teste DEMO | N�o est� apresentando corretamente as contas no Balan�o Referencial para o ano d |
+| 103680 | 132806 | 10.6A-09 | Normal | 28/07/2026 | Em Teste DEMO | CE-N�o est�o sendo gerados os registros E220, E240 e E250 no informativo SPED Fi |
+| 103603 | 132802 | 10.6A-09 | Normal | 28/07/2026 | Em Teste DEMO | Est� apresentando indevidamente a mensagem "Existem lan�amentos cont�beis sem la |
+| 103489 | 132799 | 10.6A-11 | Normal | 28/07/2026 | Em Teste DEMO | Em alguns casos, est� apresentando lentid�o na emiss�o do Balancete a partir da  |
+| 103779 | 132776 | 10.6A-09 | Normal | 28/07/2026 | Em Teste DEMO | RJ-N�o est�o gerando os registros "0190", "0200", "0460", "D195" e "D197" com o  |
+| 103643 | 132774 | 10.6A-09 | Normal | 27/07/2026 | Em Teste DEMO | Est� ocorrendo erro ao alterar transa��o de "Transfer�ncia entre contas da pr�pr |
+| 103405 | 132772 | 10.6A-08 | Normal | 27/07/2026 | Em Teste DEMO | N�o est� sendo calculado corretamente o valor dos impostos 6-CSLL/7-IRPJ/110-CSL |
+| 103394 | 132770 | 10.6A-08 | Normal | 27/07/2026 | Em Teste DEMO | Est� ocorrendo erro de sistema na guia "IVA" do Planejamento Tribut�rio, quando  |
+| 103434 | 132764 | 10.6A-08 | Normal | 27/07/2026 | Em Teste DEMO | N�o est� sendo gerado o cClassTrib correto no relat�rio "Classifica��o Tribut�ri |
+| 103418 | 132752 | 10.6A-08 | Normal | 27/07/2026 | Em Teste DEMO | Est� apresentando mensagem de valida��o indevidamente ao gravar os Outros Dados  |
+| 103470 | 132746 | 10.6A-10 | Normal | 27/07/2026 | Em Teste DEMO | N�o est�o sendo considerados corretamente os lan�amentos referenciais a cr�dito  |
+| 103475 | 132744 | 10.6A-10 | Normal | 27/07/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto do campo "Base de c�lculo" da janela "Base |
+| 103748 | 132742 | 10.6A-10 | Normal | 27/07/2026 | Em Teste DEMO | GO-Em alguns casos est� calculando o imposto 60-PROTEGE inferior ao valor espera |
+| 103354 | 132699 | 10.6A-08 | Normal | 24/07/2026 | Em Teste DEMO | N�o est� sendo deduzido o valor do ICMS do c�lculo do imposto 6-CSLL e 7-IRPJ, q |
+| 103644 | 132692 | 10.6A-09 | Normal | 23/07/2026 | Em Teste DEMO | Est� sendo solicitando a conta cont�bil da institui��o mesmo ap�s cancelamento d |
+| 103378 | 132672 | 10.6A-11 | Normal | 23/07/2026 | Em Teste DEMO | Est� demonstrando a m�scara da classifica��o das contas cont�beis incorretamente |
+| 103301 | 132655 | 10.6A-08 | Normal | 22/07/2026 | Em Teste DEMO | N�o est� zerando os valores dos impostos 183-IBS e 184-CBS na guia IVA quando re |
+| 103425 | 132651 | 10.6A-08 | Normal | 22/07/2026 | Em Teste DEMO | Transa��o do tipo outros n�o est� contabilizando ao efetuar a baixa de parcela |
+| 103328 | 132633 | 10.6A-08 | Normal | 22/07/2026 | Em Teste DEMO | SC-N�o est� sendo demonstrado corretamente o Demonstrativo de Cr�dito Presumido  |
+| 104024 | 132603 | 10.6A-10 | Normal | 21/07/2026 | Em Teste DEMO | Est� gerando incorretamente a data dos campos "Per�odo de apura��o" e "Data de V |
+| 103365 | 132581 | 10.6A-09 | Normal | 21/07/2026 | Em Teste DEMO | N�o est�o sendo importados os valores da CSLL retidas para o registro Y570 do SP |
+| 104180 | 132573 | 10.6A-10 | Normal | 21/07/2026 | Em Teste DEMO | Em alguns casos est� deduzindo indevidamente o Fundo Ampara RS do valor do ICMS  |
+| 103273 | 132558 | ONVIO Escrita - | Normal | 21/07/2026 | Liberado Antecipadamente | Est� ocorrendo erro indevidamente ao tentar realizar o download de NFC-e quando  |
+| 103225 | 132555 | 10.6A-08 | Normal | 21/07/2026 | Em Teste DEMO | SC-N�o est� sendo gerada a linha "Estorno de cr�ditos devolu��o-Apura��o normal  |
+| 103300 | 132527 | 10.6A-08 | Normal | 20/07/2026 | Em Teste DEMO | Est� ocorrendo o erro de sistema "Algum dado n�o cadastrado!" ao gravar a import |
+| 103302 | 132479 | 10.6A-10 | Normal | 17/07/2026 | Em Teste DEMO | Est� apresentando diferen�a de valores entre o Balan�o e o Balancete, quando pos |
+| 103197 | 132463 | 10.6A-08 | Normal | 16/07/2026 | Em Teste DEMO | SC-Est�o sendo gerados incorretamente a sub apura��o do imposto "1-ICMS" e os re |
+| 103202 | 132454 | 10.6A-08 | Normal | 16/07/2026 | Em Teste DEMO | SP-Est� sendo gerado indevidamente o registro C197 com c�digo de ajuste SP100907 |
+| 103714 | 132437 | 10.6A-09 | Normal | 16/07/2026 | Em Teste DEMO | As transa��es n�o est�o contabilizando autom�tico quando passam pela thread de i |
+| 103293 | 132436 | 10.6A-08 | Normal | 16/07/2026 | Em Teste DEMO | SC-N�o est� sendo gerado o Subtipo interestadual no quadro 15 da DIME, quando no |
+| 103474 | 132432 | 10.6A-09 | Normal | 15/07/2026 | Em Teste DEMO | Est� sendo habilitado indevidamente o campo "Redutor de Ajuste:" nos Contratos I |
+| 103107 | 132406 | 10.6A-07 | Normal | 15/07/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 6-CSLL e 110-CS |
+| 103098 | 132405 | 10.6A-07 | Grave | 15/07/2026 | Em Teste DEMO | N�o est� sendo considerado o valor correto do limite de majora��o para os impost |
+| 103154 | 132402 | 10.6A-10 | Normal | 15/07/2026 | Em Teste DEMO | N�o est� sendo deduzido o valor do desconto da Base de C�lculo do PIS e COFINS n |
+| 103707 | 132393 | 10.6A-08 | Normal | 14/07/2026 | Em Teste DEMO | Em alguns casos, o hist�rico est� sendo preenchido errado |
+| 103097 | 132387 | 10.6A-07 | Normal | 14/07/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo da majora��o do imposto 110-CSLL, quando a SCP fo |
+| 103260 | 132378 | 10.6A-08 | Normal | 14/07/2026 | Em Teste DEMO | SC-N�o est�o sendo gerados os valores corretos na apura��o e sub-apura��o do imp |
+| 103085 | 132349 | 10.6A-07 | Normal | 13/07/2026 | Em Teste DEMO | Est� importando incorretamente as receitas dos registros P200/P400 do bot�o 'Out |
+| 104204 | 132342 | 10.6A-10 | Normal | 13/07/2026 | Em Teste DEMO | Est� sendo gerado indevidamente valor diferido referente aos impostos 6-CSLL e 7 |
+| 103229 | 132332 | 10.6A-10 | Normal | 13/07/2026 | Em Teste DEMO | Est� apresentando indevidamente a mensagem "Algum(ns) lan�amento(s) n�o foram al |
+| 103027 | 132327 | 10.6A-07 | Normal | 10/07/2026 | Em Teste DEMO | Em alguns casos, a concilia��o anterior est� sendo desfeita ao conciliar novas t |
+| 103084 | 132326 | 10.6A-07 | Normal | 10/07/2026 | Em Teste DEMO | Est� calculando incorretamente o adicional do IRPJ no registro N630 do SPED ECF, |
+| 103150 | 132325 | 10.6A-09 | Normal | 10/07/2026 | Em Teste DEMO | Est� ocorrendo erro de banco de dados ao gravar a importa��o, quando configurado |
+| 103017 | 132319 | 10.6A-07 | Normal | 10/07/2026 | Em Teste DEMO | Desfazimento da SAI 102079. |
+| 103071 | 132308 | 10.6A-09 | Normal | 10/07/2026 | Em Teste DEMO | Est� gerando o saldo anterior incorreto do PAT no relat�rio Controle de Incentiv |
+| 103424 | 132279 | 10.6A-09 | Normal | 09/07/2026 | Em Teste DEMO | O sistema est� alterando o valor de todas as linhas de lotes que foram atualizad |
+| 102985 | 132216 | 10.6A-07 | Normal | 07/07/2026 | Em Teste DEMO | N�o est� sendo salvo no bot�o "Altera��es..." a data de entrega dos lan�amentos  |
+| 102944 | 132191 | 10.6A-07 | Normal | 06/07/2026 | Em Teste DEMO | SC-Est�o sendo gerados os valores incorretos na apura��o e sub-apura��o do ICMS  |
+| 102984 | 132182 | 10.6A-09 | Normal | 06/07/2026 | Em Teste DEMO | Em alguns casos, est� apresentando erro de banco de dados ao realizar o zerament |
+| 103145 | 132156 | 10.6A-10 | Normal | 03/07/2026 | Em Teste DEMO | Est� deduzindo o valor dos descontos indevidamente do "Valor Cont�bil" e "Valor  |
+| 103426 | 132137 | 10.6A-08 | Normal | 02/07/2026 | Em Teste DEMO | A contabiliza��o autom�tica est� gravando com o usu�rio GERENTE ao inv�s de USUA |
+| 102888 | 132136 | 10.6A-07 | Normal | 02/07/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo correto do imposto 7-IRPJ, quando no per�odo poss |
+| 103798 | 132132 | 10.6A-10 | Normal | 02/07/2026 | Em Teste DEMO | Contas novas est�o sendo criadas com status conectado mesmo quando o consentimen |
+| 102928 | 132128 | 10.6A-07 | Normal | 02/07/2026 | Em Teste DEMO | Est� apresentando indevidamente mensagem de valida��o no c�lculo do LALUR, quand |
+| 102934 | 132120 | 10.6A-09 | Normal | 02/07/2026 | Em Teste DEMO | A transa��o com CNPJ da receita federal est� baixando o imposto indevido quando  |
+| 102872 | 132110 | 10.6A-07 | Normal | 02/07/2026 | Em Teste DEMO | Est� ocorrendo erro de sistema ao realizar uma altera��o referente � data de emi |
+| 103146 | 132104 | 10.6A-10 | Normal | 01/07/2026 | Em Teste DEMO | N�o est� sendo deduzido o valor do ISS da Base de C�lculo do PIS e COFINS na gui |
+| 102841 | 132095 | 10.6A-07 | Normal | 01/07/2026 | Em Teste DEMO | Est� ocorrendo erro "Ocorreu um erro ao buscar informa��es da institui��o" ao ac |
+| 103129 | 132094 | 10.6A-07 | Normal | 01/07/2026 | Em Teste DEMO | N�o est� sendo enviada para a atividade correta o documento Declara��o Mensal e  |
+| 102865 | 132066 | 10.6A-07 | Normal | 30/06/2026 | Em Teste DEMO | Est� atribuindo indevidamente a situa��o 'Equivalente entre contas' quando no 'O |
+| 102862 | 132058 | 10.6A-07 | Normal | 30/06/2026 | Em Teste DEMO | Em alguns casos est� apresentando indevidamente na apura��o a mensagem 'Foram id |
+| 103195 | 132057 | 10.6A-09 | Normal | 30/06/2026 | Em Teste DEMO | RS-Est� importando incorretamente o valor do imposto 8-DIFALI quando configurado |
+| 102922 | 132052 | 10.6A-09 | Normal | 30/06/2026 | Em Teste DEMO | N�o est� sendo ativada a empresa selecionada no painel de importa��o da Conta Az |
+| 104073 | 132050 | 10.6A-10 | Normal | 30/06/2026 | Em Teste DEMO | Em alguns casos, est� apresentando a mensagem 'Conta d�bito e conta Cr�dito est� |
+| 102781 | 132030 | 10.6A-07 | Normal | 29/06/2026 | Em Teste DEMO | Ao desconciliar a ultima transa��o do extrato da compet�ncia est� travando o sis |
+| 102850 | 132021 | 10.6A-07 | Normal | 29/06/2026 | Em Teste DEMO | N�o est� sendo apresentada mensagem de valida��o quanto a existir lan�amentos co |
+| 102833 | 132020 | 10.6A-08 | Normal | 29/06/2026 | Em Teste DEMO | N�o est� habilitando o bot�o 'Vinculadas...' na Baixa de bens quando a op��o 'Po |
+| 102797 | 132015 | 10.6A-07 | Normal | 29/06/2026 | Em Teste DEMO | N�o est� sendo demonstrado o acumulador utilizado nas notas no utilit�rios "Alte |
+| 102756 | 131995 | 10.6A-08 | Normal | 26/06/2026 | Em Teste DEMO | Est� demonstrando o c�digo e a descri��o do hist�rico da empresa indevida |
+| 102932 | 131981 | 10.6A-10 | Normal | 26/06/2026 | Em Teste DEMO | Est� apresentando indevidamente o erro: "N�o foi encontrado o benefici�rio de c� |
+| 102930 | 131966 | 10.6A-08 | Normal | 25/06/2026 | Em Teste DEMO | RO-N�o est� sendo gerado o hist�rico da contabiliza��o da linha "Estorno de Cr�d |
+| 102736 | 131959 | 10.6A-07 | Grave | 25/06/2026 | Em Teste DEMO | CE-Est� ocorrendo erro de sistema ao tentar realizar uma altera��o nas notas de  |
+| 102754 | 131953 | 10.6A-07 | Normal | 25/06/2026 | Em Teste DEMO | Est� importando incorretamente o valor do registro P200 e P400 do informativo SP |
+| 102749 | 131949 | 10.6A-08 | Normal | 25/06/2026 | Em Teste DEMO | Est� exibindo indevidamente contas que est�o com o v�nculo correto no relat�rio  |
+| 102879 | 131940 | 10.6A-10 | Normal | 24/06/2026 | Em Teste DEMO | Est� importando o valor incorreto de PIS e COFINS no item da nota de servi�o qua |
+| 103962 | 131936 | 10.6A-11 | Normal | 24/06/2026 | Em Teste DEMO | MG- N�o est� sendo gerado a linha "Cr�dito vinculado � op. alcan�ada pelo cr�dit |
+| 102798 | 131933 | 10.6A-09 | Normal | 24/06/2026 | Em Teste DEMO | Est� sendo gerado mensagem de erro no preenchimento do campo "Termo de verifica� |
+| 104389 | 131901 | 10.6A-10 | Normal | 24/06/2026 | Em Teste DEMO | Est� sendo gerado indevidamente o erro de Isen��o de ICMS na gera��o da DAS API, |
+| 102723 | 131896 | 10.6A-08 | Normal | 24/06/2026 | Em Teste DEMO | Em alguns casos n�o est� sendo calculado o imposto 103-INSS Receita Bruta.       |
+| 102706 | 131886 | 10.6A-09 | Normal | 23/06/2026 | Em Teste DEMO | Est� sendo apresentada indevidamente a op��o "NF-e SEFAZ SC" nas "Permiss�es dos |
+| 102677 | 131884 | 10.6A-07 | Normal | 23/06/2026 | Em Teste DEMO | Est� gerando indevidamente valores de PIS e COFINS nos impostos normais referent |
+| 102683 | 131874 | 10.6A-07 | Normal | 23/06/2026 | Em Teste DEMO | Est� replicando indevidamente as linhas de acumuladores da guia "Servi�os/Acumul |
+| 102867 | 131870 | 10.6A-10 | Normal | 23/06/2026 | Em Teste DEMO | Est� importando incorretamente o CFPS na nota quando no XML n�o h� informa��es d |
+| 103433 | 131860 | 10.6A-09 | Normal | 23/06/2026 | Em Teste DEMO | N�o est� sendo gerado valor na linha "Rendimentos Tribut�veis" do relat�rio Extr |
+| 102779 | 131854 | 10.6A-09 | Normal | 23/06/2026 | Em Teste DEMO | N�o est� sendo demonstrado a contabiliza��o para os impostos CSLL e IRPJ na jane |
 | 102621 | 131812 | 10.6A-06 | Normal | 22/06/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro de sistema ao realizar a integra��o cont�bil |
-| 102592 | 131759 | 10.6A-07 | Normal | 18/06/2026 | Aguardando Resposta do Desenvolvimento | Está apresentando erro na emissão do Balanço, quando marcada a opção "Detalhar p |
-| 102587 | 131739 | 10.6A-07 | Normal | 18/06/2026 | Aguardando Resposta do Desenvolvimento | Está apresentando incorretamente o código da filial no relatório Razão, quando m |
-| 102549 | 131727 | 10.6A-07 | Normal | 17/06/2026 | Aguardando Resposta do Desenvolvimento | Está apresentando saldos incorretos no Razão, quando a opção "Separar os lançame |
-| 102550 | 131637 | 10.6A-07 | Normal | 15/06/2026 | Aguardando Resposta do Desenvolvimento | Está gerando o saldo anterior incorreto no DFC em RTF no informativo SPED Contáb |
-| 102581 | 131615 |  | Normal | 12/06/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está apresentando uma mensagem clara na tela Lançamentos de extrato bancário |
-| 102534 | 131612 | 10.6A-07 | Normal | 12/06/2026 | Aguardando Resposta do Desenvolvimento | Não estão sendo gerados os registros I350 e I355 do informativo SPED Contábil qu |
-| 102475 | 131611 | 10.6A-07 | Normal | 12/06/2026 | Respondido Gerente de Testes | Está sendo validado incorretamente os valores do registro P150 com o P200/P400 n |
-| 102565 | 131603 |  | Normal | 12/06/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está impedindo a exclusão de lançamentos pela tela de Lançamentos de extrato |
-| 102460 | 131593 |  | Normal | 12/06/2026 | Aguardando Resposta do Desenvolvimento DEMO | Está aparecendo indevidamente o toggle da DMPL no cadastro e edição de rotinas p |
+| 102916 | 131771 | 10.6A-08 | Normal | 18/06/2026 | Em Teste DEMO | N�o est� sendo considerado no Balancete os valores das filiais selecionadas no b |
+| 102708 | 131770 | 10.6A-07 | Normal | 18/06/2026 | Em Teste DEMO | Est� importando duplicado o valor do campo 14 do registro P500 do SPED ECF quand |
+| 102592 | 131759 | 10.6A-07 | Normal | 18/06/2026 | Em Teste DEMO | Est� apresentando erro na emiss�o do Balan�o, quando marcada a op��o "Detalhar p |
+| 102584 | 131756 | 10.6A-07 | Normal | 18/06/2026 | Em Teste DEMO | Est�o sendo gerados indevidamente os registros M225 e M625 referente � redu��o l |
+| 103158 | 131747 | ONVIO Escrita - | Normal | 18/06/2026 | Liberado Antecipadamente | Em alguns casos as empresas s�o desabilitadas indevidamente quando possui difere |
+| 103737 | 131746 | 10.6A-09 | Normal | 18/06/2026 | Em Teste DEMO | Est� sendo considerado o valor incorreto de faturamento no Demonstrativo de Fatu |
+| 102813 | 131744 | 10.6A-09 | Normal | 18/06/2026 | Em Teste DEMO | Est� ocorrendo indevidamente o erro "Data inferior a data de fechamento, conte�d |
+| 102587 | 131739 | 10.6A-07 | Normal | 18/06/2026 | Em Teste DEMO | Est� apresentando incorretamente o c�digo da filial no relat�rio Raz�o, quando m |
+| 102911 | 131737 | 10.6A-09 | Normal | 18/06/2026 | Em Teste DEMO | Ao receber transa��es do parceiro Belvo quando j� efetuado troca para Pluggy, ai |
+| 102549 | 131727 | 10.6A-07 | Normal | 17/06/2026 | Em Teste DEMO | Est� apresentando saldos incorretos no Raz�o, quando a op��o "Separar os lan�ame |
+| 102675 | 131657 | 10.6A-07 | Normal | 15/06/2026 | Em Teste DEMO | N�o est�o sendo considerados os lan�amentos cont�beis de custos e despesas no Pl |
+| 102550 | 131637 | 10.6A-07 | Normal | 15/06/2026 | Em Teste DEMO | Est� gerando o saldo anterior incorreto no DFC em RTF no informativo SPED Cont�b |
+| 102923 | 131633 | 10.6A-08 | Normal | 14/06/2026 | Em Teste DEMO | Transa��o entre contas da mesma institui��o n�o entra na regra de "Aguardando tr |
+| 102595 | 131627 | 10.6A-07 | Normal | 12/06/2026 | Em Teste DEMO | Est� importando incorretamente a al�quota do imposto 28-FUNRURAL nas notas de en |
+| 102534 | 131612 | 10.6A-07 | Normal | 12/06/2026 | Em Teste DEMO | N�o est�o sendo gerados os registros I350 e I355 do informativo SPED Cont�bil qu |
+| 102475 | 131611 | 10.6A-07 | Normal | 12/06/2026 | Em Teste DEMO | Est� sendo validado incorretamente os valores do registro P150 com o P200/P400 n |
 | 102444 | 131601 | 10.6A-06 | Normal | 12/06/2026 | Em Teste DEMO | Est� apresentando erro na tabela 'CTSPED_CONTABIL_OD_ALTERACAO_PLANO_CONTA' ao g |
 | 102439 | 131581 | 10.6A-06 | Normal | 11/06/2026 | Em Teste DEMO | Est� apresentando erro de banco de dados ao realizar a importa��o de altera��o p |
 | 102469 | 131575 | 10.6A-06 | Normal | 11/06/2026 | Em Teste DEMO | Est� apresentando erro de banco de dados ao gravar a tela Altera��o de Lan�ament |
+| 102715 | 131573 | 10.6A-10 | Normal | 11/06/2026 | Em Teste DEMO | Em alguns casos o sistema est� consumindo mem�ria expressiva por falta de �ndice |
+| 102404 | 131553 | 10.6A-07 | Normal | 11/06/2026 | Em Teste DEMO | Em alguns casos n�o est� sendo gerado o valor correto nos campos "06-VL_BC_ICMS" |
+| 102596 | 131551 | 10.6A-08 | Normal | 11/06/2026 | Em Teste DEMO | A rotina de atualiza��o n�o est� respeitando transa��es desconsideradas |
 | 102421 | 131550 | 10.6A-06 | Normal | 11/06/2026 | Em Teste DEMO | Em alguns casos, est� apresentando erro de banco de dados ao gerar o SPED Cont�b |
+| 102693 | 131546 | 10.6A-07 | Normal | 11/06/2026 | Em Teste DEMO | SP-N�o est�o sendo gerados os registros "5315" e "5350" no informativo Cr�dito A |
+| 102887 | 131542 | 10.6A-08 | Normal | 10/06/2026 | Em Teste DEMO | Transa��es Pendentes de Confirma��o Bancaria n�o s�o atualizadas para um per�odo |
+| 102918 | 131540 | 10.6A-09 | Normal | 10/06/2026 | Em Teste DEMO | RS-Est� sendo gerado lan�amento cont�bil como "V�rios d�bitos para v�rios cr�dit |
+| 102597 | 131521 | 10.6A-08 | Normal | 10/06/2026 | Em Teste DEMO | Quando data_criacao n�o foi inserida no consentimento, ao gerar o extrato mensal |
+| 102535 | 131520 | 10.6A-09 | Normal | 10/06/2026 | Em Teste DEMO | Est� apresentando o valor total das adi��es incorreto no Livro Lalur da Parte A  |
 | 102391 | 131513 | 10.6A-06 | Grave | 10/06/2026 | Em Teste DEMO | Est� ocorrendo erro de banco de dados ao realizar a apura��o do sistema, quando  |
 | 102426 | 131506 | 10.6A-06 | Normal | 10/06/2026 | Em Teste DEMO | N�o est� sendo apresentada a mensagem de aviso para a reapura��o dos Tributos Fe |
 | 102406 | 131504 | 10.6A-06 | Normal | 10/06/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto para os impostos 6-CSLL e 7-IRPJ na apura� |
+| 102870 | 131503 | 10.6A-09 | Normal | 09/06/2026 | Em Teste DEMO | Est� ocorrendo indevidamente o erro de importa��o "N�o � permitido incluir lan�a |
+| 102455 | 131500 | 10.6A-09 | Normal | 09/06/2026 | Em Teste DEMO | Est� importando indevidamente valor de "Desconto" nas notas que n�o possuem desc |
+| 102377 | 131483 | 10.6A-08 | Normal | 09/06/2026 | Em Teste DEMO | N�o est� sendo demonstrada a informa��o correta no campo "Opera��o" da janela "O |
 | 102409 | 131477 | 10.6A-06 | Normal | 09/06/2026 | Em Teste DEMO | N�o est� sendo gerado lan�amento cont�bil de compensa��o do PIS e COFINS na inte |
+| 103249 | 131473 | 10.6A-09 | Normal | 09/06/2026 | Em Teste DEMO | N�o est� importando automaticamente a "Nota Devolvida" no quadro "Devolu��o por  |
+| 102463 | 131463 | 10.6A-07 | Normal | 08/06/2026 | Em Teste DEMO | Em alguns casos, as transa��es est�o sendo marcadas como lida no offset e n�o s� |
 | 102319 | 131461 | 10.6A-06 | Normal | 08/06/2026 | Em Teste DEMO | N�o est� importando os dados do benefici�rio para a nota de servi�o quando reali |
-| 102309 | 131407 | 10.6A-07 | Normal | 05/06/2026 | Aguardando Resposta do Desenvolvimento | Está importando os valores do registro L210 do SPED ECF de forma acumulada para  |
+| 102448 | 131445 | 10.6A-08 | Normal | 08/06/2026 | Em Teste DEMO | Est� importando incorretamente o "Valor cont�bil" na linha do imposto 1-ICMS qua |
+| 102889 | 131410 | 10.6A-07 | Normal | 08/06/2026 | Em Teste DEMO | Est� sendo gerado o valor incorreto no campo 04-VL_BC_RET do registro F600 do in |
+| 102309 | 131407 | 10.6A-07 | Normal | 05/06/2026 | Em Teste DEMO | Est� importando os valores do registro L210 do SPED ECF de forma acumulada para  |
 | 102259 | 131404 | 10.6A-06 | Grave | 05/06/2026 | Em Teste DEMO | Est� sendo gerada indevidamente a tag "rendIsento" no evento R-4010 do informati |
+| 102821 | 131370 | 10.6A-09 | Normal | 03/06/2026 | Em Teste DEMO | Est� sendo listada incorretamente a lista de acumuladores com contas cont�beis i |
 | 102221 | 131359 | 10.6A-06 | Normal | 03/06/2026 | Em Teste DEMO | SP-N�o est� importando o C�digo do Benef�cio Fiscal na guia Estoque das notas fi |
-| 102265 | 131323 | 10.6A-07 | Normal | 02/06/2026 | Aguardando Resposta do Desenvolvimento | Em alguns casos está importando incorretamente os valores da CSLL Retida no regi |
+| 102266 | 131346 | 10.6A-08 | Normal | 03/06/2026 | Em Teste DEMO | Em alguns casos est� apresentando erro de banco de dados ao emitir o Balan�o qua |
 | 102182 | 131337 | 10.6A-06 | Normal | 02/06/2026 | Em Teste DEMO | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
 | 102326 | 131335 | 10.6A-06 | Normal | 02/06/2026 | Em Teste DEMO | N�o est� sendo demonstrada corretamente a descri��o da op��o "N�o somar o valor  |
+| 102694 | 131334 | 10.6A-09 | Normal | 02/06/2026 | Em Teste DEMO | SC-Em alguns casos est� sendo gerado incorretamente o valor no campo "Cr�ditos p |
+| 102542 | 131333 | 10.6A-09 | Normal | 02/06/2026 | Em Teste DEMO | Est�o sendo gerados indevidamente lotes com diferen�a de d�bito e cr�dito na Con |
+| 102330 | 131332 | 10.6A-07 | Normal | 02/06/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro de sistema ao gravar o cadastro de produtos  |
+| 102695 | 131331 | 10.6A-10 | Normal | 02/06/2026 | Em Teste DEMO | Est�o sendo gerados valores incorretos nos campos "Base de c�lculo Total" e "Bas |
+| 102232 | 131327 | 10.6A-07 | Normal | 02/06/2026 | Em Teste DEMO | Est� ocorrendo indevidamente os erros de importa��o: "CNPJ do emitente da NFS-e  |
+| 102265 | 131323 | 10.6A-07 | Normal | 02/06/2026 | Em Teste DEMO | Em alguns casos est� importando incorretamente os valores da CSLL Retida no regi |
+| 102548 | 131300 | 10.6A-07 | Normal | 02/06/2026 | Em Teste DEMO | Est� gerando incorretamente o sequencial dos itens para notas de servi�os tomado |
+| 102293 | 131283 | 10.6A-08 | Normal | 01/06/2026 | Em Teste DEMO | Est� calculando incorretamente a deprecia��o de per�odos anteriores � transfer�n |
 | 102207 | 131282 | 10.6A-06 | Normal | 01/06/2026 | Em Teste DEMO | Est� importando incorretamente o valor do 'Lucro antes da CSLL e IRPJ', quando p |
+| 102650 | 131281 | 10.6A-07 | Normal | 01/06/2026 | Em Teste DEMO | Est� importando o valor incorreto para a Subven��o para Investimentos, quando a  |
 | 102172 | 131273 | 10.6A-06 | Normal | 01/06/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 6-CSLL, 7-IRPJ, |
 | 102185 | 131271 | 10.6A-06 | Normal | 01/06/2026 | Em Teste DEMO | Est� considerando indevidamente documentos cancelados para o c�lculo dos imposto |
 | 102206 | 131265 | 10.6A-06 | Normal | 01/06/2026 | Em Teste DEMO | Est� apresentando a mensagem 'A conta referencial deve ser anal�tica' quando sel |
+| 102192 | 131254 | 10.6A-07 | Normal | 01/06/2026 | Em Teste DEMO | N�o est� preenchendo os c�digos de configura��o ao contratar a Contabilidade Dig |
+| 102247 | 131237 | 10.6A-08 | Normal | 01/06/2026 | Em Teste DEMO | Est� gerando incorretamente o Ganho/perda de Capital ao realizar a baixa total,  |
+| 102647 | 131235 | 10.6A-07 | Normal | 01/06/2026 | Em Teste DEMO | Transa��es de UPDATED/DELETED est�o travando a fila de processamento quando cheg |
+| 102712 | 131234 | 10.6A-09 | Normal | 01/06/2026 | Em Teste DEMO | Est� sendo gerado indevidamente a linha da nota de devolu��o de NFC-e no relat�r |
+| 102392 | 131221 | 10.6A-09 | Normal | 28/05/2026 | Em Teste DEMO | RJ-Est� sendo gerado um valor incorreto na coluna "Valor Cr�d. Presumido" do rel |
 | 102071 | 131216 | 10.6A-06 | Normal | 28/05/2026 | Em Teste DEMO | N�o est� sendo gerado corretamente o valor dos impostos 6-CSLL e 7-IRPJ na integ |
 | 102046 | 131184 |  | Normal | 27/05/2026 | Aguardando Resposta do Desenvolvimento DEMO | Esta ocorrendo erro "Erro ao inserir dados temporarios da TEMP_CTEXTRATO_BANCARI |
 | 102188 | 131176 | 10.6A-06 | Normal | 27/05/2026 | Em Teste DEMO | Replica��o de configura��o das contas n�o funciona ao informar a conta cont�bil  |
 | 102057 | 131171 | 10.6A-06 | Normal | 27/05/2026 | Em Teste DEMO | N�o est� sendo gerado o Raz�o, quando na guia "Contas" possui informada uma cont |
+| 102523 | 131168 | 10.6A-09 | Normal | 27/05/2026 | Em Teste DEMO | Est� permitindo importar incorretamente a nota quando no campo "Identifica��o da |
+| 102452 | 131167 | 10.6A-09 | Normal | 27/05/2026 | Em Teste DEMO | MG-N�o est� importando os valores do imposto 31-ICMS ST/AT na guia estoque da no |
 | 102171 | 131156 | 10.6A-06 | Normal | 27/05/2026 | Em Teste DEMO | Est� atribuindo indevidamente a situa��o "Equivalente entre os planos", quando n |
+| 102197 | 131151 | 10.6A-09 | Normal | 26/05/2026 | Em Teste DEMO | Est�o sendo gerados indevidamente os registros 0460 e D195 no informativo SPED F |
 | 102018 | 131149 | 10.6A-06 | Normal | 26/05/2026 | Em Teste DEMO | N�o est� sendo calculado corretamente o valor de majora��o dos impostos "6-CSLL" |
 | 102048 | 131148 | 10.6A-06 | Normal | 26/05/2026 | Em Teste DEMO | Est� importando incorretamente a op��o do campo "Calcular redu��o conf. LC 224/2 |
 | 102215 | 131134 | 10.6A-06 | Normal | 26/05/2026 | Em Teste DEMO | N�o est� sendo zerada a guia "IVA" das notas canceladas de sa�das de CT-e, quand |
+| 102154 | 131130 | 10.6A-08 | Normal | 26/05/2026 | Em Teste DEMO | Est� realizando a contabiliza��o da baixa do bem nas contas cont�beis incorretas |
 | 102067 | 131128 | 10.6A-06 | Normal | 26/05/2026 | Em Teste DEMO | Est� apresentado o erro "Expression is not valid" ao informar uma conta na tela  |
 | 102020 | 131120 | 10.6A-06 | Normal | 26/05/2026 | Em Teste DEMO | Est� ocorrendo um erro de banco de dados ao replicar as configura��es do "Planej |
 | 102008 | 131112 | 10.6A-06 | Normal | 26/05/2026 | Em Teste DEMO | Est� apresentando indevidamente caracteres indevidos e comportamento incorreto n |
+| 102141 | 131104 | 10.6A-07 | Normal | 26/05/2026 | Em Teste DEMO | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
+| 102264 | 131103 | 10.6A-09 | Normal | 26/05/2026 | Em Teste DEMO | N�o est� sendo salvo corretamente os relat�rios do Simples Nacional nas rotinas  |
 | 101997 | 131100 | 10.6A-06 | Grave | 25/05/2026 | Em Teste DEMO | Em alguns casos, n�o est� exibindo o saldo anterior na emiss�o do Raz�o por dent |
 | 101994 | 131098 | 10.6A-06 | Grave | 25/05/2026 | Em Teste DEMO | Est� apresentando o erro 'Syntax error near '(end of line)' on line 36' ao gerar |
 | 102014 | 131095 | 10.6A-06 | Grave | 25/05/2026 | Em Teste DEMO | N�o est� sendo setada a informa��o correta na coluna "Calcular redu��o conf. LC  |
 | 102019 | 131093 | 10.6A-06 | Normal | 25/05/2026 | Em Teste DEMO | Est� sendo demonstrado indevidamente s�cio com inscri��o CNPJ no relat�rio de Pe |
+| 102294 | 131039 | 10.6A-07 | Normal | 25/05/2026 | Em Teste DEMO | ES-Est� sendo gerado incorretamente o registro C197 com o c�digo de ajuste "ES10 |
+| 102184 | 131031 | 10.6A-09 | Normal | 22/05/2026 | Em Teste DEMO | Est� importando o cliente/Fornecedor incorreto para guia "Complementar/Documento |
 | 101966 | 131029 | 10.6A-06 | Normal | 22/05/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo da majora��o dos impostos 6-CSLL, 7-IRPJ e 33-IRP |
+| 102031 | 131028 | 10.6A-08 | Normal | 22/05/2026 | Em Teste DEMO | Est� apresentando erro de banco de dados ao vincular a conta referencial do SPED |
 | 101980 | 131017 | 10.6A-06 | Normal | 22/05/2026 | Em Teste DEMO | Est� calculando incorretamente o adicional do IRPJ no registro N630 do SPED ECF, |
 | 101933 | 131011 | 10.6A-06 | Normal | 22/05/2026 | Em Teste DEMO | Em alguns casos, est� ocorrendo erro de atualiza��o "Primary key for table 'GEAT |
+| 102605 | 131008 | 10.6A-07 | Normal | 22/05/2026 | Em Teste DEMO | N�o est�o sendo repetidos os campos "cClassTrib", "CST" e "Al�quota" da nota ant |
 | 101948 | 131006 | 10.6A-06 | Normal | 22/05/2026 | Em Teste DEMO | Est� sendo gerada mais de uma vez a tag ideDep/cpfDep no evento R-4010 do inform |
 | 101932 | 130996 | 10.6A-06 | Normal | 22/05/2026 | Em Teste DEMO | N�o est� sendo calculado corretamente o limite da majora��o, quando em trimestre |
 | 101972 | 130986 | 10.6A-06 | Normal | 21/05/2026 | Em Teste DEMO | Est� calculando o limite de aproveitamento do PAT com a al�quota de 4% a partir  |
-| 101862 | 130908 | 10.6A-07 | Normal | 20/05/2026 | Respondido Gerente de Produto | Transação não concilia quando existe mais de um lançamento do mesmo tipo que do  |
-| 101936 | 130901 | 10.6A-07 | Normal | 19/05/2026 | Aguardando Resposta do Desenvolvimento | Não estão sendo importados os valores do bloco P do SPED ECF, quando no módulo E |
-| 102473 | 130872 |  | Normal | 19/05/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está gerando o I157 para contas que não tiverem movimento no primeiro mês do |
-| 102492 | 130871 |  | Normal | 19/05/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está gerando linhas no J100 do SPED ECD quando a conta tem movimento no perí |
+| 102032 | 130945 | 10.6A-08 | Normal | 20/05/2026 | Em Teste DEMO | Est� apresentando erro ao importar as informa��es do "Outros Dados" do informati |
+| 102936 | 130936 | 10.6A-09 | Normal | 20/05/2026 | Em Teste DEMO | USUARIO_DIGITAL_BANK est� desconectando por ociosidade e ainda tenta efetuar o p |
+| 102136 | 130927 | 10.6A-08 | Normal | 20/05/2026 | Em Teste DEMO | Em alguns casos esta demonstrando indevidamente a mensagem de erro "N�o foi info |
+| 102832 | 130926 | 10.6A-08 | Normal | 20/05/2026 | Em Teste DEMO | PR-N�o est� importando os valores do imposto 31-ICMS ST/AT nas notas de entradas |
+| 102541 | 130923 | 10.6A-08 | Normal | 20/05/2026 | Em Teste DEMO | Est� sendo apresentada indevidamente v�rias vezes a mensagem "Sem dados para emi |
+| 102589 | 130912 | 10.6A-07 | Normal | 20/05/2026 | Em Teste DEMO | Est� gerando incorretamente o nome do relat�rio "Comprovante Anual de Reten��o", |
+| 101862 | 130908 | 10.6A-07 | Normal | 20/05/2026 | Em Teste DEMO | Transa��o n�o concilia quando existe mais de um lan�amento do mesmo tipo que do  |
+| 102453 | 130902 | 10.6A-08 | Normal | 19/05/2026 | Em Teste DEMO | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
+| 101936 | 130901 | 10.6A-07 | Normal | 19/05/2026 | Em Teste DEMO | N�o est�o sendo importados os valores do bloco P do SPED ECF, quando no m�dulo E |
+| 102189 | 130885 | 10.6A-07 | Normal | 19/05/2026 | Em Teste DEMO | Est� sendo atribu�do o status "Aguardando nota fiscal" para transa��es de empres |
 | 101965 | 130884 | 10.6A-06 | Normal | 19/05/2026 | Em Teste DEMO | Transa��o Tipo OUTROS para CPF n�o efetua baixa na escrita e gera configura��o d |
 | 101887 | 130882 | 10.6A-06 | Normal | 19/05/2026 | Em Teste DEMO | Est� apresentando indevidamente o aviso de vig�ncia n�o cadastrada ao clicar no  |
 | 101971 | 130881 | 10.6A-06 | Normal | 19/05/2026 | Em Teste DEMO | Em alguns casos, o sistema est� registrando o valor incorreto do PAT na Parte B  |
 | 101914 | 130877 | 10.6A-06 | Normal | 19/05/2026 | Em Teste DEMO | Est� sendo importado valor incorreto para o campo 10 do registro P300 do informa |
+| 102155 | 130876 | 10.6A-08 | Normal | 19/05/2026 | Em Teste DEMO | N�o est� permitindo manter mais de um relat�rio do Raz�o aberto ao mesmo tempo n |
+| 102176 | 130845 | 10.6A-07 | Normal | 18/05/2026 | Em Teste DEMO | N�o est�o sendo demonstrados os valores dos impostos "133-PIS-I" e "134-COFINS-I |
+| 102696 | 130840 | 10.6A-08 | Normal | 18/05/2026 | Em Teste DEMO | Est� ocorrendo indevidamente o erro de importa��o "O produto 's%' n�o est� cadas |
 | 101823 | 130820 | 10.6A-06 | Normal | 18/05/2026 | Em Teste DEMO | Est� gerando incorretamente o valor no campo "13-VL_SERV" do registro D700 do SP |
+| 102310 | 130819 | 10.6A-07 | Normal | 18/05/2026 | Em Teste DEMO | ES-Est� ocorrendo erro de sistema ao gerar o informativo DIEF, quando possuir o  |
 | 101793 | 130807 | 10.6A-06 | Normal | 15/05/2026 | Em Teste DEMO | Est� replicando indevidamente os acumuladores que possuem CNAE informado nas con |
+| 101935 | 130804 | 10.6A-08 | Normal | 15/05/2026 | Em Teste DEMO | Em alguns casos ocorre lentid�o na gera��o do evento R-4099 e a abertura do EFD- |
+| 102308 | 130803 | 10.6A-07 | Normal | 15/05/2026 | Em Teste DEMO | Est�o ocorrendo os erros "N�o foi poss�vel verificar o Pa�s" e erro de banco de  |
 | 101783 | 130789 | 10.6A-05 | Grave | 15/05/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro de sistema ao gerar o arquivo do informativo |
+| 102428 | 130782 | 10.6A-08 | Normal | 15/05/2026 | Em Teste DEMO | N�o est�o sendo exclu�dos os lan�amentos cont�beis com origem "Extempor�neo EF"  |
+| 101886 | 130779 | 10.6A-07 | Normal | 14/05/2026 | Em Teste DEMO | Est� apresentando valor incorreto na tela "Saldos" do informativo Arquivo Banco  |
 | 101809 | 130767 | 10.6A-06 | Normal | 14/05/2026 | Em Teste DEMO | Os valores do registro P300 n�o est�o sendo exibidos na tela Outros Dados do SPE |
+| 102530 | 130735 | 10.6A-08 | Normal | 13/05/2026 | Em Teste DEMO | Est� ocorrendo erro de sistema ao importar notas, quando no acumulador est� sele |
+| 102246 | 130721 | 10.6A-07 | Normal | 13/05/2026 | Em Teste DEMO | SC-N�o est� sendo gerado o quadro 46 na DIME, quando houver lan�amento referente |
 | 101738 | 130702 | 10.6A-05 | Grave | 12/05/2026 | Em Teste DEMO | Est� apresentando erro de banco de dados na concilia��o de lan�amentos, quando m |
 | 101779 | 130698 | 10.6A-06 | Normal | 12/05/2026 | Em Teste DEMO | Est� ocorrendo erro na emiss�o do Raz�o e do Di�rio quando a op��o "Separar lan� |
+| 104575 | 130697 | 10.6A-11 | Normal | 12/05/2026 | Em Teste DEMO | Lan�amentos cont�beis de impostos est�o sendo gravados sem a contrapartida. |
+| 102193 | 130696 | 10.6A-09 | Normal | 12/05/2026 | Em Teste DEMO | Em alguns casos, os �cones da coluna Status est�o sendo sobrepostos pelo "Aguard |
+| 102608 | 130678 | 10.6A-08 | Normal | 12/05/2026 | Em Teste DEMO | N�o est�o sendo gerados os registros C190, C191, C195 e C199 relativos a notas d |
+| 102208 | 130677 | 10.6A-08 | Normal | 12/05/2026 | Em Teste DEMO | Est� ocorrendo erro de banco de dados ao criar uma conta patrimonial de um clien |
 | 101825 | 130670 | 10.6A-06 | Normal | 11/05/2026 | Em Teste DEMO | Est� importando para as linhas incorretas dos registros P300 e P500 os valores d |
 | 101718 | 130663 | 10.6A-05 | Normal | 11/05/2026 | Em Teste DEMO | Est�o sendo corrompidos os arquivos XML com o atributo de namespace inserido inc |
 | 101752 | 130652 | 10.6A-06 | Normal | 11/05/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto dos impostos 6-CSLL e 7-IRPJ na integra��o |
 | 101772 | 130635 | 10.6A-06 | Normal | 11/05/2026 | Em Teste DEMO | Est� sendo gerado o valor incorreto no Relat�rio "Resumo dos Impostos Calculados |
 | 101673 | 130619 | 10.6A-05 | Normal | 07/05/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto para os impostos 6-CSLL, 7-IRPJ, 33-IRPJ-P |
 | 101698 | 130610 | 10.6A-05 | Normal | 07/05/2026 | Em Teste DEMO | N�o est� sendo poss�vel informar caracteres alfanum�ricos no campo "N�mero NIF"  |
+| 102292 | 130609 | 10.6A-07 | Normal | 07/05/2026 | Em Teste DEMO | MG-Est� sendo demonstrada incorretamente a base de c�lculo do imposto "97-FEM-ST |
 | 101685 | 130604 | 10.6A-05 | Normal | 06/05/2026 | Em Teste DEMO | Est� exibindo a mensagem 'Sem dados para emitir' ao emitir o Balan�o com o model |
+| 101807 | 130597 | 10.6A-08 | Normal | 06/05/2026 | Em Teste DEMO | Est� ocorrendo erro de banco de dados: "Algum dado n�o cadastrado!" ao importar  |
+| 101800 | 130594 | 10.6A-08 | Normal | 06/05/2026 | Em Teste DEMO | Est� ocorrendo lentid�o e travando o sistema quando a empresa possui mais de 80  |
+| 101749 | 130552 | 10.6A-08 | Normal | 04/05/2026 | Em Teste DEMO | Est� filtrando incorretamente as contas na tela 'Consulta Class F4' quando a emp |
 | 101570 | 130550 | 10.6A-06 | Normal | 04/05/2026 | Em Teste DEMO | JSON de DELETED est� alterando transa��o para 1900-01-01 |
 | 101691 | 130537 | 10.6A-06 | Normal | 04/05/2026 | Em Teste DEMO | Em alguns casos o sistema fecha ao gerar o arquivo Excel do Relat�rio de Confer� |
 | 101808 | 130536 | 10.6A-06 | Normal | 04/05/2026 | Em Teste DEMO | Est� sendo gerado indevidamente o destinat�rio trocado na guia GNRE do imposto 1 |
+| 101686 | 130530 | 10.6A-09 | Normal | 04/05/2026 | Em Teste DEMO | N�o est� sendo gerada a linha "(-) Divulga��o Eleitoral e Partid�ria Gratuita" n |
 | 101547 | 130513 | 10.6A-05 | Normal | 30/04/2026 | Em Teste DEMO | Est� sendo calculado incorretamente o valor dos impostos 6-CSLL e 7-IRPJ, quando |
+| 101863 | 130512 | 10.6A-11 | Normal | 30/04/2026 | Em Teste DEMO | Data das Transa��es Incorreta quando institui��o manda com fuso hor�rio incorret |
 | 101542 | 130511 | 10.6A-05 | Normal | 30/04/2026 | Em Teste DEMO | Est� ocorrendo indevidamente a cr�tica de estrutura "Erro processando arquivo XM |
 | 101556 | 130509 | 10.6A-06 | Normal | 30/04/2026 | Em Teste DEMO | Est� sendo apresentado erro ao gerar o relat�rio na guia "Altera��o plano de con |
 | 101562 | 130508 | 10.6A-06 | Normal | 30/04/2026 | Em Teste DEMO | Em alguns casos est� sendo gerado o lan�amento de zeramento sem a conta de contr |
 | 101758 | 130507 | 10.6A-06 | Normal | 30/04/2026 | Em Teste DEMO | Est� importando os valores do registro Y570 do informativo SPED ECF incorretamen |
+| 101952 | 130477 | 10.6A-08 | Normal | 29/04/2026 | Em Teste DEMO | Em alguns casos, est� apresentando erro ao emitir o relat�rio de Deprecia��o Soc |
 | 101508 | 130467 | 10.6A-05 | Normal | 29/04/2026 | Em Teste DEMO | N�o est� sendo demonstrado o Lucro e Dividendo Isento (natureza 12001) informado |
 | 101519 | 130458 | 10.6A-05 | Normal | 29/04/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo da majora��o dos impostos 6-CSLL, 7-IRPJ, 33-IRPJ |
+| 101690 | 130456 | 10.6A-09 | Normal | 29/04/2026 | Em Teste DEMO | Em alguns casos ocorre o fechamento do sistema ao gerar Relat�rio de Consulta de |
+| 101726 | 130453 | 10.6A-08 | Normal | 29/04/2026 | Em Teste DEMO | Est� sendo gerado indevidamente o registro F120 (Bens Incorporados ao Ativo Imob |
 | 101512 | 130449 | 10.6A-05 | Normal | 28/04/2026 | Em Teste DEMO | ES-Em alguns casos est� sendo demonstrada indevidamente a mensagem "Falta apurar |
 | 101468 | 130421 | 10.6A-05 | Normal | 27/04/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro de sistema ao realizar a apura��o do per�odo |
 | 101480 | 130379 | 10.6A-05 | Normal | 24/04/2026 | Em Teste DEMO | N�o est�o sendo apresentadas todas as empresas no quadro "Selecionar empresas" d |
+| 102641 | 130375 |  | Normal | 24/04/2026 | Aguardando Resposta do Desenvolvimento DEMO | Em alguns casos, a transa��o est� travando no agente de comunica��o e n�o demons |
 | 101528 | 130372 | 10.6A-06 | Normal | 24/04/2026 | Em Teste DEMO | Est� sendo considerado a natureza do saldo da conta ao inv�s da natureza do sald |
 | 101432 | 130369 | 10.6A-05 | Normal | 24/04/2026 | Em Teste DEMO | N�o est�o sendo enviadas para o Busca NF-e Escrit�rio as NFS-e baixadas quando n |
 | 101471 | 130358 | 10.6A-05 | Normal | 24/04/2026 | Em Teste DEMO | Extrato Mensal da filial centralizada sempre gera os dados da matriz |
+| 101555 | 130339 | 10.6A-08 | Normal | 24/04/2026 | Em Teste DEMO | Est� sendo demonstrado o n�mero do documento e o CNPJ do fornecedor incorretos n |
+| 101998 | 130337 | 10.6A-08 | Normal | 24/04/2026 | Em Teste DEMO | RJ-Est� reduzindo a base de c�lculo do imposto 154-FOT indevidamente quando n�o  |
 | 101388 | 130336 | 10.6A-05 | Normal | 24/04/2026 | Em Teste DEMO | Corrigir erros implementados no desenvolvimento da SAI 99330. |
 | 101487 | 130334 | 10.6A-05 | Normal | 24/04/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto dos impostos 6-CSLL e 7-IRPJ na integra��o |
 | 101523 | 130327 | 10.6A-05 | Normal | 23/04/2026 | Em Teste DEMO | N�o est� respeitando o par�metro 'Gerar contas cont�beis por' para realizar os v |
 | 101595 | 130326 | 10.6A-06 | Normal | 23/04/2026 | Em Teste DEMO | Est� ocorrendo um problema ao atualizar os dados do extrato no reprocessamento d |
 | 101374 | 130288 | 10.6A-05 | Normal | 22/04/2026 | Em Teste DEMO | Est� ocorrendo diverg�ncia de valores por arrendondamento no demonstrativo dos i |
+| 101767 | 130265 | 10.6A-08 | Normal | 22/04/2026 | Em Teste DEMO | Est� exibindo valores incorretos nos relat�rios ICMS Creditado e Resumo ICMS Cre |
 | 101865 | 130256 | 10.6A-06 | Normal | 20/04/2026 | Em Teste DEMO | Lan�amento cont�bil da transa��o est� duplicando ao pagar folha parcial |
+| 101535 | 130255 | 10.6A-08 | Normal | 20/04/2026 | Em Teste DEMO | N�o est� exibindo algumas contas sint�ticas do grupo Passivo no Balan�o quando e |
 | 101492 | 130247 | 10.6A-06 | Normal | 20/04/2026 | Em Teste DEMO | SC-N�o est� sendo gerado o item 999 do quadro 11 na DIME da Filial, quando a apu |
 | 101341 | 130238 | 10.6A-05 | Normal | 20/04/2026 | Em Teste DEMO | Est� ocorrendo diverg�ncia de valores por arrendondamento no demonstrativo dos i |
 | 101321 | 130237 | 10.6A-05 | Normal | 20/04/2026 | Em Teste DEMO | RS-Est� ocorrendo erro de banco de dados ao alterar o CST de ICMS na guia Estoqu |
+| 102320 | 130213 | 10.6A-07 | Normal | 20/04/2026 | Em Teste DEMO | Est� importando a al�quota incorreta do imposto 28-Funrural quando a empresa for |
+| 101460 | 130212 | 10.6A-08 | Normal | 20/04/2026 | Em Teste DEMO | Est� apresentando o erro 'FK_CTCONTAS_ANS_REF_CTCONTAS_ANS' in table 'CTCONTAS_A |
 | 101727 | 130209 | 10.6A-06 | Normal | 20/04/2026 | Em Teste DEMO | SP-Est� sendo gerada incorretamente a descri��o no campo "Tipo de d�bito" da gui |
+| 101713 | 130208 | 10.6A-09 | Normal | 20/04/2026 | Em Teste DEMO | Est� sendo demonstrado incorretamente o valor de "Al�quota Efetiva por imposto"  |
+| 101811 | 130201 | 10.6A-07 | Normal | 17/04/2026 | Em Teste DEMO | Est� sendo realizado indevidamente consulta/download de notas fora do hor�rio de |
 | 101283 | 130181 | 10.6A-04 | Grave | 17/04/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 7-IRPJ e 6-CSLL |
 | 101352 | 130176 | 10.6A-06 | Normal | 17/04/2026 | Em Teste DEMO | Est� gerando o erro 'of_executa_ct_balanco of object n_cst_rotinas_automaticas'  |
 | 101292 | 130173 | 10.6A-05 | Normal | 17/04/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo correto da majora��o do imposto 7-IRPJ, quando no |
+| 101256 | 130136 |  | Normal | 15/04/2026 | Aguardando Resposta do Desenvolvimento DEMO | N�o est�o sendo disponibilizadas para o Cont�bil as notas armazenadas no BOX-e. |
+| 101414 | 130134 | 10.6A-07 | Normal | 15/04/2026 | Em Teste DEMO | Est� importando incorretamente o valor da opera��o do contrato de factoring quan |
 | 101278 | 130133 | 10.6A-05 | Normal | 15/04/2026 | Em Teste DEMO | Est� calculando incorretamente o valor da linha 4-Adicional no registro N620 do  |
 | 101319 | 130128 | 10.6A-05 | Normal | 15/04/2026 | Em Teste DEMO | Est� ocorrendo erro de banco de dados "Algum dado n�o cadastrado!" ao gravar a i |
 | 101230 | 130119 | ONVIO Escrita - | Normal | 15/04/2026 | Liberado Antecipadamente | Est� ocorrendo indisponibilidade em uma das rotinas que tenta gravar a nota na A |
+| 101286 | 130098 | 10.6A-07 | Normal | 15/04/2026 | Em Teste DEMO | Em alguns casos est� sendo gerado valor negativo no campo 06-VL_CRED_DIF do regi |
 | 101285 | 130095 | 10.6A-05 | Normal | 15/04/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro ao regerar lan�amentos cont�beis atrav�s do  |
+| 101378 | 130092 |  | Normal | 14/04/2026 | Aguardando Resposta do Desenvolvimento DEMO | Em alguns casos, não está carregando as transações para o extrato se possui múlt |
 | 101279 | 130073 | 10.6A-05 | Normal | 14/04/2026 | Em Teste DEMO | N�o est� sendo respeitado o limite de lote de arquivo(s) configurado nas Rotinas |
+| 101979 | 130053 | 10.6A-07 | Normal | 13/04/2026 | Em Teste DEMO | SC-N�o est� sendo gerado valor do Cr�dito Presumido estabelecimento abatedor de  |
+| 101343 | 130015 | 10.6A-09 | Normal | 13/04/2026 | Em Teste DEMO | Em alguns casos est� gerando valor negativo nos campos 08-VL_CONT_NC_REC e 13-VL |
 | 101165 | 130014 | 10.6A-05 | Normal | 13/04/2026 | Em Teste DEMO | N�o est� sendo feita corretamente a importa��o dos lan�amentos cont�beis na jane |
 | 101314 | 129992 | 10.6A-05 | Normal | 10/04/2026 | Em Teste DEMO | Est� ocorrendo o erro "Problema com o banco de dados! = (-193): Primary key for  |
 | 101120 | 129965 | 10.6A-04 | Grave | 09/04/2026 | Em Teste DEMO | N�o est�o sendo calculados corretamente os impostos 6-CSLL, 7-IRPJ-LP, 33-IRPJ-P |
 | 101559 | 129946 | 10.6A-06 | Normal | 09/04/2026 | Em Teste DEMO | Est� sendo gerado um saldo em aberto indevidamente na baixa de parcelas de entra |
-| 102366 | 129939 |  | Normal | 08/04/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está importando lançamento como pendente quando no arquivo não há a informaç |
 | 101316 | 129919 | 10.6A-05 | Normal | 08/04/2026 | Em Teste DEMO | Est� ocorrendo o erro de sistema "Algum dado n�o cadastrado!" ao gravar a import |
 | 101071 | 129901 | 10.6A-04 | Normal | 07/04/2026 | Em Teste DEMO | Est� lendo v�rias vezes mesma transa��o quando ocorre erro na consulta |
+| 101069 | 129891 | 10.6A-08 | Normal | 07/04/2026 | Em Teste DEMO | Lentid�o ao realizar a grava��o de lan�amentos no Contabilidade Digital |
 | 101139 | 129879 | 10.6A-05 | Normal | 07/04/2026 | Em Teste DEMO | Est� gerando o saldo anterior incorreto no DFC em RTF no informativo SPED Cont�b |
 | 101061 | 129875 | ONVIO Escrita - | Normal | 07/04/2026 | Liberado Antecipadamente | Est� ocorrendo o erro "Erro realizando requisi��o: Erro ao realizar requisi��o:  |
 | 101502 | 129874 | 10.6A-06 | Normal | 07/04/2026 | Em Teste DEMO | N�o est� sendo alterada a al�quota de PIS e COFINS na guia "Estoque" das notas f |
 | 101096 | 129861 | 10.6A-04 | Normal | 06/04/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro de banco de dados ao realizar a apura��o do  |
 | 101090 | 129858 | 10.6A-04 | Normal | 06/04/2026 | Em Teste DEMO | N�o est� sendo gerado o valor do imposto 38-COSIRF no relat�rio "Extrator da DIR |
 | 101080 | 129838 | 10.6A-04 | Normal | 06/04/2026 | Em Teste DEMO | Est� apresentando erro de banco de dados ao gravar a tela "Outros Dados" do info |
+| 101184 | 129830 | 10.6A-07 | Normal | 02/04/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo o erro de sistema "N�mero do Erro...: 6" ao reali |
+| 101039 | 129826 | 10.6A-07 | Normal | 02/04/2026 | Em Teste DEMO | Em alguns casos, est� gerando indevidamente o valor da Receita L�quida para as D |
 | 101040 | 129818 | 10.6A-05 | Normal | 02/04/2026 | Em Teste DEMO | Est� importando incorretamente os valores do registro Y730 do informativo SPED E |
+| 101036 | 129802 | 10.6A-07 | Normal | 02/04/2026 | Em Teste DEMO | N�o est�o sendo calculados os impostos 110-CSLL/SCP e 111-IRPJ/SCP na apura��o,  |
 | 101141 | 129762 | 10.6A-05 | Normal | 01/04/2026 | Em Teste DEMO | Est� demonstrando indevidamente a mensagem de aviso: "Existe a mesma combina��o  |
 | 101013 | 129761 | ONVIO Escrita - | Normal | 01/04/2026 | Liberado Antecipadamente | N�o est�o sendo armazenadas as notas enviadas pelo Busca NF-e para o BOX-e.     |
+| 101978 | 129728 | 10.6A-08 | Normal | 01/04/2026 | Em Teste DEMO | N�o est� sendo gerada a assinatura digital do contador no Livro Termo de Abertur |
 | 101212 | 129727 | 10.6A-05 | Normal | 01/04/2026 | Em Teste DEMO | N�o est� sendo feita a contabiliza��o correta do imposto 26-INSS-RET no lan�amen |
 | 100985 | 129721 | 10.6A-04 | Grave | 31/03/2026 | Em Teste DEMO | Est� ocorrendo erro de sistema ao importar notas, quando no acumulador est� sele |
 | 100954 | 129718 | 10.6A-04 | Normal | 31/03/2026 | Em Teste DEMO | Est� sendo apresentada indevidamente a mensagem "A soma do imposto PIS informado |
 | 100993 | 129714 | 10.6A-04 | Normal | 31/03/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto para os impostos 6-CSLL, 7-IRPJ, 110-CSLL/ |
-| 102585 | 129682 |  | Normal | 30/03/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está limpando o campo "Conta contábil do banco" ou "Contrapartida" na Regra  |
+| 101043 | 129701 | 10.6A-07 | Normal | 31/03/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo encerramento do sistema quando importado grande v |
+| 101210 | 129698 | 10.6A-07 | Normal | 31/03/2026 | Em Teste DEMO | Em alguns casos n�o est� concluindo a grava��o da importa��o dos dados quando im |
+| 100995 | 129683 | 10.6A-07 | Normal | 30/03/2026 | Em Teste DEMO | Em alguns casos, est� apresentando erro de banco de dados ao emitir a Carta de R |
 | 100912 | 129643 | 10.6A-04 | Normal | 30/03/2026 | Em Teste DEMO | Em alguns casos n�o est�o sendo gerados todos os registros D197 no arquivo do SP |
 | 100952 | 129631 | 10.6A-04 | Normal | 30/03/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto dos impostos 110-CSLL/SCP e 111-IRPJ/SCP,  |
 | 100996 | 129626 | 10.6A-04 | Normal | 27/03/2026 | Em Teste DEMO | N�o est� sendo gerado corretamente o valor dos impostos 6-CSLL e 7-IRPJ na integ |
 | 100898 | 129624 | 10.6A-04 | Grave | 27/03/2026 | Em Teste DEMO | MT-Est� desmarcando automaticamente a op��o "Acesso ao portal - SEFAZ" ao gravar |
 | 100942 | 129610 | 10.6A-04 | Normal | 27/03/2026 | Em Teste DEMO | Est� gerando o relacionamento do M300 e M350 do SPED ECF de forma incorreta quan |
+| 101154 | 129604 | 10.6A-07 | Normal | 27/03/2026 | Em Teste DEMO | N�o est� sendo feita corretamente a contabiliza��o das notas de Entrada e Sa�da, |
 | 102079 | 129601 | 10.6A-06 | Normal | 27/03/2026 | Em Teste DEMO | Est� sendo demonstrado erro de banco de dados ao acessar o cadastro dos produtos |
 | 100873 | 129568 | 10.6A-04 | Normal | 26/03/2026 | Em Teste DEMO | Est� sendo gerado o valor incorreto na linha "5.Lucros e dividendos, apurados a  |
 | 100940 | 129545 | 10.6A-05 | Normal | 26/03/2026 | Em Teste DEMO | N�o est� gerando o registro D750 no arquivo SPED Fiscal quando a nota � importad |
 | 100841 | 129541 | 10.6A-04 | Normal | 25/03/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro de banco de dados ao gravar um lan�amento na |
+| 101342 | 129540 | 10.6A-07 | Normal | 25/03/2026 | Em Teste DEMO | N�o est� sendo feita corretamente a importa��o das informa��es da janela "Outros |
 | 100941 | 129535 | 10.6A-05 | Normal | 25/03/2026 | Em Teste DEMO | PA-N�o est� sendo importado o c�digo de recolhimento do imposto 31-ST/AT por pro |
 | 100945 | 129521 | 10.6A-04 | Normal | 25/03/2026 | Em Teste DEMO | SC-N�o est� sendo gerado o valor correto no item 198 do quadro 14 do informativo |
 | 100955 | 129513 | 10.6A-04 | Normal | 25/03/2026 | Em Teste DEMO | PA-N�o est�o sendo gerados dos registros 0460, C195 e C197 no informativo SPED F |
@@ -170,6 +497,7 @@
 | 100808 | 129248 | 10.6A-04 | Normal | 18/03/2026 | Em Teste DEMO | MT-Est� sendo apresentada indevidamente a mensagem "C�digo de Ajuste no SPED n�o |
 | 100596 | 129213 | 10.6A-03 | Normal | 17/03/2026 | Em Teste DEMO | Esta sendo demonstrado o erro '-1' ao atualizar o sistema quando o cliente est�  |
 | 101192 | 129179 | 10.6A-05 | Normal | 17/03/2026 | Em Teste DEMO | N�o est� sendo gerada na compet�ncia correta o valor do imposto 18-ISS-RET na ja |
+| 101318 | 129157 |  | Normal | 16/03/2026 | Aguardando Resposta do Desenvolvimento DEMO | N�o atualiza a tooltip das transa��es quando possuir um processo de CREATED, con |
 | 100591 | 129156 | 10.6A-05 | Normal | 16/03/2026 | Em Teste DEMO | N�o � efetuado a contabiliza��o da folha quando integra��o n�o possui configura� |
 | 100585 | 129155 | 10.6A-06 | Normal | 16/03/2026 | Em Teste DEMO | N�o est� realizando a baixa do pagamento quando a transa��o est� com uma data de |
 | 100616 | 129151 | 10.6A-03 | Grave | 16/03/2026 | Em Teste DEMO | Em alguns casos n�o est� sendo feito o c�lculo correto do imposto 7-IRPJ. |
@@ -195,6 +523,7 @@
 | 100564 | 128809 | 10.6A-03 | Normal | 04/03/2026 | Em Teste DEMO | SC-N�o est� sendo gerado o registro 1921 com o c�digo de ajuste SC004001 no SPED |
 | 100539 | 128808 | 10.6A-05 | Normal | 04/03/2026 | Em Teste DEMO | Est� sendo gerado indevidamente a mensagem 'O relat�rio deve ser emitido na empr |
 | 100338 | 128805 | 10.6A-03 | Normal | 04/03/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro ao realizar a atualiza��o do sistema para a  |
+| 103796 | 128796 |  | Normal | 04/03/2026 | Aguardando Resposta do Desenvolvimento DEMO | Em alguns casos as notas enviadas para API pela SIEG n�o est�o sendo armazenadas |
 | 100343 | 128779 | 10.6A-05 | Normal | 04/03/2026 | Em Teste DEMO | Est� sendo apresentada indevidamente a mensagem "Para empresas com apura��o de i |
 | 100319 | 128756 | 10.6A-03 | Grave | 04/03/2026 | Em Teste DEMO | Est� sendo indevidamente considerada majora��o maior que 100% no c�lculo dos imp |
 | 100317 | 128744 | 10.6A-03 | Normal | 03/03/2026 | Em Teste DEMO | Excluir as transa��es duplicadas quando o banco de dados possui m�ltiplos consen |
@@ -203,6 +532,7 @@
 | 100342 | 128729 | 10.6A-03 | Normal | 03/03/2026 | Em Teste DEMO | N�o est�o sendo gerados os registros dos blocos C100, C300, C350, C500, D100, D3 |
 | 100286 | 128726 | 10.6A-03 | Critica | 03/03/2026 | Em Teste DEMO | As transa��es est�o duplicando quando exclu�do o consentimento e feito um novo p |
 | 100284 | 128721 | 10.6A-03 | Normal | 03/03/2026 | Em Teste DEMO | BA/RS/SC/SP-Est�o sendo duplicados os registros D760 e D761 no informativo SPED  |
+| 100737 | 128718 | 10.6A-07 | Normal | 03/03/2026 | Em Teste DEMO | Est� ocorrendo o erro 'CTSPED_CONTABIL_OD_ALTERACAO_PLANO_CONTA' ao realizar a i |
 | 100707 | 128705 | 10.6A-05 | Normal | 02/03/2026 | Em Teste DEMO | Est� ocorrendo erro de banco de dados na tela de "Concilia��o de Lan�amentos" ao |
 | 100389 | 128664 | 10.6A-05 | Normal | 02/03/2026 | Em Teste DEMO | Est� voltando o per�odo de apura��o indevidamente, quando nos par�metros o "Fato |
 | 100582 | 128660 | 10.6A-05 | Normal | 02/03/2026 | Em Teste DEMO | N�o est� sendo demonstrado a sigla do imposto no relat�rio de reten��es a recolh |
@@ -221,6 +551,7 @@
 | 100166 | 128541 | 10.6A-03 | Normal | 26/02/2026 | Em Teste DEMO | N�o est� sendo feito o c�lculo correto dos impostos 6-CSLL, 7-IRPJ-LP, 110-CSLL/ |
 | 100156 | 128512 | 10.6A-03 | Grave | 25/02/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro de banco de dados ao realizar a apura��o do  |
 | 100357 | 128465 | 10.6A-05 | Normal | 25/02/2026 | Em Teste DEMO | N�o est� sendo atualizado corretamente o cat�logo de notas do Busca NF-e no Cont |
+| 100287 | 128438 | 10.6A-07 | Normal | 25/02/2026 | Em Teste DEMO | Est� sendo importado incorretamente o valor da "Diferen�a entre o valor cont�bil |
 | 101186 | 128436 | 10.6A-05 | Normal | 25/02/2026 | Em Teste DEMO | Est� ocorrendo o erro "Problema com o banco de dados! = (-193): Primary key for  |
 | 100184 | 128433 | 10.6A-03 | Normal | 25/02/2026 | Em Teste DEMO | Est�o sendo geradas indevidamente notas sem o imposto 63-IRRF-APF no Comprovante |
 | 100802 | 128431 | 10.6A-04 | Normal | 25/02/2026 | Em Teste DEMO | SP-Est�o sendo gerados indevidamente os registros 0300 e 5220 no informativo e-C |
@@ -256,6 +587,7 @@
 | 99919 | 127960 | 10.6A-02 | Normal | 12/02/2026 | Em Teste DEMO | N�o est� sendo gerado o valor correto no campo 14-VL_SERV_NT do registro D700 do |
 | 99885 | 127956 |  | Normal | 12/02/2026 | Aguardando Resposta do Desenvolvimento DEMO | Ocorreu entre os dias 06/02/2026 a 11/02/2026 um erro de lote com descri��o em b |
 | 99972 | 127951 | 10.6A-05 | Normal | 12/02/2026 | Em Teste DEMO | Em alguns casos est� ocorrendo erro na execu��o do exporta/importa referente a t |
+| 100034 | 127938 | 10.6A-09 | Normal | 12/02/2026 | Em Teste DEMO | N�o est� sendo apresentado no relat�rio "Controle de Incentivos Fiscais" o "Valo |
 | 100016 | 127904 | 10.6A-04 | Normal | 11/02/2026 | Em Teste DEMO | Est� ocorrendo erro de banco de dados ao realizar importa��o de NFS-e substituta |
 | 99846 | 127852 | 10.6A-02 | Normal | 11/02/2026 | Em Teste DEMO | Est�o sendo exclu�das indevidamente as configura��es das guias "PIS/COFINS\Sa�da |
 | 99840 | 127851 | 10.6A-02 | Normal | 11/02/2026 | Em Teste DEMO | N�o est� sendo gerado o relat�rio do Classificador Tribut�rio, quando for inform |
@@ -375,6 +707,7 @@
 | 98857 | 125847 | 10.6A-01 | Normal | 26/12/2025 | Em Teste DEMO | N�o est� sendo considerada a op��o "N�o calcular cr�dito de IVA nas aquisi��es c |
 | 98843 | 125841 | 10.6A-01 | Normal | 23/12/2025 | Em Teste DEMO | RJ-Est� calculando incorretamente o valor do imposto 56-FECOP-SI, quando no acum |
 | 98782 | 125778 | 10.5A-12 | Normal | 22/12/2025 | Em Teste DEMO | N�o est�o chegando os lan�amentos da Conta Azul ou est�o chegando de forma tripl |
+| 98801 | 125760 | ONVIO Escrita - | Normal | 22/12/2025 | Liberado Antecipadamente | N�o est� sendo processado corretamente o recebimento de baixa de impostos que s� |
 | 99605 | 125725 | 10.6A-04 | Normal | 22/12/2025 | Em Teste DEMO | MT-N�o est�o sendo consideradas notas de compra e devolu��o de compras no relat� |
 | 98809 | 125719 | 10.6A-01 | Normal | 19/12/2025 | Em Teste DEMO | Est� sendo demonstrado indevidamente as cr�ticas de estrutura "N�o foi encontrad |
 | 98694 | 125692 | 10.5A-12 | Normal | 19/12/2025 | Em Teste DEMO | Liberar tempos das SAIs que foram trabalhadas durante o ano de 2025 por�m n�o fo |
@@ -418,6 +751,7 @@
 | 98364 | 124887 | 10.6A-01 | Normal | 01/12/2025 | Em Teste DEMO | N�o est� replicando as contas cont�beis quando, na sele��o das empresas, existe  |
 | 98317 | 124877 | 10.5A-12 | Grave | 01/12/2025 | Em Teste DEMO | Em alguns casos est� ocorrendo erro ao regerar os lan�amentos cont�beis. |
 | 98296 | 124860 | 10.5A-12 | Normal | 28/11/2025 | Em Teste DEMO | Esta duplicando transa��o quando alterado parceiro de Belvo para Pluggy |
+| 98290 | 124811 | 10.6A-09 | Normal | 28/11/2025 | Em Teste DEMO | MG-Em alguns casos o sistema est� fechando ao emitir o relat�rio Cr�dito Presumi |
 | 98275 | 124780 | 10.5A-12 | Normal | 27/11/2025 | Em Teste DEMO | Ocorre erro no agente de comunica��o quando trocado belvo para pluggy e possui m |
 | 98351 | 124778 | 10.6A-01 | Normal | 27/11/2025 | Em Teste DEMO | Est� solicitando indevidamente o relacionamento de produtos quando importado NF- |
 | 98470 | 124763 | 10.5A-12 | Normal | 27/11/2025 | Em Teste DEMO | Em alguns casos est� ocorrendo lentid�o ao regerar os lan�amentos cont�beis. |
@@ -445,6 +779,7 @@
 | 98044 | 124312 |  | Normal | 14/11/2025 | Aguardando Resposta do Desenvolvimento DEMO | Reprocessamento n�o funciona quando institui��o n�o possui ag�ncia banc�ria. |
 | 98072 | 124310 | 10.6A-01 | Normal | 13/11/2025 | Em Teste DEMO | Em alguns casos est� fechando o sistema e n�o est� sendo gerado o arquivo do SPE |
 | 98861 | 124303 | 10.6A-02 | Normal | 13/11/2025 | Em Teste DEMO | N�o est�o sendo gerados corretamente os impostos na janela "Importar Baixa de Im |
+| 103462 | 124300 | 10.6A-09 | Normal | 13/11/2025 | Em Teste DEMO | Em alguns casos est� ocorrendo erro ao excluir uma empresa do banco de dados. |
 | 98016 | 124265 | ONVIO Escrita - | Normal | 12/11/2025 | Liberado Antecipadamente | Est� sendo demonstrado indevidamente a op��o "Configura��o" do menu BOX-e para o |
 | 98069 | 124231 | 10.5A-12 | Normal | 11/11/2025 | Em Teste DEMO | RJ-N�o est� sendo gerada a informa��o correta do campo 07-VL_ICMS do registro C1 |
 | 98236 | 124230 | 10.5A-12 | Normal | 11/11/2025 | Em Teste DEMO | Est� sendo gerado o valor incorreto para os impostos PIS e COFINS no relat�rio d |
@@ -791,6 +1126,7 @@
 | 95095 | 120171 | 10.5A-07 | Normal | 17/06/2025 | Em Teste DEMO | Em alguns casos, o sistema est� fechando ao importar o registro L210 do informat |
 | 95407 | 120169 | 10.5A-09 | Normal | 17/06/2025 | Em Teste DEMO | N�o est� sendo gerada informa��o no campo "25-COD_MUN_DEST" do registro D100 do  |
 | 95058 | 120168 | 10.5A-07 | Normal | 17/06/2025 | Em Teste DEMO | MG-N�o est�o sendo gerados os registros C180, H005, H010 e H030 no informativo S |
+| 94867 | 120165 | 10.6A-08 | Normal | 17/06/2025 | Em Teste DEMO | Contabilidade Digital: N�o demonstra o hist�rico para linha do banco quando � fe |
 | 95669 | 120159 | 10.5A-10 | Normal | 17/06/2025 | Em Teste DEMO | Est� sendo apresentado o saldo anterior da conta referencial da S�cio Ostensiva  |
 | 95064 | 120158 | 10.5A-10 | Normal | 17/06/2025 | Em Teste DEMO | Est� emitindo o balancete de forma incorreta quando selecionado para omitir algu |
 | 94858 | 120138 | 10.5A-07 | Normal | 16/06/2025 | Em Teste DEMO | Est� ocorrendo erro de banco de dados e n�o est� gerando a guia DARF DCTFWeb qua |
@@ -845,6 +1181,7 @@
 | 94551 | 119724 | 10.5A-07 | Normal | 30/05/2025 | Em Teste DEMO | Est� ocorrendo erro ao efetuar uma buscar pelo bot�o "Listagem" da janela "Receb |
 | 94544 | 119711 | 10.5A-08 | Normal | 30/05/2025 | Em Teste DEMO | Est� importando o n�mero do t�tulo da parcela incorretamente quando configurado  |
 | 94468 | 119692 | 10.5A-07 | Normal | 29/05/2025 | Em Teste DEMO | N�o est� sendo enviado o cadastro de empresas para o Kolossus para clientes que  |
+| 94478 | 119661 |  | Normal | 28/05/2025 | Aguardando Resposta do Desenvolvimento DEMO | Em alguns casos n�o est� sendo demonstrando na ordem correta a listagem de notas |
 | 94525 | 119654 | 10.5A-06 | Normal | 28/05/2025 | Em Teste DEMO | N�o est� listando os lan�amentos de outra empresa na tela "Contas x Lan�amentos" |
 | 94485 | 119653 | 10.5A-06 | Normal | 28/05/2025 | Em Teste DEMO | N�o est� aparecendo a barra de rolagem na tela de 'Saldos' do informativo 4010 d |
 | 94550 | 119649 | 10.5A-09 | Normal | 28/05/2025 | Em Teste DEMO | N�o est�o sendo gerados os quadros "Identifica��o da Operadora do Plano Privado  |

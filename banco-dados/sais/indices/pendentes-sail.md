@@ -1,73 +1,132 @@
 ﻿# SAIL Pendentes - Escrita Fiscal
 
-> Atualizado em: 14/07/2026 18:03
-> Total pendentes: 1670
+> Atualizado em: 01/12/2026 11:25
+> Total pendentes: 1711
 
 | SAI | PSAI | Versao | Cadastro | Situacao | Descricao (resumo) |
 |-----|------|--------|----------|----------|-------------------|
+| 0 | 135646 |  | 24/11/2026 | ID 0 | - |
+| 0 | 135624 |  | 24/11/2026 | ID 0 | - |
+| 0 | 135558 |  | 19/11/2026 | ID 0 | - |
+| 0 | 135463 |  | 17/11/2026 | ID 0 | - |
+| 105607 | 135306 |  | 10/11/2026 | Retorno de Teste | Implementar os eventos D-2201, D-2202 e D-2211 no informativo Declara��o de Regi |
+| 0 | 135258 |  | 09/11/2026 | ID 0 | - |
+| 0 | 135257 |  | 09/11/2026 | ID 0 | - |
+| 105609 | 135136 |  | 05/11/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar os eventos D-3201 e D-4201 no informativo Declara��o de Regimes Espe |
+| 0 | 135099 |  | 04/11/2026 | ID 0 | - |
+| 0 | 135063 |  | 03/11/2026 | ID 0 | - |
+| 0 | 135054 |  | 30/10/2026 | ID 0 | - |
+| 0 | 135053 |  | 30/10/2026 | ID 0 | - |
+| 0 | 135052 |  | 30/10/2026 | ID 0 | - |
+| 105612 | 135047 |  | 30/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Criar op��o nos Par�metros para que a empresa n�o calcule os impostos PIS e COFI |
+| 105602 | 135010 |  | 29/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar os eventos D-2221, D-2251 e D-2252 no informativo Declara��o de Regi |
+| 105600 | 135009 |  | 29/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar os eventos D-2231, D-2241 e D-2242 no informativo Declara��o de Regi |
+| 0 | 135008 |  | 29/10/2026 | ID 0 | - |
+| 0 | 134839 |  | 22/10/2026 | ID 0 | - |
+| 104992 | 134800 |  | 20/10/2026 | Retorno de Teste | Liberar o envio do evento D-2101-D�bito em Opera��es com T�tulos de D�vida com O |
+| 0 | 134736 |  | 19/10/2026 | ID 0 | - |
+| 0 | 134658 |  | 13/10/2026 | ID 0 | - |
+| 0 | 134591 |  | 08/10/2026 | ID 0 | - |
+| 0 | 134590 |  | 08/10/2026 | ID 0 | - |
+| 105351 | 134563 |  | 07/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar o lan�amento da nota de cr�dito '06-Retorno por recusa parcial na en |
+| 0 | 134520 |  | 06/10/2026 | ID 0 | - |
+| 105183 | 134507 |  | 06/10/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Implementar o c�lculo, a apura��o e o recolhimento do IBS e da CBS incidentes na |
+| 0 | 134506 |  | 06/10/2026 | ID 0 | - |
+| 0 | 134454 |  | 02/10/2026 | ID 0 | - |
+| 105533 | 134430 |  | 01/10/2026 | Retorno de Teste | Implementar a tributa��o monof�sica dos impostos IBS e CBS nas atividades com co |
+| 0 | 134420 |  | 01/10/2026 | ID 0 | - |
+| 105484 | 134397 | 10.6A-12 | 30/09/2026 | Respondido Gerente de Produto | Implementar o lan�amento das notas de ajuste de d�bito e cr�dito modelo NFS-e. |
+| 0 | 134396 |  | 30/09/2026 | ID 0 | - |
+| 0 | 134391 |  | 30/09/2026 | ID 0 | - |
+| 0 | 134390 |  | 30/09/2026 | ID 0 | - |
+| 0 | 134389 |  | 30/09/2026 | ID 0 | - |
+| 0 | 134351 |  | 29/09/2026 | ID 0 | - |
+| 0 | 134349 |  | 29/09/2026 | ID 0 | - |
+| 0 | 134338 |  | 28/09/2026 | ID 0 | - |
+| 0 | 134294 |  | 25/09/2026 | ID 0 | - |
+| 0 | 134291 |  | 25/09/2026 | ID 0 | - |
+| 0 | 134290 |  | 25/09/2026 | ID 0 | - |
+| 0 | 134231 |  | 23/09/2026 | ID 0 | - |
+| 0 | 134215 |  | 23/09/2026 | ID 0 | - |
+| 0 | 134179 |  | 22/09/2026 | ID 0 | - |
+| 0 | 134153 |  | 21/09/2026 | ID 0 | - |
+| 0 | 134129 |  | 18/09/2026 | ID 0 | - |
+| 0 | 134074 |  | 17/09/2026 | ID 0 | - |
+| 0 | 134073 |  | 17/09/2026 | ID 0 | - |
+| 0 | 133937 |  | 11/09/2026 | ID 0 | - |
+| 0 | 133908 |  | 10/09/2026 | ID 0 | - |
+| 0 | 133876 |  | 09/09/2026 | ID 0 | - |
+| 0 | 133874 |  | 09/09/2026 | ID 0 | - |
+| 0 | 133831 |  | 08/09/2026 | ID 0 | - |
+| 0 | 133812 |  | 04/09/2026 | ID 0 | - |
+| 0 | 133772 |  | 03/09/2026 | ID 0 | - |
+| 0 | 133728 |  | 02/09/2026 | ID 0 | - |
+| 105398 | 133720 | 10.6A-12 | 01/09/2026 | Respondido Gerente de Produto | Implementar o envio do evento 211128 - Aceite de d�bito na apura��o por emiss�o  |
+| 0 | 133683 |  | 01/09/2026 | ID 0 | - |
+| 0 | 133681 |  | 01/09/2026 | ID 0 | - |
+| 0 | 133600 |  | 27/08/2026 | ID 0 | - |
+| 0 | 133428 |  | 20/08/2026 | ID 0 | - |
+| 0 | 133349 |  | 18/08/2026 | ID 0 | - |
+| 0 | 133348 |  | 18/08/2026 | ID 0 | - |
+| 0 | 133318 |  | 17/08/2026 | ID 0 | - |
+| 0 | 133286 |  | 14/08/2026 | ID 0 | - |
+| 0 | 133208 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133206 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133204 |  | 12/08/2026 | ID 0 | - |
+| 0 | 133118 |  | 10/08/2026 | ID 0 | - |
+| 0 | 132970 |  | 04/08/2026 | ID 0 | - |
+| 0 | 132935 |  | 03/08/2026 | ID 0 | - |
+| 103483 | 132916 |  | 31/07/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | Realizar estudos para comunica��o/envio da Declara��o de Regimes Espec�ficos (De |
+| 105483 | 132800 | 10.6A-12 | 28/07/2026 | Respondido Gerente de Produto | Implementar o c�lculo do IBS e da CBS na aliena��o de im�vel decorrente de parce |
+| 0 | 132781 |  | 28/07/2026 | ID 0 | - |
+| 0 | 132528 |  | 20/07/2026 | ID 0 | - |
+| 0 | 132518 |  | 20/07/2026 | ID 0 | - |
 | 0 | 132335 |  | 13/07/2026 | ID 0 | - |
-| 0 | 132231 |  | 07/07/2026 | ID 0 | - |
 | 0 | 132198 |  | 07/07/2026 | ID 0 | - |
 | 0 | 132181 |  | 06/07/2026 | ID 0 | - |
 | 0 | 132146 |  | 03/07/2026 | ID 0 | - |
 | 0 | 132118 |  | 02/07/2026 | ID 0 | - |
 | 0 | 131788 |  | 19/06/2026 | ID 0 | - |
 | 0 | 131787 |  | 19/06/2026 | ID 0 | - |
-| 0 | 131764 |  | 18/06/2026 | ID 0 | - |
-| 102685 | 131752 | 10.6A-07 | 18/06/2026 | Respondido Gerente de Produto | Implementar a forma de tributa��o 'TEF - Tributa��o Espec�fica de Futebol' no In |
-| 102556 | 131749 | 10.6A-07 | 18/06/2026 | Respondido Gerente de Produto | Implementar o novo 'Evento: 112150 - Atualiza��o da data de previs�o de entrega' |
-| 102563 | 131709 | 10.6A-07 | 17/06/2026 | Respondido Gerente de Produto | Implementar o plano referencial TEF - Tributa��o Espec�fica do Futebol e ajustar |
 | 0 | 131706 |  | 17/06/2026 | ID 0 | - |
 | 0 | 131705 |  | 17/06/2026 | ID 0 | - |
-| 0 | 131655 |  | 15/06/2026 | ID 0 | - |
+| 105536 | 131655 |  | 15/06/2026 | Retorno de Teste | Implementar o arquivo de envio do 'Evento: 211140 - Solicita��o de Apropria��o d |
 | 0 | 131621 |  | 12/06/2026 | ID 0 | - |
 | 0 | 131619 |  | 12/06/2026 | ID 0 | - |
 | 0 | 131535 |  | 10/06/2026 | ID 0 | - |
+| 103927 | 131482 | 10.6A-12 | 09/06/2026 | Respondido Gerente de Produto | Ajustar o lan�amento das notas para considerar o valor de IBS e CBS no valor tot |
 | 0 | 131441 |  | 08/06/2026 | ID 0 | - |
-| 0 | 131309 |  | 02/06/2026 | ID 0 | - |
 | 0 | 131197 |  | 28/05/2026 | ID 0 | - |
-| 0 | 131105 |  | 26/05/2026 | ID 0 | - |
 | 0 | 131065 |  | 25/05/2026 | ID 0 | - |
 | 0 | 131009 |  | 22/05/2026 | ID 0 | - |
 | 0 | 131007 |  | 22/05/2026 | ID 0 | - |
-| 0 | 130982 |  | 21/05/2026 | ID 0 | - |
 | 0 | 130970 |  | 21/05/2026 | ID 0 | - |
 | 0 | 130968 |  | 21/05/2026 | ID 0 | - |
-| 0 | 130917 |  | 20/05/2026 | ID 0 | - |
 | 0 | 130910 |  | 20/05/2026 | ID 0 | - |
 | 0 | 130909 |  | 20/05/2026 | ID 0 | - |
-| 0 | 130874 |  | 19/05/2026 | ID 0 | - |
 | 0 | 130869 |  | 19/05/2026 | ID 0 | - |
-| 102484 | 130864 |  | 18/05/2026 | Retorno de Teste | Implementar o c�lculo do cr�dito presumido na aquisi��o de produtor n�o contribu |
 | 0 | 130519 |  | 04/05/2026 | ID 0 | - |
 | 0 | 130496 |  | 30/04/2026 | ID 0 | - |
 | 0 | 130464 |  | 29/04/2026 | ID 0 | - |
-| 102214 | 130318 | APerformance Es | 23/04/2026 | Respondido Gerente de Produto | Implementar o c�lculo dos impostos 183-IBS e 184-CBS na incorpora��o imobili�ria |
 | 0 | 130264 |  | 22/04/2026 | ID 0 | - |
-| 0 | 130258 |  | 22/04/2026 | ID 0 | - |
 | 0 | 130257 |  | 20/04/2026 | ID 0 | - |
 | 0 | 130224 |  | 20/04/2026 | ID 0 | - |
 | 0 | 130207 |  | 17/04/2026 | ID 0 | - |
 | 0 | 130202 |  | 17/04/2026 | ID 0 | - |
 | 0 | 130185 |  | 17/04/2026 | ID 0 | - |
 | 0 | 130184 |  | 17/04/2026 | ID 0 | - |
-| 101310 | 130088 | 10.6A-07 | 14/04/2026 | Respondido Gerente de Produto | Implementar o arquivo de envio do 'Evento: 112140 - Fornecimento n�o realizado c |
 | 0 | 130060 |  | 14/04/2026 | ID 0 | - |
-| 101306 | 130042 |  | 13/04/2026 | Retorno de Teste | Implementar o arquivo de envio do 'Evento: 112150 - Atualiza��o da data de previ |
 | 0 | 130011 |  | 13/04/2026 | ID 0 | - |
 | 0 | 129925 |  | 08/04/2026 | ID 0 | - |
 | 0 | 129836 |  | 06/04/2026 | ID 0 | - |
 | 0 | 129688 |  | 31/03/2026 | ID 0 | - |
-| 0 | 129591 |  | 27/03/2026 | ID 0 | - |
 | 0 | 129553 |  | 26/03/2026 | ID 0 | - |
 | 0 | 129552 |  | 26/03/2026 | ID 0 | - |
-| 100983 | 129508 | 10.6A-07 | 25/03/2026 | Respondido Gerente de Produto | Implementar o arquivo de envio do 'Evento: 112130 - Perecimento, perda, roubo ou |
 | 0 | 129501 |  | 25/03/2026 | ID 0 | - |
-| 100987 | 129486 | 10.6A-07 | 24/03/2026 | Respondido Gerente de Produto | Implementar o arquivo de envio do 'Evento: 211124 - Perecimento, perda, roubo ou |
 | 0 | 129397 |  | 23/03/2026 | ID 0 | - |
 | 0 | 129241 |  | 18/03/2026 | ID 0 | - |
 | 0 | 129176 |  | 17/03/2026 | ID 0 | - |
-| 102122 | 129139 |  | 16/03/2026 | Aguardando Resposta do Coordenador de Módulos DEMO | MS-Implementar o c�lculo do PR�-DESENVOLVE e Adicional, e escritura��o no SPED F |
+| 102122 | 129139 |  | 16/03/2026 | Retorno de Teste | MS-Implementar o c�lculo do PR�-DESENVOLVE e Adicional, e escritura��o no SPED F |
 | 0 | 129100 |  | 13/03/2026 | ID 0 | - |
 | 0 | 129054 |  | 12/03/2026 | ID 0 | - |
 | 0 | 128999 |  | 11/03/2026 | ID 0 | - |
@@ -89,16 +148,11 @@
 | 0 | 128593 |  | 27/02/2026 | ID 0 | - |
 | 0 | 128592 |  | 27/02/2026 | ID 0 | - |
 | 0 | 128591 |  | 27/02/2026 | ID 0 | - |
-| 0 | 128579 |  | 26/02/2026 | ID 0 | - |
 | 0 | 128451 |  | 25/02/2026 | ID 0 | - |
 | 0 | 128415 |  | 24/02/2026 | ID 0 | - |
-| 0 | 128220 |  | 19/02/2026 | ID 0 | - |
-| 101309 | 128218 | 10.6A-07 | 19/02/2026 | Respondido Gerente de Produto | Implementar a escritura��o da Nota de D�bito do tipo '06-Pagamento antecipado' e |
-| 0 | 128137 |  | 18/02/2026 | ID 0 | - |
 | 0 | 128135 |  | 18/02/2026 | ID 0 | - |
 | 0 | 128132 |  | 18/02/2026 | ID 0 | - |
 | 0 | 128050 |  | 16/02/2026 | ID 0 | - |
-| 99944 | 128045 | APerformance Es | 14/02/2026 | Respondido Gerente de Produto | Criar a comunica��o para o Webservice de envio dos Eventos da Reforma Tribut�ria |
 | 0 | 127967 |  | 12/02/2026 | ID 0 | - |
 | 0 | 127966 |  | 12/02/2026 | ID 0 | - |
 | 0 | 127962 |  | 12/02/2026 | ID 0 | - |
@@ -111,7 +165,6 @@
 | 0 | 127581 |  | 04/02/2026 | ID 0 | - |
 | 0 | 127549 |  | 04/02/2026 | ID 0 | - |
 | 0 | 127548 |  | 04/02/2026 | ID 0 | - |
-| 0 | 127545 |  | 04/02/2026 | ID 0 | - |
 | 0 | 127446 |  | 03/02/2026 | ID 0 | - |
 | 0 | 127441 |  | 03/02/2026 | ID 0 | - |
 | 0 | 127363 |  | 02/02/2026 | ID 0 | - |
@@ -125,7 +178,6 @@
 | 0 | 126492 |  | 14/01/2026 | ID 0 | - |
 | 0 | 126454 |  | 14/01/2026 | ID 0 | - |
 | 0 | 126265 |  | 09/01/2026 | ID 0 | - |
-| 101226 | 126219 | APerformance Es | 08/01/2026 | Respondido Gerente de Produto | Implementar no sistema a apura��o assistida da Reforma Tribut�ria do Consumo. |
 | 0 | 126211 |  | 08/01/2026 | ID 0 | - |
 | 0 | 126192 |  | 08/01/2026 | ID 0 | - |
 | 0 | 126100 |  | 07/01/2026 | ID 0 | - |
@@ -136,24 +188,19 @@
 | 0 | 126033 |  | 05/01/2026 | ID 0 | - |
 | 0 | 125886 |  | 26/12/2025 | ID 0 | - |
 | 0 | 125885 |  | 26/12/2025 | ID 0 | - |
-| 0 | 125839 |  | 23/12/2025 | ID 0 | - |
 | 0 | 125694 |  | 19/12/2025 | ID 0 | - |
 | 0 | 125689 |  | 19/12/2025 | ID 0 | - |
 | 0 | 125687 |  | 19/12/2025 | ID 0 | - |
 | 0 | 125684 |  | 19/12/2025 | ID 0 | - |
-| 0 | 125683 |  | 19/12/2025 | ID 0 | - |
 | 0 | 125682 |  | 19/12/2025 | ID 0 | - |
 | 0 | 125681 |  | 19/12/2025 | ID 0 | - |
-| 0 | 125538 |  | 16/12/2025 | ID 0 | - |
 | 0 | 125413 |  | 12/12/2025 | ID 0 | - |
 | 0 | 125354 |  | 11/12/2025 | ID 0 | - |
 | 0 | 125284 |  | 10/12/2025 | ID 0 | - |
 | 0 | 125166 |  | 08/12/2025 | ID 0 | - |
-| 0 | 125127 |  | 08/12/2025 | ID 0 | - |
 | 0 | 124959 |  | 02/12/2025 | ID 0 | - |
 | 0 | 124958 |  | 02/12/2025 | ID 0 | - |
 | 0 | 124826 |  | 28/11/2025 | ID 0 | - |
-| 0 | 124772 |  | 27/11/2025 | ID 0 | - |
 | 0 | 124657 |  | 25/11/2025 | ID 0 | - |
 | 0 | 124656 |  | 25/11/2025 | ID 0 | - |
 | 0 | 124547 |  | 21/11/2025 | ID 0 | - |
@@ -217,7 +264,6 @@
 | 0 | 120358 |  | 26/06/2025 | ID 0 | - |
 | 0 | 120352 |  | 25/06/2025 | ID 0 | - |
 | 0 | 120229 |  | 20/06/2025 | ID 0 | - |
-| 0 | 120151 |  | 17/06/2025 | ID 0 | - |
 | 0 | 120121 |  | 16/06/2025 | ID 0 | - |
 | 0 | 120097 |  | 13/06/2025 | ID 0 | - |
 | 0 | 120096 |  | 13/06/2025 | ID 0 | - |
@@ -300,7 +346,6 @@
 | 0 | 116693 |  | 14/02/2025 | ID 0 | - |
 | 0 | 116691 |  | 14/02/2025 | ID 0 | - |
 | 0 | 116564 |  | 11/02/2025 | ID 0 | - |
-| 0 | 116539 |  | 10/02/2025 | ID 0 | - |
 | 0 | 116497 |  | 07/02/2025 | ID 0 | - |
 | 0 | 116455 |  | 06/02/2025 | ID 0 | - |
 | 0 | 116448 |  | 06/02/2025 | ID 0 | - |
@@ -336,7 +381,6 @@
 | 0 | 114915 |  | 28/11/2024 | ID 0 | - |
 | 0 | 114765 |  | 26/11/2024 | ID 0 | - |
 | 0 | 114698 |  | 22/11/2024 | ID 0 | - |
-| 101804 | 114629 | 10.6A-07 | 19/11/2024 | Aguardando Resposta do Gerente de Produto | Implementar rotina para reconhecer a receita pelo POC com valor atualizado do co |
 | 0 | 114591 |  | 18/11/2024 | ID 0 | - |
 | 0 | 114590 |  | 18/11/2024 | ID 0 | - |
 | 0 | 114475 |  | 12/11/2024 | ID 0 | - |
@@ -513,7 +557,6 @@
 | 0 | 106765 |  | 20/02/2024 | ID 0 | - |
 | 0 | 106740 |  | 20/02/2024 | ID 0 | - |
 | 0 | 106739 |  | 20/02/2024 | ID 0 | - |
-| 0 | 106333 |  | 07/02/2024 | ID 0 | - |
 | 0 | 106327 |  | 07/02/2024 | ID 0 | - |
 | 0 | 106124 |  | 02/02/2024 | ID 0 | - |
 | 0 | 106123 |  | 02/02/2024 | ID 0 | - |
@@ -745,7 +788,6 @@
 | 78149 | 95140 |  | 06/02/2023 | Retorno de Teste | Permitir parcelar os Tributos federais. |
 | 0 | 95019 |  | 30/01/2023 | ID 0 | - |
 | 0 | 95010 |  | 30/01/2023 | ID 0 | - |
-| 0 | 93649 |  | 22/11/2022 | ID 0 | - |
 | 0 | 93446 |  | 14/11/2022 | ID 0 | - |
 | 0 | 93352 |  | 10/11/2022 | ID 0 | - |
 | 0 | 93351 |  | 10/11/2022 | ID 0 | - |
@@ -1024,7 +1066,6 @@
 | 0 | 76439 |  | 28/07/2020 | ID 0 | - |
 | 0 | 76437 |  | 28/07/2020 | ID 0 | - |
 | 0 | 76436 |  | 28/07/2020 | ID 0 | - |
-| 0 | 76354 |  | 23/07/2020 | ID 0 | - |
 | 0 | 76004 |  | 08/07/2020 | ID 0 | - |
 | 0 | 75891 |  | 03/07/2020 | ID 0 | - |
 | 0 | 75889 |  | 03/07/2020 | ID 0 | - |
@@ -1634,7 +1675,7 @@
 | 0 | 20571 |  | 14/05/2015 | ID 0 | - |
 | 0 | 20373 |  | 07/05/2015 | ID 0 | - |
 | 0 | 20130 |  | 29/04/2015 | ID 0 | - |
-| 0 | 20069 |  | 28/04/2015 | ID 0 | - |
+| 103077 | 20069 |  | 28/04/2015 | Aguardando Resposta do Coordenador de Módulos DEMO | Tributar no Simples Nacional - regime de caixa as parcelas em aberto oriundas do |
 | 0 | 19956 |  | 23/04/2015 | ID 0 | - |
 | 0 | 19879 |  | 20/04/2015 | ID 0 | - |
 | 0 | 19878 |  | 20/04/2015 | ID 0 | - |

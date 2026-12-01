@@ -1,34 +1,53 @@
 ﻿# NEs Descartadas
 
-> Atualizado em: 14/07/2026 18:03
-> Total SAIs unicas: 1680
+> Atualizado em: 01/12/2026 11:25
+> Total SAIs unicas: 1704
 
 | SAI | PSAI | Versao | Gravidade | Cadastro | Situacao | Descricao (resumo) |
 |-----|------|--------|-----------|----------|----------|-------------------|
-| 0 | 132290 |  | Normal | 09/07/2026 | ID 0 | - |
-| 103001 | 132270 |  | Normal | 09/07/2026 | SAI Aprovada | Está ocorrendo erro ao aplicar um log de modificações em um backup completo da v |
-| 102859 | 132081 |  | Normal | 01/07/2026 | SAI Aprovada | Estão sendo geradas indevidamente as notas de "Operação considerada no cálculo d |
-| 102581 | 131615 |  | Normal | 12/06/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está apresentando uma mensagem clara na tela Lançamentos de extrato bancário |
-| 102565 | 131603 |  | Normal | 12/06/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está impedindo a exclusão de lançamentos pela tela de Lançamentos de extrato |
-| 102460 | 131593 |  | Normal | 12/06/2026 | Aguardando Resposta do Desenvolvimento DEMO | Está aparecendo indevidamente o toggle da DMPL no cadastro e edição de rotinas p |
+| 0 | 135671 |  | Normal | 25/11/2026 | ID 0 | - |
+| 105026 | 134845 |  | Grave | 22/10/2026 | Aguardando Resposta do Desenvolvimento DEMO | Est� apresentando a mensagem "Nenhum servidor de transfer�ncia de notas dispon�v |
+| 104628 | 134337 |  | Normal | 28/09/2026 | Aguardando Resposta do Desenvolvimento DEMO | Est� sendo apresentada indevidamente a mensagem "CNPJ n�o encontrado. Limites de |
+| 104308 | 133915 |  | Normal | 10/09/2026 | SAI Aprovada | N�o est� sendo apresentada a mensagem "Para que a an�lise utilize as informa��es |
+| 104282 | 133886 |  | Normal | 09/09/2026 | SAI Aprovada | Est� ocorrendo erro de banco de dados ao realizar a atualiza��o do sistema. |
+| 104231 | 133727 |  | Normal | 02/09/2026 | SAI Aprovada | Em alguns casos n�o est�o sendo gerados os registros A010, A100 e A170 no inform |
+| 104083 | 133587 |  | Normal | 26/08/2026 | SAI Aprovada | Transa��o do tipo outros n�o est� contabilizando ao efetuar a baixa de parcela |
+| 104062 | 133319 |  | Normal | 17/08/2026 | SAI Aprovada | Est� ocorrendo indevidamente o erro de importa��o "O Produto 'est 0002' n�o est� |
+| 103554 | 132958 |  | Normal | 03/08/2026 | Aguardando Resposta do Desenvolvimento DEMO | Est� apresentando indevidamente o erro: "Ocorreu um erro ao buscar os clientes,  |
+| 103487 | 132767 |  | Normal | 27/07/2026 | SAI Aprovada | Est� gerando o valor incorreto para o "IR pago em meses anteriores" da tela de c |
+| 103136 | 132401 |  | Normal | 15/07/2026 | SAI Aprovada | Est� habilitando indevidamente a op��o "Selecionar conta para emiss�o" no relat� |
+| 103029 | 132316 |  | Normal | 10/07/2026 | SAI Aprovada | N�o est� sendo feito corretamente o c�lculo da majora��o dos impostos 7-IRPJ e 1 |
+| 103001 | 132270 |  | Normal | 09/07/2026 | SAI Aprovada | Est� ocorrendo erro ao aplicar um log de modifica��es em um backup completo da v |
+| 103194 | 132257 |  | Normal | 08/07/2026 | SAI Aprovada | RS-Est� importando incorretamente os valores do imposto 57-FCP-ST quando o arqui |
+| 102859 | 132081 |  | Normal | 01/07/2026 | SAI Aprovada | Est�o sendo geradas indevidamente as notas de "Opera��o considerada no c�lculo d |
+| 102757 | 131961 |  | Normal | 25/06/2026 | SAI Aprovada | SC-Est� sendo gerado incorretamente o valor dos cr�ditos pelas entradas na sub-a |
+| 102750 | 131939 |  | Normal | 24/06/2026 | SAI Aprovada | Em alguns casos est� gerando indevidamente o Raz�o atrav�s do Balancete para tod |
+| 102878 | 131871 |  | Normal | 23/06/2026 | SAI Aprovada | SP-Est� ocorrendo erro de banco de dados ao gravar a importa��o quando no acumul |
+| 102720 | 131539 |  | Normal | 10/06/2026 | SAI Aprovada | Est� sendo gerado incorretamente a conta da Matriz no registro 0500 no informati |
 | 102046 | 131184 |  | Normal | 27/05/2026 | Aguardando Resposta do Desenvolvimento DEMO | Esta ocorrendo erro "Erro ao inserir dados temporarios da TEMP_CTEXTRATO_BANCARI |
 | 102143 | 131102 |  | Normal | 26/05/2026 | SAI Aprovada | Est� sendo calculado incorretamente o valor da majora��o dos impostos 6-CSLL, 7- |
+| 102034 | 131072 |  | Normal | 25/05/2026 | SAI Aprovada | N�o est�o sendo importados os registros Y570, Y600 e Y612 do informativo SPED EC |
 | 102021 | 131032 |  | Normal | 22/05/2026 | SAI Aprovada | Est� sendo demonstrado o valor incorreto de "Redu��o referente � al�quota zero d |
-| 102473 | 130872 |  | Normal | 19/05/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está gerando o I157 para contas que não tiverem movimento no primeiro mês do |
-| 102492 | 130871 |  | Normal | 19/05/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está gerando linhas no J100 do SPED ECD quando a conta tem movimento no perí |
+| 103708 | 130935 |  | Normal | 20/05/2026 | SAI Aprovada | N�o est� inserindo a conta se no momento da inser��o n�o possui guid_onvio na em |
 | 101801 | 130776 |  | Normal | 14/05/2026 | SAI Aprovada | N�o est� calculando corretamente o saldo na apura��o dos impostos 4-PIS e 5-COFI |
+| 102004 | 130602 |  | Normal | 06/05/2026 | SAI Aprovada | Em alguns casos, n�o est� calculando o valor do IRPJ do Lucro Real Anual no Comp |
 | 101549 | 130532 |  | Normal | 04/05/2026 | SAI Aprovada | Est� ocorrendo erro de banco de dados 'EFSDOIMP_RECEITA_IMPOSTOS_MAJORACAO_SCP'  |
 | 101489 | 130444 |  | Normal | 28/04/2026 | SAI Aprovada | N�o est�o sendo gerados todos os s�cios no relat�rio "Comprovante Anual de Reten |
+| 102641 | 130375 |  | Normal | 24/04/2026 | Aguardando Resposta do Desenvolvimento DEMO | Em alguns casos, a transa��o est� travando no agente de comunica��o e n�o demons |
+| 101425 | 130331 |  | Normal | 24/04/2026 | SAI Aprovada | Em alguns casos est� travando o sistema ao gerar o relat�rio do Simples Nacional |
 | 101275 | 130155 |  | Normal | 16/04/2026 | SAI Aprovada | N�o est�o sendo enviadas as atualiza��es das contas cont�beis para Conta Azul qu |
+| 101256 | 130136 |  | Normal | 15/04/2026 | Aguardando Resposta do Desenvolvimento DEMO | N�o est�o sendo disponibilizadas para o Cont�bil as notas armazenadas no BOX-e. |
+| 101378 | 130092 |  | Normal | 14/04/2026 | Aguardando Resposta do Desenvolvimento DEMO | Em alguns casos, não está carregando as transações para o extrato se possui múlt |
 | 101181 | 130055 |  | Normal | 13/04/2026 | SAI Aprovada | Em alguns casos est� ocorrendo travamento do sistema no M�dulo Folha quando real |
+| 101607 | 129991 |  | Normal | 10/04/2026 | SAI Aprovada | Est� ocorrendo travamento durante a importa��o quando a empresa possui atividade |
 | 101326 | 129954 |  | Normal | 09/04/2026 | SAI Aprovada | N�o est� processando novo consentimento quando antigo est� inv�lido e possui tra |
-| 102366 | 129939 |  | Normal | 08/04/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está importando lançamento como pendente quando no arquivo não há a informaç |
-| 101052 | 129803 |  | Normal | 02/04/2026 | SAI Aprovada | Em alguns casos está apresentando a mensagem "Data inferior a data de fechamento |
+| 101052 | 129803 |  | Normal | 02/04/2026 | SAI Aprovada | Em alguns casos est� apresentando a mensagem "Data inferior a data de fechamento |
 | 101695 | 129731 |  | Normal | 01/04/2026 | SAI Aprovada | TO-N�o est�o sendo gerados corretamente os quadros 3 e 4 do informativo DIF, qua |
-| 102585 | 129682 |  | Normal | 30/03/2026 | Aguardando Resposta do Desenvolvimento DEMO | Não está limpando o campo "Conta contábil do banco" ou "Contrapartida" na Regra  |
 | 100943 | 129661 |  | Normal | 30/03/2026 | SAI Aprovada | Est� habilitando indevidamente a guia "Relacionamento de produtos" no resumo de  |
 | 101035 | 129512 |  | Normal | 25/03/2026 | SAI Aprovada | Em alguns casos est� ocorrendo o erro "uo_carrega_empresas_relat�rio" ao executa |
+| 101318 | 129157 |  | Normal | 16/03/2026 | Aguardando Resposta do Desenvolvimento DEMO | N�o atualiza a tooltip das transa��es quando possuir um processo de CREATED, con |
 | 100427 | 128943 |  | Normal | 10/03/2026 | SAI Aprovada | Corrigir internamente a rotina de cancelamento de notas com os impostos 183-IBS  |
+| 103796 | 128796 |  | Normal | 04/03/2026 | Aguardando Resposta do Desenvolvimento DEMO | Em alguns casos as notas enviadas para API pela SIEG n�o est�o sendo armazenadas |
 | 100281 | 128605 |  | Normal | 27/02/2026 | SAI Aprovada | Corrigir o sistema para que a reten��o referente a rotina de distribui��o de luc |
 | 100203 | 128585 |  | Normal | 27/02/2026 | SAI Aprovada | Em alguns casos est� ocorrendo erro ao gerar o relat�rio de Comprovante Eletr�ni |
 | 99885 | 127956 |  | Normal | 12/02/2026 | Aguardando Resposta do Desenvolvimento DEMO | Ocorreu entre os dias 06/02/2026 a 11/02/2026 um erro de lote com descri��o em b |
@@ -86,13 +105,18 @@
 | 95303 | 120555 |  | Normal | 04/07/2025 | SAI Aprovada | N�o est�o sendo importadas as informa��es da folha na guia "Rendimentos Isentos" |
 | 95180 | 120529 |  | Normal | 03/07/2025 | SAI Aprovada | Esta sendo apresentada indevidamente a mensagem "O seu sistema est� desatualizad |
 | 95476 | 120475 |  | Normal | 02/07/2025 | Aguardando Resposta do Desenvolvimento DEMO | Est� gerando valores divergentes no Balan�o quando possui lan�amentos com centro |
+| 95109 | 120419 |  | Normal | 30/06/2025 | SAI Aprovada | Est� sendo gerada a natureza de rendimento incorreta no informativo Reinf, quand |
 | 95054 | 120372 |  | Normal | 26/06/2025 | SAI Aprovada | Contabilidade Digital: Ao reprocessar uma transa��o com v�nculo em outros m�dulo |
 | 95094 | 120327 |  | Normal | 25/06/2025 | Aguardando Resposta do Desenvolvimento DEMO | N�o est�o sendo escrituradas corretamente as notas de servi�os prestados da pref |
 | 94977 | 120235 |  | Normal | 20/06/2025 | Aguardando Resposta do Desenvolvimento DEMO | Contabilidade Digital: Est� apresentando erro de banco de dados ao utilizar a te |
 | 94935 | 120199 |  | Normal | 18/06/2025 | SAI Aprovada | CE-Est� apurando incorretamente o ICMS Monof�sico mesmo sem a informa��o no esto |
+| 94875 | 120175 |  | Normal | 17/06/2025 | SAI Aprovada | Contabilidade Digital: N�o est� atualizando as contas de lan�amento composto qua |
 | 94861 | 120143 |  | Normal | 16/06/2025 | SAI Aprovada | Contabilidade Digital: Alterar o controle interno da contabilidade digital quand |
 | 94733 | 120030 |  | Normal | 11/06/2025 | Aguardando Resposta do Desenvolvimento DEMO | Contabilidade Digital: Em alguns casos, contabiliza��o de pagamento de folha est |
+| 95757 | 120012 |  | Normal | 10/06/2025 | SAI Aprovada | Est� gerando valor incorreto da adi��o da CSLL, quando possui tipo de atividade  |
+| 94818 | 119876 |  | Normal | 06/06/2025 | SAI Aprovada | Est� sendo gerado o c�digo incorreto do CT-e substituto no demonstrativo da CSLL |
 | 94537 | 119747 |  | Normal | 02/06/2025 | Aguardando Resposta do Desenvolvimento DEMO | Em alguns casos est� ocorrendo lentid�o e n�o apresenta as notas armazenadas no  |
+| 94478 | 119661 |  | Normal | 28/05/2025 | Aguardando Resposta do Desenvolvimento DEMO | Em alguns casos n�o est� sendo demonstrando na ordem correta a listagem de notas |
 | 94467 | 119603 |  | Normal | 26/05/2025 | SAI Aprovada | Est� ocorrendo o erro "Erro ao remover dados temporarios da CTTMP_LANCTO" ao cli |
 | 94463 | 119575 |  | Normal | 26/05/2025 | Aguardando Resposta do Desenvolvimento DEMO | N�o est� atualizando a p�gina quando clicado no bot�o 'Nova Simula��o' na tela d |
 | 94397 | 119547 |  | Normal | 23/05/2025 | Aguardando Resposta do Desenvolvimento DEMO | Em alguns casos, o sistema est� fechando ao clicar no lan�amento da tela de Conc |

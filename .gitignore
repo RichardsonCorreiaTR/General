@@ -89,3 +89,8 @@ data/sgd-psai-consultas/
 # SGD Python cache e consultas SAI locais (Admin)
 scripts/sgd_consulta/__pycache__/
 scripts/sgd_consulta/data/consultas/sai_*.json
+
+# Projeto-filho: consultas SGD sem sessao/credenciais (sgd-sai-consultas)
+projeto-filho/data/sgd-sai-consultas/.sgd-credentials.local
+projeto-filho/data/sgd-sai-consultas/session_state*.json
+projeto-filho/data/sgd-sai-consultas/consultas/

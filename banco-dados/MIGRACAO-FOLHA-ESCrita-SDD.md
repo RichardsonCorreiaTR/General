@@ -4,7 +4,7 @@
 
 - **Produto**: gestao de definicoes passou do modulo Folha de Pagamento para **Escrita Fiscal** (PBCVS `nomeArea = Escrita`).
 - **Cache SAIs**: arquivo monolitico `sai-psai-escrita.json` (antes `sai-psai-folha.json`).
-- **Fonte alternativa**: clone **BuscaSAI** em `C:\1 - A\B\Programas\BuscaSAI`. O extrator gera **tres** caches: `sai-psai-escrita.json`, `sai-psai-importacao.json`, `sai-psai-onvio-escrita.json`. O `importar-sais.ps1` **mescla** todos os `sai-psai-*.json` em um monolitico e regenera fracionados.
+- **Fonte alternativa**: clone **BuscaSAI** em `C:\CursorEscrita\BuscaSAI`. O extrator gera **tres** caches: `sai-psai-escrita.json`, `sai-psai-importacao.json`, `sai-psai-onvio-escrita.json`. O `importar-sais.ps1` **mescla** todos os `sai-psai-*.json` em um monolitico e regenera fracionados.
 - **ODBC**: `config/conexao-odbc.json` usa `extracao.areas` com os tres `nomeArea` do PBCVS: `Escrita`, `Importação`, `Onvio Escrita`.
 - **Codigo PB**: copia da pasta `escrita\` do repo `tr/brtap-dominio_contabil`; destino padrao `C:\CursorEscrita\codigo-sistema\versao-atual`.
 - **OneDrive/SharePoint**: documentacao aponta para `CursorEscrita - General`; confirme com a TI se o site ja existe ou ajuste a URL.

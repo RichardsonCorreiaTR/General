@@ -1,29 +1,26 @@
 ﻿# Utilitarios e rotinas
 
 > Dominio Escrita Fiscal | slug `utilitarios-rotinas`
-> Atualizado em: 14/07/2026 18:03
-> Pendentes: 64 | Liberadas: 684 | Descartadas: 97 | Total SAIs: 840
+> Atualizado em: 01/12/2026 11:25
+> Pendentes: 58 | Liberadas: 713 | Descartadas: 95 | Total SAIs: 863
 
-## Pendentes (64)
+## Pendentes (58)
 
 | SAI | PSAI | Tipo | Gravidade | Cadastro | Resumo |
 |-----|------|------|-----------|----------|--------|
-| 102442 | 131608 | SAM | Normal | 12/06/2026 | Realizar testes no processo das Rotinas autom�ticas no ambiente Dom�nio Web devi |
-| 102420 | 131584 | SAM | Normal | 11/06/2026 | Realizar testes no processo das Rotinas autom�ticas no ambiente Dom�nio Web devi |
-| 102596 | 131551 | NE | Normal | 11/06/2026 | A rotina de atualiza��o n�o est� respeitando transa��es desconsideradas |
-| 102410 | 131526 | SAM | Normal | 10/06/2026 | Realizar testes nas Rotinas autom�ticas devido a cria��o da rotina automatizada  |
-| 102329 | 131385 | SAM | Normal | 05/06/2026 | Alterar o sistema para atualizar acesso ao portal e-CAC, e adequar as mudan�as n |
-| 102159 | 131291 | SAM | Normal | 02/06/2026 | Realizar a reconex�o do agente do Web Service SEFAZ quando houve desconex�o do a |
-| 102141 | 131104 | NE | Normal | 26/05/2026 | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
-| 102264 | 131103 | NE | Normal | 26/05/2026 | N�o est� sendo salvo corretamente os relat�rios do Simples Nacional nas rotinas  |
-| 102136 | 130927 | NE | Normal | 20/05/2026 | Em alguns casos esta demonstrando indevidamente a mensagem de erro "N�o foi info |
-| 102453 | 130902 | NE | Normal | 19/05/2026 | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
+| 105664 | 135640 | NE | Critica | 24/11/2026 | Est� ocorrendo erro no agente de comunica��o ao receber transa��o da Pluggy |
+| 105320 | 134925 | SAM | Normal | 26/10/2026 | Desativar as integra��es entre o Dom�nio Cont�bil e o OnBalance, ocultar os menu |
+| 105064 | 134784 | NE | Normal | 20/10/2026 | N�o est� apresentando o nome da importa��o no relat�rio das Rotinas Autom�ticas  |
+| 105584 | 134569 | SAM | Normal | 07/10/2026 | Realizar a importa��o da nota de cr�dito 06 nas rotinas NF-e Arquivo XML, Portal |
+| 104953 | 134136 | SAM | Normal | 18/09/2026 | Realizar a importa��o das notas de d�bito 01, 02, 03, 07, 08 e 09 nas rotinas NF |
+| 104515 | 134054 | SAM | Normal | 16/09/2026 | Incluir op��o de contrata��o de certificado digital nas mensagens que fazem refe |
+| 104425 | 134046 | SAM | Normal | 16/09/2026 | Incluir op��o de contrata��o de certificado digital nas mensagens que fazem refe |
+| 104356 | 133815 | NE | Normal | 04/09/2026 | Est� apresentando indevidamente o aviso "Ocorreram erros e avisos durante a exec |
+| 104817 | 133646 | SAM | Normal | 28/08/2026 | Incluir nas mensagens das rotinas da Escrita Fiscal que utilizam certificado dig |
 | 101571 | 130564 | SAM | Normal | 05/05/2026 | Incluir os comandos SQL referente aos problemas de travamento no agente de comun |
-| 101974 | 130446 | SAM | Normal | 28/04/2026 | Realizar a replica��o das configura��es de importa��o do ABRASF e rotinas autom� |
-| 102641 | 130375 | NE | Normal | 24/04/2026 | Em alguns casos, a transa��o est� travando no agente de comunica��o e n�o demons |
+| 103141 | 129328 | SAM | Normal | 20/03/2026 | Realizar estudos para otimizar a importa��o de notas por API quando possuir gran |
 | 100830 | 129205 | SAM | Normal | 17/03/2026 | Migrar Endpoints de autentica��o do Onvio no Cont�bil. |
 | 100787 | 129158 | SAM | Normal | 16/03/2026 | Migrar Endpoints de autentica��o do Onvio no Cont�bil. |
-| 100422 | 128930 | SAM | Normal | 09/03/2026 | Realizar um estudo e testes no agente de comunica��o referente ao consumo da nov |
 | 100348 | 128819 | SAM | Normal | 05/03/2026 | Realizar os testes de autentica��o do Agente de Comunica��o com a API de notas a |
 | 99916 | 128034 | SAM | Normal | 13/02/2026 | Alterar a arquitetura do processo de execu��o das Rotinas Autom�ticas para opera |
 | 99427 | 126810 | SAM | Normal | 21/01/2026 | Criar uma rotina para desativa��o das caixas de e-mail do BOX-e quando o cliente |
@@ -33,23 +30,20 @@
 | 98888 | 125949 | SAM | Normal | 30/12/2025 | Realizar testes conforme nova funcionalidade de gerenciamento de certificados di |
 | 98939 | 125748 | NE | Normal | 22/12/2025 | N�o est� considerando corretamente a marca��o da op��o "Imprimir o nome do licen |
 | 97017 | 122961 | SAM | Normal | 26/09/2025 | Inserir informa��o para separa��o por lote nas importa��es NFS-e ABRASF XML/NFS- |
-| 96849 | 122228 | SAM | Normal | 01/09/2025 | Implementar no sistema para n�o ser exibido mensagem de aten��o exigindo que ten |
+| 102796 | 122106 | SAM | Normal | 27/08/2025 | Criar rotina autom�tica para emiss�o dos relat�rios de An�lise Horizontal e Vert |
 | 96112 | 121850 | SAM | Normal | 15/08/2025 | Implementar Logs no Agente de Comunica��o para capturar as informa��es referente |
 | 95735 | 121299 | NE | Normal | 29/07/2025 | Em alguns casos as rotinas que fazem a paralisa��o dos Utilit�rios WebService SE |
 | 95617 | 121139 | SAM | Normal | 23/07/2025 | Preparar o BOX-e para receber as notas do Dom�nio Cont�bil atrav�s do Agente de  |
 | 95252 | 120624 | SAM | Normal | 07/07/2025 | Alterar a rotina de remover as notas do cat�logo de importa��o da escrita ap�s 6 |
 | 95257 | 120615 | SAM | Normal | 07/07/2025 | Remover itens com latencia alta para processos assincronos |
 | 96900 | 120264 | SAM | Normal | 23/06/2025 | Criar a op��o de "Exporta��o" nas Rotinas Autom�ticas para os arquivos armazenad |
-| 94478 | 119661 | NE | Normal | 28/05/2025 | Em alguns casos n�o est� sendo demonstrando na ordem correta a listagem de notas |
 | 93847 | 118715 | NE | Normal | 25/04/2025 | Em alguns casos, uma mesma rotina programada est� sendo apresentada em duas situ |
 | 93163 | 117978 | NE | Normal | 25/03/2025 | Esta sendo apresentado indevidamente a situa��o de inconsist�ncia ao executar um |
-| 93003 | 117683 | SAM | Normal | 14/03/2025 | Contabilidade Digital: Criar rotina para editar o lan�amento de extrato na conta |
+| 93003 | 117683 | SAM | Normal | 14/03/2025 | Criar rotina para editar o lan�amento de extrato na contabilidade digital quando |
 | 91691 | 116141 | SAM | Normal | 27/01/2025 | Contabilidade Digital: Melhorar o controle das altera��es das configura��es de c |
 | 93649 | 116053 | SAM | Normal | 22/01/2025 | Gerar a DEFIS API Integra Contador pelas rotinas autom�ticas. |
-| 101804 | 114629 | SAIL | Normal | 19/11/2024 | Implementar rotina para reconhecer a receita pelo POC com valor atualizado do co |
 | 88900 | 112776 | SAM | Normal | 11/09/2024 | Implementar os ajustes necess�rios para realizar a importa��o de notas via Porta |
 | 95092 | 111563 | SAIL | Normal | 01/08/2024 | BA-Implementar no sistema rotina para escritura��o de documento extempor�neo de  |
-| 85435 | 107404 | SAM | Normal | 08/03/2024 | Remover a mensagem de "Atualiza��o da tabela Selic" no servidor de "Agente de Ex |
 | 85899 | 104133 | SAIL | Normal | 12/12/2023 | Implementar a emiss�o do relat�rio dos Tributos Federais e alterar o comportamen |
 | 79777 | 97880 | SAIL | Normal | 31/05/2023 | MG-Implementar rotina no sistema para calcular os impostos estaduais e gerar os  |
 | 71085 | 83897 | SAM | Normal | 30/06/2021 | Emitir a guia DARF no Gestta Processos atrav�s das rotinas autom�ticas |
@@ -77,54 +71,53 @@
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
-| 102872 | 132110 | NE | 02/07/2026 | Está ocorrendo erro de sistema ao realizar uma alteração referente à data de emi |
-| 102797 | 132015 | NE | 29/06/2026 | Não está sendo demonstrado o acumulador utilizado nas notas no utilitários "Alte |
-| 102736 | 131959 | NE | 25/06/2026 | CE-Está ocorrendo erro de sistema ao tentar realizar uma alteração nas notas de  |
-| 102460 | 131593 | NE | 12/06/2026 | Está aparecendo indevidamente o toggle da DMPL no cadastro e edição de rotinas p |
+| 104856 | 134647 | SAM | 13/10/2026 | Otimizar a busca de dados da thread Grupo-40 no Agente de Comunica��o |
+| 104622 | 134322 | SAM | 28/09/2026 | Realizar testes nas rotinas de integra��o com a 'Conta Azul' devido a desativa�� |
+| 104564 | 134235 | SAM | 23/09/2026 | Adequar o sistema para o novo Captcha ao realizar o pagamento de impostos na tel |
+| 104566 | 134222 | SAM | 23/09/2026 | Incluir op��o de contrata��o de certificado digital nas mensagens que fazem refe |
+| 104508 | 134181 | NE | 22/09/2026 | N�o est� atualizando o agente de comunica��o no arquivo 10.6A-08-10 |
+| 104280 | 133861 | NE | 08/09/2026 | N�o est� mantendo setada a op��o "Com certificado digital por procura��o" na jan |
+| 104674 | 133847 | NE | 08/09/2026 | Rotina de reprocessamento n�o est� excluindo o lan�amento cont�bil da transa��o  |
+| 104212 | 133770 | SAM | 03/09/2026 | Adequar o sistema �s mudan�as ocorridas no Portal e-CAC, para que n�o apresente  |
+| 104184 | 133730 | SAL | 02/09/2026 | Adequar o sistema �s mudan�as ocorridas no Portal e-CAC, para que n�o apresente  |
+| 103853 | 133338 | SAM | 17/08/2026 | Otimizar a consulta de notas no cat�logo quando o agente de comunica��o for grav |
+| 103810 | 133259 | NE | 13/08/2026 | SP-Est� sendo baixado indevidamente as NFC-e da empresa filial quando informado  |
+| 103726 | 133182 | NE | 11/08/2026 | Est� ocorrendo erro de banco de dados ao executar as Rotinas Autom�ticas, quando |
+| 103291 | 132648 | SAM | 22/07/2026 | Realizar um estudo para que uma rotina n�o gere bloqueio para o usu�rio, ou caso |
+| 103041 | 132323 | SAM | 10/07/2026 | Replicar as configura��es e rotinas da importa��o ABRASF para o Padr�o Nacional  |
+| 102941 | 132195 | SAM | 06/07/2026 | Testar a consulta/importa��o de pagamentos via portal eCAC pelo certificado por  |
+| 102905 | 132149 | SAM | 03/07/2026 | Em alguns casos ao consultar/importar pagamentos via portal eCAC pelo certificad |
+| 104073 | 132050 | NE | 30/06/2026 | Em alguns casos, est� apresentando a mensagem 'Conta d�bito e conta Cr�dito est� |
+| 102442 | 131608 | SAM | 12/06/2026 | Realizar testes no processo das Rotinas autom�ticas no ambiente Dom�nio Web devi |
+| 102420 | 131584 | SAM | 11/06/2026 | Realizar testes no processo das Rotinas autom�ticas no ambiente Dom�nio Web devi |
+| 102596 | 131551 | NE | 11/06/2026 | A rotina de atualiza��o n�o est� respeitando transa��es desconsideradas |
+| 102410 | 131526 | SAM | 10/06/2026 | Realizar testes nas Rotinas autom�ticas devido a cria��o da rotina automatizada  |
+| 102329 | 131385 | SAM | 05/06/2026 | Alterar o sistema para atualizar acesso ao portal e-CAC, e adequar as mudan�as n |
 | 102182 | 131337 | NE | 02/06/2026 | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
-| 102418 | 131290 | SAM | 02/06/2026 | Criar uma opção no utilitário 'Utilitários/Alterar Produtos para Cálculo de PIS  |
+| 102159 | 131291 | SAM | 02/06/2026 | Realizar a reconex�o do agente do Web Service SEFAZ quando houve desconex�o do a |
 | 102138 | 131267 | SAM | 01/06/2026 | Realizar testes no processo das Rotinas Autom�ticas devido a altera��o na config |
+| 103199 | 131147 | SAM | 26/05/2026 | Incluir no controle de importa��es simult�neas (bloqueio) as rotinas de Importa� |
 | 102033 | 131136 | SAM | 26/05/2026 | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
+| 102141 | 131104 | NE | 26/05/2026 | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
+| 102264 | 131103 | NE | 26/05/2026 | N�o est� sendo salvo corretamente os relat�rios do Simples Nacional nas rotinas  |
 | 101977 | 131071 | SAM | 25/05/2026 | Apresentar no menu hamb�rguer a op��o de Gerenciador de Certificados ao acessar  |
-| 101839 | 130873 | SAM | 19/05/2026 | Realizar testes no processo das Rotinas Autom�ticas devido a altera��o na config |
-| 102077 | 130867 | SAM | 19/05/2026 | Realizar testes pelas Rotinas autom�ticas no m�dulo Escrita com a nova op��o de  |
-| 101718 | 130663 | NE | 11/05/2026 | Est�o sendo corrompidos os arquivos XML com o atributo de namespace inserido inc |
-| 101572 | 130569 | SAM | 05/05/2026 | Realizar estudos para ativa��o do AlertCont�bil nas rotinas da importa��o no DW. |
-| 101352 | 130176 | NE | 17/04/2026 | Est� gerando o erro 'of_executa_ct_balanco of object n_cst_rotinas_automaticas'  |
-| 101233 | 130124 | SAM | 15/04/2026 | Realizar testes ap�s corre��o da indisponibilidade em uma das rotinas que tenta  |
-| 101230 | 130119 | NE | 15/04/2026 | Est� ocorrendo indisponibilidade em uma das rotinas que tenta gravar a nota na A |
-| 101279 | 130073 | NE | 14/04/2026 | N�o est� sendo respeitado o limite de lote de arquivo(s) configurado nas Rotinas |
-| 101334 | 130038 | SAM | 13/04/2026 | Apresentar no menu hambúrguer a opção de Gerenciador de Certificados ao acessar  |
-| 101007 | 129819 | SAM | 02/04/2026 | Realizar testes nas rotinas autom�ticas devido a altera��es feitas pelo m�dulo F |
-| 101000 | 129810 | SAM | 02/04/2026 | Rotinas Autom�ticas - Compet�ncia seguinte � execu��o - Mudan�as Cr�dito do Trab |
-| 100544 | 129130 | SAM | 13/03/2026 | Realizar melhorias nas rotinas de grava��o do XML no banco de dados visando a co |
-| 100542 | 129127 | SAM | 13/03/2026 | Realizar melhorias nas rotinas de baixa, inser��o e consulta de notas no servido |
-| 100337 | 128804 | SAM | 04/03/2026 | Realizar testes no processo de Rotinas Autom�ticas na Escrita Fiscal. |
-| 100334 | 128801 | SAM | 04/03/2026 | Realizar testes no processo de Rotinas Autom�ticas no m�dulo Contabilidade e Pat |
-| 100085 | 128357 | SAM | 23/02/2026 | Adequar o uso definitivo de Certificado Digital A3 no Cont�bil. |
-| 99912 | 128032 | SAM | 13/02/2026 | Adequar o uso definitivo de Certificado Digital A3 no Cont�bil. |
-| 99885 | 127956 | NE | 12/02/2026 | Ocorreu entre os dias 06/02/2026 a 11/02/2026 um erro de lote com descri��o em b |
-| 99812 | 127707 | SAM | 06/02/2026 | Realizar testes nas importa��es que utilizam certificado digital ap�s a implemen |
-| 101909 | 127061 | SAM | 26/01/2026 | Realizar testes nas telas que utilizam certificados digitais ap�s a implementa�� |
-| 99892 | 127005 | SAM | 26/01/2026 | Realizar testes em todos os processos/servi�os da escrita que utilizam certifica |
 
 ## Temas Frequentes
 
 | Tema | Ocorrencias |
 |------|-------------|
-| rotina | 447 |
-| certificado | 149 |
-| agente | 77 |
-| certificado digital | 76 |
+| rotina | 467 |
+| certificado | 155 |
+| agente | 85 |
+| certificado digital | 80 |
 | certificado a3 | 25 |
 
 ## Descartadas Recentes (10 mais recentes)
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
-| 103001 | 132270 | NE | 09/07/2026 | Está ocorrendo erro ao aplicar um log de modificações em um backup completo da v |
-| 102460 | 131593 | NE | 12/06/2026 | Está aparecendo indevidamente o toggle da DMPL no cadastro e edição de rotinas p |
-| 101334 | 130038 | SAM | 13/04/2026 | Apresentar no menu hambúrguer a opção de Gerenciador de Certificados ao acessar  |
+| 103001 | 132270 | NE | 09/07/2026 | Est� ocorrendo erro ao aplicar um log de modifica��es em um backup completo da v |
+| 102641 | 130375 | NE | 24/04/2026 | Em alguns casos, a transa��o est� travando no agente de comunica��o e n�o demons |
 | 101070 | 129900 | SAM | 07/04/2026 | Reduzir quantidade de mensagens repetidas no agente de comunica��o |
 | 101010 | 129811 | SAM | 02/04/2026 | Implementar o AlertCont�bil nas rotinas autom�ticas das importa��es NF-e Arquivo |
 | 101035 | 129512 | NE | 25/03/2026 | Em alguns casos est� ocorrendo o erro "uo_carrega_empresas_relat�rio" ao executa |
@@ -132,6 +125,7 @@
 | 100427 | 128943 | NE | 10/03/2026 | Corrigir internamente a rotina de cancelamento de notas com os impostos 183-IBS  |
 | 100281 | 128605 | NE | 27/02/2026 | Corrigir o sistema para que a reten��o referente a rotina de distribui��o de luc |
 | 100084 | 128354 | SAM | 23/02/2026 | Adequar o uso definitivo de Certificado Digital A3 no Cont�bil. |
+| 99885 | 127956 | NE | 12/02/2026 | Ocorreu entre os dias 06/02/2026 a 11/02/2026 um erro de lote com descri��o em b |
 
 ## Busca Completa
 

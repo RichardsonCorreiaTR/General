@@ -1,20 +1,21 @@
 ﻿# Registros Contábeis
 
 > Dominio Escrita Fiscal | slug `registros-contabeis`
-> Atualizado em: 14/07/2026 18:03
-> Pendentes: 1 | Liberadas: 39 | Descartadas: 4 | Total SAIs: 43
+> Atualizado em: 01/12/2026 11:25
+> Pendentes: 2 | Liberadas: 39 | Descartadas: 3 | Total SAIs: 44
 
-## Pendentes (1)
+## Pendentes (2)
 
 | SAI | PSAI | Tipo | Gravidade | Cadastro | Resumo |
 |-----|------|------|-----------|----------|--------|
+| 104605 | 131594 | SAL | Normal | 12/06/2026 | Alterar os campos "05-TAM_CAMPO" e "07-COL_CAMPO" do registro I510 do SPED Cont� |
 | 65138 | 75133 | SAM | Normal | 26/05/2020 | Otimizar o Script na gera��o do arquivo SPED Cont�bil(ECD). |
 
 ## Liberadas Recentes (30 mais recentes)
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
-| 102492 | 130871 | NE | 19/05/2026 | Não está gerando linhas no J100 do SPED ECD quando a conta tem movimento no perí |
+| 102798 | 131933 | NE | 24/06/2026 | Est� sendo gerado mensagem de erro no preenchimento do campo "Termo de verifica� |
 | 101837 | 130642 | SAM | 11/05/2026 | Criar mensagem de alerta sobre o vencimento do SPED ECD e SPED ECF na tela de No |
 | 101523 | 130327 | NE | 23/04/2026 | N�o est� respeitando o par�metro 'Gerar contas cont�beis por' para realizar os v |
 | 97381 | 120696 | SAM | 09/07/2025 | Criar valida��o para n�o permitir vincular conta referencial do SPED ECF/ECD com |
@@ -57,7 +58,6 @@
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
-| 102492 | 130871 | NE | 19/05/2026 | Não está gerando linhas no J100 do SPED ECD quando a conta tem movimento no perí |
 | 66255 | 76569 | SAM | 03/08/2020 | SPED Cont�bil-Otimizar a gera��o do informativo ECD com grande movimenta��o de l |
 | 64073 | 73607 | NE | 23/03/2020 | Em alguns casos est� ocorrendo erro ao emitir SPED Contabil. |
 | 8527 | 32696 | SAM | 03/03/2016 | Incluir os campos CNPJ/CPF, Raz�o Social, e-mail, Insc. Estadual e Insc. Junta C |

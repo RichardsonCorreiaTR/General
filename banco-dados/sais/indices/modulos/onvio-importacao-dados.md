@@ -1,55 +1,70 @@
 ﻿# Onvio, importacao e dados
 
 > Dominio Escrita Fiscal | slug `onvio-importacao-dados`
-> Atualizado em: 14/07/2026 18:03
-> Pendentes: 164 | Liberadas: 2874 | Descartadas: 311 | Total SAIs: 3342
+> Atualizado em: 01/12/2026 11:25
+> Pendentes: 178 | Liberadas: 2946 | Descartadas: 313 | Total SAIs: 3431
 
-## Pendentes (164)
+## Pendentes (178)
 
 | SAI | PSAI | Tipo | Gravidade | Cadastro | Resumo |
 |-----|------|------|-----------|----------|--------|
-| 0 | 132390 | SAM | Normal | 14/07/2026 | - |
-| 103074 | 132374 | SAM | Normal | 14/07/2026 | Inibir a importação de grandes lotes de arquivos de notas descompactadas para im |
-| 103045 | 132347 | SAM | Normal | 13/07/2026 | Testar a importação do cadastro de fornecedores com a criação do campo "Data Nas |
-| 102957 | 132224 | SAM | Normal | 07/07/2026 | Receber a alteração do Cadastro de empresas para os novos regimes tributários im |
-| 102845 | 132103 | SAM | Normal | 01/07/2026 | [Regression test] Analisar o impacto no módulo API Escrita da remoção de conexõe |
-| 102706 | 131886 | NE | Normal | 23/06/2026 | Est� sendo apresentada indevidamente a op��o "NF-e SEFAZ SC" nas "Permiss�es dos |
-| 102577 | 131679 | SAM | Normal | 16/06/2026 | Realizar testes no processo Exporta/Importa ap�s altera��o de comportamento que  |
-| 102443 | 131610 | SAM | Normal | 12/06/2026 | Gerar log di�rios referente ao Keep Alive de forma que sejam mantidos os �ltimos |
-| 102456 | 131580 | SAM | Normal | 11/06/2026 | Importar as Informa��es de Pagamento das NF-e e NFC-e. |
-| 102485 | 131577 | SAM | Normal | 11/06/2026 | Realizar a importa��o dos dados de cr�dito presumido para nota fiscal com IBS e  |
-| 102407 | 131572 | SAM | Normal | 11/06/2026 | Realizar testes no processo Exporta/Importa ap�s altera��o de comportamento que  |
-| 102455 | 131500 | NE | Normal | 09/06/2026 | Est� importando indevidamente valor de "Desconto" nas notas que n�o possuem desc |
-| 102448 | 131445 | NE | Normal | 08/06/2026 | Est� importando incorretamente o "Valor cont�bil" na linha do imposto 1-ICMS qua |
-| 102232 | 131327 | NE | Normal | 02/06/2026 | Est� ocorrendo indevidamente os erros de importa��o: "CNPJ do emitente da NFS-e  |
-| 102523 | 131168 | NE | Normal | 27/05/2026 | Est� apresentando indevidamente a cr�tica de estrutura "Emitente e Destinat�rio  |
-| 102452 | 131167 | NE | Normal | 27/05/2026 | MG-N�o est� importando os valores do imposto 31-ICMS ST/AT na guia estoque da no |
-| 102141 | 131104 | NE | Normal | 26/05/2026 | Em alguns casos est� travando o sistema ao executar as Rotinas autom�ticas quand |
-| 102184 | 131031 | NE | Normal | 22/05/2026 | Est� importando o cliente/Fornecedor incorreto para guia "Complementar/Documento |
-| 102032 | 130945 | NE | Normal | 20/05/2026 | Est� apresentando erro ao importar as informa��es do "Outros Dados" do informati |
-| 102696 | 130840 | NE | Normal | 18/05/2026 | Est� ocorrendo indevidamente o erro de importa��o "O produto 's%' n�o est� cadas |
+| 0 | 135784 | SAM | Normal | 01/12/2026 | - |
+| 105738 | 135714 | SAM | Normal | 26/11/2026 | Desconsiderar PIS e COFINS na importação dos impostos 25-CRF e 38-COSIRF durante |
+| 105637 | 135554 | NE | Normal | 19/11/2026 | Em alguns casos est� ocorrendo erro 'IMPORTAR_APURACAO_ASSISTIDA_API_CBS' ao efe |
+| 105534 | 135346 | SAM | Normal | 11/11/2026 | Realizar a importa��o das informa��es referente � situa��es espec�ficas da tribu |
+| 105603 | 135159 | SAM | Normal | 05/11/2026 | Importar como dedu��o os itens do grupo 590 na NFAg Arquivo XML e os itens do gr |
+| 105313 | 134965 | SAM | Normal | 27/10/2026 | Atualizar o campo "Forma de apura��o do IBS/CBS" no cadastro de fornecedores con |
+| 105301 | 134944 | NE | Normal | 27/10/2026 | RS-Est� importando incorretamente a base de c�lculo e o valor do imposto 8-DIFAL |
+| 105374 | 134935 | NE | Normal | 27/10/2026 | Em alguns casos a caixa de e-mail do cliente consta como inativa no Onvio/BOX-e, |
+| 105428 | 134868 | SAM | Normal | 22/10/2026 | Ratear a base de c�lculo e o valor de IBS e CBS dos produtos com classifica��o i |
+| 105060 | 134858 | NE | Normal | 22/10/2026 | Est� mantendo habilitado indevidamente o bot�o "Configura��es" na tela de Import |
+| 105478 | 134840 | SAM | Normal | 22/10/2026 | Liberar no Importador as tabelas CTCONTAS_DERE_VIGENCIA e CTCONTAS_DERE_CODTRIB  |
+| 105174 | 134826 | NE | Normal | 21/10/2026 | Est� importando incorretamente o campo "Regime de apura��o" dos fornecedores qua |
+| 105064 | 134784 | NE | Normal | 20/10/2026 | N�o est� apresentando o nome da importa��o no relat�rio das Rotinas Autom�ticas  |
+| 105227 | 134765 | NE | Normal | 19/10/2026 | MG-Est� importando em branco as colunas "C�d. Rec." e "Descri��o" na guia "Estoq |
+| 105467 | 134747 | SAM | Normal | 19/10/2026 | Importar os v�nculos de codTrib do cadastro da conta pelo Leiaute Dom�nio Sistem |
+| 105096 | 134680 | SAM | Normal | 14/10/2026 | Importar a NF-e ABI, modelo 77, por arquivo XML, lan�ando as notas em Notas de E |
+| 105225 | 134652 | NE | Normal | 13/10/2026 | Est� importando zerados os campos "L�quido do frete" e "Total do frete" ao impor |
+| 105136 | 134634 | NE | Normal | 13/10/2026 | Est� ocorrendo o erro de banco de dados "Algum dado n�o cadastrado!" ao importar |
+| 105584 | 134569 | SAM | Normal | 07/10/2026 | Realizar a importa��o da nota de cr�dito 06 nas rotinas NF-e Arquivo XML, Portal |
+| 105200 | 134566 | NE | Normal | 07/10/2026 | Est� deduzindo indevidamente o ISS da base de PIS e COFINS quando a op��o "Deduz |
+| 105278 | 134542 | NE | Normal | 07/10/2026 | Est� deduzindo indevidamente o ped�gio da base do imposto 1-ICMS quando a op��o  |
+| 105061 | 134513 | NE | Normal | 06/10/2026 | Est� gravando o cClassTrib e o CST do item imediatamente anterior da nota no cad |
+| 104747 | 134488 | SAM | Normal | 05/10/2026 | Implementar as configura��es/telas de importa��o do NFG�s Arquivo XML. |
+| 104872 | 134470 | NE | Normal | 05/10/2026 | Em alguns casos o e-mail � removido da caixa do BOX-e mesmo quando ocorre erro d |
+| 105057 | 134469 | NE | Normal | 05/10/2026 | RS-Est� reduzindo a base de c�lculo e o valor do imposto 8-DIFALI ao descontar o |
+| 104910 | 134437 | NE | Normal | 01/10/2026 | Est� demonstrando na guia Relacionamento de produtos do Resumo dos Dados apenas  |
+| 104909 | 134355 | NE | Normal | 29/09/2026 | Est� considerando o produto incorreto na tabela de relacionamento quando a exist |
+| 104486 | 134144 | NE | Normal | 18/09/2026 | Est� apresentando erro de banco de dados ao gravar a importa��o quando no arquiv |
+| 104953 | 134136 | SAM | Normal | 18/09/2026 | Realizar a importa��o das notas de d�bito 01, 02, 03, 07, 08 e 09 nas rotinas NF |
+| 104529 | 134094 | NE | Normal | 17/09/2026 | MT-N�o est� sendo importado os dados do FETHAB na guia "Estoque" da nota, quando |
+| 104440 | 134093 | NE | Normal | 17/09/2026 | Esta ocorrendo erro indevidamente ao importar cliente com inscri��o CPF e Inscri |
+| 104483 | 134027 | NE | Normal | 15/09/2026 | N�o est� sendo preenchida a guia "SPED/PIS/COFINS" quando no par�metro estiver m |
+| 104472 | 134002 | NE | Normal | 14/09/2026 | Est� ocorrendo indevidamente o erro de importa��o "N�o foi encontrada rela��o de |
+| 104862 | 133969 | NE | Normal | 11/09/2026 | Est� sendo cadastrado indevidamente um novo produto quando possuir mais de 80.00 |
+| 104462 | 133955 | NE | Normal | 11/09/2026 | Est� importando como servi�o tomado as NFS-e que n�o possuem o grupo "toma" no a |
+| 104449 | 133941 | NE | Normal | 11/09/2026 | Est� ocorrendo erro de banco de dados ao gravar a importa��o, quando o arquivo p |
+| 104444 | 133900 | NE | Normal | 09/09/2026 | Est� ocorrendo indevidamente o erro de importa��o "N�o foi encontrada a rela��o  |
+| 104325 | 133823 | SAM | Normal | 04/09/2026 | Realizar o aceite e valida��o do cancelamento de servi�o tomado da NFS-e Padr�o  |
+| 104356 | 133815 | NE | Normal | 04/09/2026 | Est� apresentando indevidamente o aviso "Ocorreram erros e avisos durante a exec |
+| 104318 | 133794 | NE | Normal | 03/09/2026 | N�o est� habilitando as linhas 24.100 a 24.500 no registro P200 e 20.010 a 20.03 |
+| 104223 | 133744 | NE | Normal | 02/09/2026 | Est� gravando incorretamente o mesmo c�digo sequencial no campo "Identificador"  |
+| 104207 | 133574 | NE | Normal | 26/08/2026 | CE-N�o est� importando as informa��es do ICMS monof�sico na guia Estoque da nota |
+| 103665 | 132976 | NE | Normal | 04/08/2026 | Est� ocorrendo erro de banco de dados ao gravar a op��o "Gerar parcelas para not |
+| 105485 | 132933 | SAL | Normal | 03/08/2026 | PB-Importar no campo valores agregados do SPED Fiscal informa��es referentes � a |
+| 103561 | 132773 | NE | Normal | 27/07/2026 | Est� ocorrendo indevidamente o erro de importa��o "N�o � poss�vel importar as pa |
+| 103731 | 132014 | SAM | Normal | 29/06/2026 | Realizar a importa��o dos impostos IBS Importa��o e CBS Importa��o conforme a re |
+| 103991 | 131682 | SAL | Normal | 16/06/2026 | Importar automaticamente a Conta Parte B e o Hist�rico nos registros M300 e M350 |
 | 101821 | 130766 | NE | Normal | 14/05/2026 | Est� voltando o per�odo de apura��o indevidamente, quando nos par�metros o "Fato |
-| 102530 | 130735 | NE | Normal | 13/05/2026 | Est� ocorrendo erro de sistema ao importar notas, quando no acumulador est� sele |
-| 101807 | 130597 | NE | Normal | 06/05/2026 | Est� ocorrendo erro de banco de dados: "Algum dado n�o cadastrado!" ao importar  |
-| 101998 | 130337 | NE | Normal | 24/04/2026 | RJ-Est� reduzindo a base de c�lculo do imposto 154-FOT indevidamente quando n�o  |
-| 102320 | 130213 | NE | Normal | 20/04/2026 | Est� importando a al�quota incorreta do imposto 28-Funrural quando a empresa for |
-| 102127 | 130157 | SAM | Normal | 16/04/2026 | RJ-Considerar a al�quota das defini��es do imposto 154-FOT do acumulador para im |
-| 101607 | 129991 | NE | Normal | 10/04/2026 | Est� ocorrendo travamento durante a importa��o quando a empresa possui atividade |
-| 101184 | 129830 | NE | Normal | 02/04/2026 | Em alguns casos est� ocorrendo o erro de sistema "N�mero do Erro...: 6" ao reali |
-| 101210 | 129698 | NE | Normal | 31/03/2026 | Em alguns casos n�o est� concluindo a grava��o da importa��o dos dados quando im |
 | 101311 | 129630 | SAM | Normal | 30/03/2026 | Realizar a importa��o dos campos "Finalidade" e "Tipo de nota" da Nota de D�bito |
-| 101342 | 129540 | NE | Normal | 25/03/2026 | N�o est� sendo feita corretamente a importa��o das informa��es da janela "Outros |
 | 100830 | 129205 | SAM | Normal | 17/03/2026 | Migrar Endpoints de autentica��o do Onvio no Cont�bil. |
 | 100787 | 129158 | SAM | Normal | 16/03/2026 | Migrar Endpoints de autentica��o do Onvio no Cont�bil. |
 | 100454 | 128978 | SAM | Normal | 10/03/2026 | Realizar um levantamento do esfor�o para Integra��o com a Moldura Shell do novo  |
-| 101002 | 128421 | SAM | Normal | 24/02/2026 | Otimizar importa��o NFC-e Arquivo XML. |
-| 102152 | 128244 | SAM | Normal | 20/02/2026 | SC-Alterar o sistema para importar informa��o para o campo "Motivo" da guia "Est |
 | 100594 | 128049 | SAM | Normal | 16/02/2026 | Desativar o m�dulo Escrita Fiscal do Onvio. |
 | 99343 | 125356 | SAM | Normal | 11/12/2025 | Limitar a quantidade de notas enviadas para o Kolossus Auditor ao ativar uma emp |
 | 98233 | 124675 | SAM | Normal | 25/11/2025 | Auxiliar time do Cont�bil Plataforma nos retornos de importa��o na migra��o do P |
 | 98907 | 124455 | SAM | Normal | 19/11/2025 | Criar API no Onvio para ser poss�vel que sistemas externos consultem NCM/NBS e s |
 | 98108 | 124396 | SAM | Normal | 18/11/2025 | Realizar estudo sobre a comunica��o entre DW x Onvio. |
-| 101874 | 124238 | SAM | Normal | 12/11/2025 | Implementar op��o para importar os produtos rateados entre os segmentos na impor |
 | 98079 | 122821 | SAM | Normal | 23/09/2025 | Listar as contas cont�beis e hist�ricos do Onvio Contabilidade no DW Escrita. |
 | 96799 | 122736 | SAM | Normal | 18/09/2025 | Realizar a migra��o do e-mail do BOX-e do DA para o Onvio |
 | 96928 | 122664 | NE | Normal | 16/09/2025 | RJ-Est� ocorrendo erro de banco de dados "Algum dado n�o cadastrado !" ao gravar |
@@ -96,7 +111,6 @@
 | 85734 | 106761 | SAM | Normal | 20/02/2024 | Criar a pend�ncia para quando o tipo da Opera��o for diferente do tipo da nota i |
 | 84304 | 105879 | SAIL | Normal | 29/01/2024 | Criar tela para visualizar o arquivo xml das NF-e modelo 55. |
 | 88919 | 105843 | SAIL | Normal | 29/01/2024 | Implementar o c�lculo dos Anexos I e II do Simples Nacional no Onvio. |
-| 102447 | 105229 | SAM | Normal | 12/01/2024 | SC-Importar a NFC-e atrav�s do Web Service do estado de Santa Catarina no Busca  |
 | 83853 | 105103 | SAM | Normal | 10/01/2024 | Considerar a mesma conta cont�bil quando ocorrer mais de um cadastro de clientes |
 | 84440 | 104663 | SAM | Normal | 29/12/2023 | Gerar lan�amentos cont�beis de forma centralizada na empresas matriz e filial co |
 | 90331 | 103539 | SAIL | Normal | 22/11/2023 | Implementar a gera��o dos campos da DEFIS no Onvio referente a NF-e por meio da  |
@@ -122,6 +136,7 @@
 | 66100 | 66994 | SAM | Normal | 19/08/2019 | SP-Preparar o sistema para importar o imposto 116-ICMS Diferido na importa��o de |
 | 58153 | 64044 | SAM | Normal | 10/05/2019 | Modificar forma de manter o arquivo KEEP ALIVE e gerar log para erros de comunic |
 | 57690 | 63087 | SAM | Normal | 10/04/2019 | PGDAS ONVIO |
+| 104753 | 62366 | SAM | Normal | 19/03/2019 | Criar op��o para definir o acumulador pelo tipo de ISS na importa��o de servi�os |
 | 56956 | 61757 | SAM | Normal | 22/02/2019 | Migra��o Escrita para ONVIO |
 | 55958 | 59958 | SAM | Normal | 13/12/2018 | Refazer a ferramenta de relacionamento de produtos nas importa��es do Conv�nio 1 |
 | 55255 | 58528 | SAM | Normal | 16/10/2018 | Alterar o sistema para que na importa��o de sa�das atrav�s do OnBalance a funcio |
@@ -132,7 +147,6 @@
 | 53563 | 55586 | SAM | Normal | 29/06/2018 | Emitir mensagem ao tentar importar nota com modelo 63-BP-e nas entradas. |
 | 53724 | 54932 | SAM | Normal | 07/06/2018 | Alterar o sistema para que o Busca NF-e n�o salve o arquivo XML no banco "banco_ |
 | 54813 | 54399 | SAM | Normal | 15/05/2018 | Incluir comportamento para importar atrav�s do leiaute completo as informa��es d |
-| 94046 | 52202 | SAM | Normal | 26/02/2018 | Alterar o sistema para considerar a al�quota informada nas defini��es do imposto |
 | 61030 | 50822 | SAM | Normal | 08/01/2018 | SPED FISCAL-Otimizar o processo de "Importar", da importa��o padr�o do arquivo. |
 | 78955 | 46633 | SAM | Normal | 04/07/2017 | Importar nota fiscal de servi�o substitu�da como cancelada (tag "NfseSubstituido |
 | 47254 | 45198 | SAM | Normal | 27/04/2017 | Efetuar a importa��o da s�rie e sub-s�rie dos bilhetes de passagem, quando for e |
@@ -177,44 +191,44 @@
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
-| 102795 | 132009 | SAM | 29/06/2026 | Adequar a importação do cadastro de empresas da RFB para importar todos os CNAE' |
-| 102683 | 131874 | NE | 23/06/2026 | Está replicando indevidamente as linhas de acumuladores da guia "Serviços/Acumul |
-| 102651 | 131822 | SAM | 22/06/2026 | Alterar o sistema para emitir uma mensagem interrogativa ao realizar importação  |
-| 102615 | 131798 | SAM | 19/06/2026 | Alterar a mensagem genérica apresentada "Sem dados para importar". Nenhuma linha |
-| 102439 | 131581 | NE | 11/06/2026 | Est� apresentando erro de banco de dados ao realizar a importa��o de altera��o p |
-| 102319 | 131461 | NE | 08/06/2026 | N�o est� importando os dados do benefici�rio para a nota de servi�o quando reali |
-| 102309 | 131407 | NE | 05/06/2026 | Está importando os valores do registro L210 do SPED ECF de forma acumulada para  |
-| 102221 | 131359 | NE | 03/06/2026 | SP-N�o est� importando o C�digo do Benef�cio Fiscal na guia Estoque das notas fi |
-| 102185 | 131271 | NE | 01/06/2026 | Est� considerando indevidamente documentos cancelados para o c�lculo dos imposto |
-| 102048 | 131148 | NE | 26/05/2026 | Est� importando incorretamente a op��o do campo "Calcular redu��o conf. LC 224/2 |
-| 102008 | 131112 | NE | 26/05/2026 | Est� apresentando indevidamente caracteres indevidos e comportamento incorreto n |
-| 101793 | 130807 | NE | 15/05/2026 | Est� replicando indevidamente os acumuladores que possuem CNAE informado nas con |
-| 101781 | 130796 | SAM | 15/05/2026 | Realizar testes de importa��o atrav�s da API e BOX-e ap�s a atualiza��o de segur |
-| 101741 | 130750 | SAM | 13/05/2026 | Realizar o encerramento de forma mais adequada de conex�es �rf�s com o banco de  |
-| 101797 | 130730 | SAM | 13/05/2026 | Importar para as Bases de Impostos por Parcela op��o relacionada � n�o aplica��o |
-| 101678 | 130623 | SAM | 07/05/2026 | Importar nos lan�amentos de entradas de devolu��o a op��o relacionada ao c�lculo |
-| 101542 | 130511 | NE | 30/04/2026 | Est� ocorrendo indevidamente a cr�tica de estrutura "Erro processando arquivo XM |
-| 101513 | 130476 | SAM | 29/04/2026 | Inibir a importa��o de grandes lotes de arquivos de notas descompactadas atrav�s |
-| 101594 | 130428 | SAM | 27/04/2026 | GO-Importar o C�digo do Benef�cio Fiscal na guia Estoque das notas fiscais de en |
-| 101523 | 130327 | NE | 23/04/2026 | N�o est� respeitando o par�metro 'Gerar contas cont�beis por' para realizar os v |
-| 101574 | 130190 | SAM | 17/04/2026 | Alterar o sistema para aceitar o arquivo XML quando possuir a tag raiz "Consulta |
-| 101319 | 130128 | NE | 15/04/2026 | Est� ocorrendo erro de banco de dados "Algum dado n�o cadastrado!" ao gravar a i |
-| 101279 | 130073 | NE | 14/04/2026 | N�o est� sendo respeitado o limite de lote de arquivo(s) configurado nas Rotinas |
-| 101314 | 129992 | NE | 10/04/2026 | Est� ocorrendo o erro "Problema com o banco de dados! = (-193): Primary key for  |
-| 101316 | 129919 | NE | 08/04/2026 | Est� ocorrendo o erro de sistema "Algum dado n�o cadastrado!" ao gravar a import |
-| 101084 | 129917 | SAM | 08/04/2026 | Implementar o zeramento de NSU para o NFS-e no utilit�rio de zeramento de NSU. |
-| 101294 | 129902 | SAM | 07/04/2026 | Importar para o produto e para os lan�amentos de sa�das as op��es relacionadas � |
-| 101141 | 129762 | NE | 01/04/2026 | Est� demonstrando indevidamente a mensagem de aviso: "Existe a mesma combina��o  |
-| 100985 | 129721 | NE | 31/03/2026 | Est� ocorrendo erro de sistema ao importar notas, quando no acumulador est� sele |
-| 102338 | 129648 | SAM | 30/03/2026 | RJ-Alterar comportamento do sistema para que ao importar os valores de FECP ST,  |
+| 105769 | 135710 | NE | 26/11/2026 | Não estão sendo disponibilizados ao Domínio Contábil os CT-e OS mesmo quando est |
+| 105665 | 135503 | NE | 18/11/2026 | Está ocorrendo indevidamente o erro de importação "Não foi encontrada relação de |
+| 105507 | 135394 | NE | 12/11/2026 | N�o est� importando os documentos referenciados nas entradas quando o emitente d |
+| 105420 | 135339 | NE | 11/11/2026 | Est� encerrando o sistema na etapa "1/7" ao importar notas de entradas, quando o |
+| 105326 | 135242 | SAM | 06/11/2026 | Adequar a importação de nota de serviço para ler o código de classificação tribu |
+| 104959 | 134654 | SAM | 13/10/2026 | Implementar as telas/configura��es para importa��o da Nota Fiscal Eletr�nica de  |
+| 104912 | 134593 | NE | 08/10/2026 | N�o est� armazenando a NF-e da empresa com inscri��o CAEPF quando o respons�vel  |
+| 104861 | 134484 | NE | 05/10/2026 | Est� importando incorretamente o cr�dito outorgado do dispositivo 16 com 9% quan |
+| 104919 | 134385 | NE | 29/09/2026 | N�o est� sendo retornada a guia "PIS/COFINS Importa��o" na janela "Central de Pe |
+| 104506 | 134175 | SAM | 22/09/2026 | Ajustar a mensagem da tela "Lista de habilita��o" na guia "Habilita��o de Client |
+| 104517 | 134145 | NE | 18/09/2026 | RJ-N�o est� importando a base de c�lculo e o valor do imposto 154-FOT quando no  |
+| 104163 | 133550 | NE | 25/08/2026 | Est� sendo armazenado incorretamente como sa�da as Notas Fiscais de Consumidor E |
+| 104066 | 133493 | NE | 24/08/2026 | Est� ocorrendo o erro de sistema ao importar arquivos compactados em .zip quando |
+| 104014 | 133460 | SAM | 21/08/2026 | Melhorar a mensagem ao usu�rio quando o mesmo tentar importar as notas no padr�o |
+| 104241 | 133368 | NE | 18/08/2026 | N�o est� importando corretamente a op��o "Calcular redu��o conf. LC 224/2025" na |
+| 103885 | 133294 | SAM | 14/08/2026 | GO-Alterar o sistema para importar os valores referentes ao 'Benef�cio Fiscal-PR |
+| 103777 | 133152 | NE | 11/08/2026 | N�o est� importando a linha do imposto 3-ISS quando o arquivo n�o cont�m as tags |
+| 103760 | 133116 | SAM | 07/08/2026 | RS-Importar o imposto 08-DIFALI nas devolu��es de compra. |
+| 104061 | 133113 | NE | 07/08/2026 | SP-N�o esta importando os campos "Al�quota" e "Valor" do ICMS Simples Nacional p |
+| 103472 | 132891 | NE | 30/07/2026 | Est� replicando indevidamente as linhas de produtos das guias "Servi�os/Itens" e |
+| 103300 | 132527 | NE | 20/07/2026 | Est� ocorrendo o erro de sistema "Algum dado n�o cadastrado!" ao gravar a import |
+| 103154 | 132402 | NE | 15/07/2026 | N�o est� sendo deduzido o valor do desconto da Base de C�lculo do PIS e COFINS n |
+| 103074 | 132374 | SAM | 14/07/2026 | Inibir a importa��o de grandes lotes de arquivos de notas descompactadas para im |
+| 103150 | 132325 | NE | 10/07/2026 | Est� ocorrendo erro de banco de dados ao gravar a importa��o, quando configurado |
+| 103145 | 132156 | NE | 03/07/2026 | Est� deduzindo o valor dos descontos indevidamente do "Valor Cont�bil" e "Valor  |
+| 102905 | 132149 | SAM | 03/07/2026 | Em alguns casos ao consultar/importar pagamentos via portal eCAC pelo certificad |
+| 102904 | 132130 | SAM | 02/07/2026 | Alterar a mensagem de erro de importa��o quando n�o foi poss�vel encontrar acumu |
+| 103146 | 132104 | NE | 01/07/2026 | N�o est� sendo deduzido o valor do ISS da Base de C�lculo do PIS e COFINS na gui |
+| 102845 | 132103 | SAM | 01/07/2026 | [Regression test] Analisar o impacto no m�dulo API Escrita da remo��o de conex�e |
+| 103129 | 132094 | NE | 01/07/2026 | N�o est� sendo enviada para a atividade correta o documento Declara��o Mensal e  |
 
 ## Temas Frequentes
 
 | Tema | Ocorrencias |
 |------|-------------|
-| arquivo xml | 1339 |
-| importar | 1305 |
-| onvio | 102 |
+| arquivo xml | 1392 |
+| importar | 1326 |
+| onvio | 107 |
 | importacao | 28 |
 | arquivo txt | 8 |
 
@@ -222,6 +236,9 @@
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
+| 103194 | 132257 | NE | 08/07/2026 | RS-Est� importando incorretamente os valores do imposto 57-FCP-ST quando o arqui |
+| 103708 | 130935 | NE | 20/05/2026 | N�o est� inserindo a conta se no momento da inser��o n�o possui guid_onvio na em |
+| 101607 | 129991 | NE | 10/04/2026 | Est� ocorrendo travamento durante a importa��o quando a empresa possui atividade |
 | 101010 | 129811 | SAM | 02/04/2026 | Implementar o AlertCont�bil nas rotinas autom�ticas das importa��es NF-e Arquivo |
 | 99854 | 127505 | NE | 03/02/2026 | Transa��es marcadas como Read no socket da Fintech n�o estao presentes na tabela |
 | 98904 | 125645 | NE | 18/12/2025 | Em alguns casos est� travando o sistema ao executar as "Rotinas autom�ticas" qua |
@@ -229,9 +246,6 @@
 | 98258 | 123498 | SAM | 16/10/2025 | Efetuar testes nos pontos impactados devido � altera��o do time de Plataforma no |
 | 97430 | 123455 | NE | 15/10/2025 | N�o est�o sendo importados todos os registros de transa��es do extrato, quando u |
 | 98841 | 123398 | SAM | 14/10/2025 | MA-Alterar a importa��o da NF-e Portal e NF-e Arquivo XML, conforme a Lei N� 9.0 |
-| 97241 | 123289 | SAM | 09/10/2025 | Permitir realizar o desvinculo de contas do Onvio Gest�o ap�s realizado o v�ncul |
-| 96821 | 122351 | NE | 04/09/2025 | Est� permitindo importar NF3-e com dedu��es (cclass 590) indevidamente atrav�s d |
-| 96277 | 122036 | NE | 25/08/2025 | N�o est� sendo demonstrado o campo "Buscar" na janela "Contas Cont�beis" abertas |
 
 ## Busca Completa
 

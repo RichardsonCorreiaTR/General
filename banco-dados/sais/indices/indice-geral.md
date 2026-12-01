@@ -1,30 +1,30 @@
 ﻿# Indice de SAIs/PSAIs - Escrita Fiscal
 
-> Atualizado em: 14/07/2026 15:03
-> Total: 65752 registros
+> Atualizado em: 01/12/2026 11:25
+> Total: 67206 registros
 
 ## Por tipo
 
 | Tipo | Quantidade |
 |------|-----------|
-| NE | 21598 |
-| SAM | 27777 |
-| SAL | 12173 |
-| SAIL | 4204 |
+| NE | 22090 |
+| SAM | 28354 |
+| SAL | 12448 |
+| SAIL | 4314 |
 
 ## Por status
 
 | Status | Quantidade |
 |--------|-----------|
-| Liberada | 30294 |
-| Descartada | 18612 |
-| Pendente | 16976 |
+| Liberada | 31074 |
+| Descartada | 18957 |
+| Pendente | 17309 |
 
 ## Versoes recentes (ultimas 10)
 
 | Versao | Total | NE | SAM | SAL | SAIL |
 |--------|-------|----|-----|-----|------|
-|  | 35469 | 8485 | 19486 | 5011 | 2487 |
+|  | 36175 | 8655 | 19809 | 5161 | 2550 |
 | 8.2C-04 | 286 | 162 | 43 | 67 | 14 |
 | 10.0A-03 | 279 | 147 | 52 | 73 | 7 |
 | 10.0A-01 | 272 | 135 | 53 | 76 | 8 |

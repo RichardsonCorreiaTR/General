@@ -1,5 +1,5 @@
-﻿Start-Transcript -Path "C:\1 - A\B\Programas\General\scripts\diagnostico-odbc-resultado.txt" -Force
-Set-Location "C:\1 - A\B\Programas\General"
+Start-Transcript -Path "C:\CursorEscrita\General\scripts\diagnostico-odbc-resultado.txt" -Force
+Set-Location "C:\CursorEscrita\General"
 $cfg = Get-Content "config\conexao-odbc.json" -Raw | ConvertFrom-Json
 $connStr = "DSN=$($cfg.odbc.dsn);UID=$($cfg.odbc.usuario);PWD=$($cfg.odbc.senha);CS=iso_1"
 $conn = New-Object System.Data.Odbc.OdbcConnection($connStr)

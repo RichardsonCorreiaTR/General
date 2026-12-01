@@ -4,5 +4,5 @@
 
 | SAI | PSAI | Tipo | Gravidade | Status | Cadastro | Descricao |
 |-----|------|------|-----------|--------|----------|-----------|
-| 101396 | 130324 | SAM | Normal | Pendente | 23/04/2026 | Realizar testes no 'Extrator da DIRF' no m�dulo Escrita - Refatora��o - Parte 2. |
+| 94258 | 117409 | SAM | Normal | Pendente | 07/03/2025 | Contabilidade Digital: Separar a tela de Configura��o para Contabilizar Extrato  |
 

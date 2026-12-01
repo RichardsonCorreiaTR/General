@@ -1,28 +1,24 @@
 ﻿# LALUR
 
 > Dominio Escrita Fiscal | slug `lalur`
-> Atualizado em: 14/07/2026 18:03
-> Pendentes: 21 | Liberadas: 732 | Descartadas: 64 | Total SAIs: 817
+> Atualizado em: 01/12/2026 11:25
+> Pendentes: 17 | Liberadas: 774 | Descartadas: 68 | Total SAIs: 859
 
-## Pendentes (21)
+## Pendentes (17)
 
 | SAI | PSAI | Tipo | Gravidade | Cadastro | Resumo |
 |-----|------|------|-----------|----------|--------|
-| 102577 | 131679 | SAM | Normal | 16/06/2026 | Realizar testes no processo Exporta/Importa ap�s altera��o de comportamento que  |
-| 102675 | 131657 | NE | Normal | 15/06/2026 | N�o est�o sendo considerados os lan�amentos cont�beis de custos e despesas no Pl |
-| 102407 | 131572 | SAM | Normal | 11/06/2026 | Realizar testes no processo Exporta/Importa ap�s altera��o de comportamento que  |
-| 102535 | 131520 | NE | Normal | 10/06/2026 | Est� apresentando o valor total das adi��es incorreto no Livro Lalur da Parte A  |
-| 102650 | 131281 | NE | Normal | 01/06/2026 | Est� importando o valor incorreto para a Subven��o para Investimentos, quando a  |
-| 102419 | 130808 | SAL | Normal | 15/05/2026 | Criar simula��o de c�lculo da CSLL e do IRPJ desconsiderando exclus�es de benef� |
-| 102004 | 130602 | NE | Normal | 06/05/2026 | Em alguns casos, n�o est� calculando o valor do IRPJ do Lucro Real Anual no Comp |
-| 101686 | 130530 | NE | Normal | 04/05/2026 | N�o est� sendo gerada a linha "(-) Divulga��o Eleitoral e Partid�ria Gratuita" n |
-| 101036 | 129802 | NE | Normal | 02/04/2026 | N�o est�o sendo calculados os impostos 110-CSLL/SCP e 111-IRPJ/SCP na apura��o,  |
-| 101645 | 129795 | SAM | Normal | 01/04/2026 | Realizar testes nos m�dulos Lalur e Atualizar, devido a atualiza��o do acesso ao |
+| 105755 | 135724 | NE | Normal | 27/11/2026 | Está considerando indevidamente valor de Redução do Lucro da Exploração na apura |
+| 105538 | 135342 | NE | Normal | 11/11/2026 | Est� demonstrando o valor incorreto de base de c�lculo na linha totalizadora no  |
+| 104757 | 134312 | SAL | Normal | 25/09/2026 | Alterar o comportamento para o c�lculo Trimestral quando marcada a op��o "Defini |
+| 104418 | 133737 | SAM | Normal | 02/09/2026 | Criar tabelas distintas do plano referencial Pessoa Jur�dica em Geral do SPED EC |
+| 104148 | 133606 | NE | Normal | 27/08/2026 | N�o est� importando o valor da adi��o da CSLL do lucro da explora��o para o N600 |
+| 105315 | 132282 | SAL | Normal | 09/07/2026 | Permitir realizar o c�lculo do B�nus de Adimpl�ncia Fiscal com base na CSLL devi |
+| 103991 | 131682 | SAL | Normal | 16/06/2026 | Importar automaticamente a Conta Parte B e o Hist�rico nos registros M300 e M350 |
+| 104640 | 131592 | SAL | Normal | 12/06/2026 | Alterar o sistema para realizar o c�lculo da redu��o linear de PIS/COFINS para e |
 | 96405 | 121992 | NE | Normal | 22/08/2025 | Est� sendo permitido gravar o mesmo c�digo de adi��o nos campos "Adi��o c�lculo  |
 | 95755 | 120134 | NE | Normal | 16/06/2025 | Est� gerando o valor incorreto do Lucro l�quido antes do IRPJ, quando o tipo de  |
 | 94897 | 120108 | NE | Normal | 13/06/2025 | Est� importando o valor da adi��o da CSLL da atividade Rural na linha da adi��o  |
-| 95757 | 120012 | NE | Normal | 10/06/2025 | Est� gerando valor incorreto da adi��o da CSLL, quando possui tipo de atividade  |
-| 94818 | 119876 | NE | Normal | 06/06/2025 | Est� sendo gerado o c�digo incorreto do CT-e substituto no demonstrativo da CSLL |
 | 91964 | 115993 | NE | Normal | 21/01/2025 | N�o est� apresentando o valor do pago em meses anteriores na tela de dedu��es da |
 | 75883 | 90242 | SAM | Normal | 05/05/2022 | Criar op��o para enviar contas a pagar dos impostos calculados pelo LALUR para o |
 | 45708 | 42559 | SAM | Normal | 17/01/2017 | Criar um bot�o para abrir a Central de Solu��es em algumas janelas do m�dulo LAL |
@@ -34,61 +30,61 @@
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
-| 102888 | 132136 | NE | 02/07/2026 | Não está sendo feito o cálculo correto do imposto 7-IRPJ, quando no período poss |
-| 102928 | 132128 | NE | 02/07/2026 | Está apresentando indevidamente mensagem de validação no cálculo do LALUR, quand |
-| 102406 | 131504 | NE | 10/06/2026 | N�o est� sendo gerado o valor correto para os impostos 6-CSLL e 7-IRPJ na apura� |
-| 102265 | 131323 | NE | 02/06/2026 | Em alguns casos está importando incorretamente os valores da CSLL Retida no regi |
-| 102207 | 131282 | NE | 01/06/2026 | Est� importando incorretamente o valor do 'Lucro antes da CSLL e IRPJ', quando p |
-| 102172 | 131273 | NE | 01/06/2026 | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 6-CSLL, 7-IRPJ, |
-| 102071 | 131216 | NE | 28/05/2026 | N�o est� sendo gerado corretamente o valor dos impostos 6-CSLL e 7-IRPJ na integ |
-| 102018 | 131149 | NE | 26/05/2026 | N�o est� sendo calculado corretamente o valor de majora��o dos impostos "6-CSLL" |
-| 101966 | 131029 | NE | 22/05/2026 | N�o est� sendo feito o c�lculo da majora��o dos impostos 6-CSLL, 7-IRPJ e 33-IRP |
-| 101980 | 131017 | NE | 22/05/2026 | Est� calculando incorretamente o adicional do IRPJ no registro N630 do SPED ECF, |
-| 101752 | 130652 | NE | 11/05/2026 | N�o est� sendo gerado o valor correto dos impostos 6-CSLL e 7-IRPJ na integra��o |
-| 101772 | 130635 | NE | 11/05/2026 | Est� sendo gerado o valor incorreto no Relat�rio "Resumo dos Impostos Calculados |
-| 101673 | 130619 | NE | 07/05/2026 | N�o est� sendo gerado o valor correto para os impostos 6-CSLL, 7-IRPJ, 33-IRPJ-P |
-| 101547 | 130513 | NE | 30/04/2026 | Est� sendo calculado incorretamente o valor dos impostos 6-CSLL e 7-IRPJ, quando |
-| 101519 | 130458 | NE | 29/04/2026 | N�o est� sendo feito o c�lculo da majora��o dos impostos 6-CSLL, 7-IRPJ, 33-IRPJ |
-| 101487 | 130334 | NE | 24/04/2026 | N�o est� sendo gerado o valor correto dos impostos 6-CSLL e 7-IRPJ na integra��o |
-| 101374 | 130288 | NE | 22/04/2026 | Est� ocorrendo diverg�ncia de valores por arrendondamento no demonstrativo dos i |
-| 101341 | 130238 | NE | 20/04/2026 | Est� ocorrendo diverg�ncia de valores por arrendondamento no demonstrativo dos i |
-| 101308 | 130231 | SAM | 20/04/2026 | Refatorar o c�lculo da majora��o do IRPJ e CSLL. |
-| 101283 | 130181 | NE | 17/04/2026 | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 7-IRPJ e 6-CSLL |
-| 101292 | 130173 | NE | 17/04/2026 | N�o est� sendo feito o c�lculo correto da majora��o do imposto 7-IRPJ, quando no |
-| 101120 | 129965 | NE | 09/04/2026 | N�o est�o sendo calculados corretamente os impostos 6-CSLL, 7-IRPJ-LP, 33-IRPJ-P |
-| 100993 | 129714 | NE | 31/03/2026 | N�o est� sendo gerado o valor correto para os impostos 6-CSLL, 7-IRPJ, 110-CSLL/ |
-| 100952 | 129631 | NE | 30/03/2026 | N�o est� sendo gerado o valor correto dos impostos 110-CSLL/SCP e 111-IRPJ/SCP,  |
-| 100996 | 129626 | NE | 27/03/2026 | N�o est� sendo gerado corretamente o valor dos impostos 6-CSLL e 7-IRPJ na integ |
-| 100873 | 129568 | NE | 26/03/2026 | Est� sendo gerado o valor incorreto na linha "5.Lucros e dividendos, apurados a  |
-| 100804 | 129387 | NE | 23/03/2026 | N�o est� sendo gerado o valor correto dos impostos 6-CSLL e 7-IRPJ na integra��o |
-| 101657 | 129308 | NE | 19/03/2026 | N�o est� sendo habilitada a op��o 'Aplicar o percentual de presun��o dos imposto |
-| 100616 | 129151 | NE | 16/03/2026 | Em alguns casos n�o est� sendo feito o c�lculo correto do imposto 7-IRPJ. |
-| 100319 | 128756 | NE | 04/03/2026 | Est� sendo indevidamente considerada majora��o maior que 100% no c�lculo dos imp |
+| 105452 | 135130 | NE | 04/11/2026 | N�o est� sendo gerado o valor correto para os impostos 6-CSLL, 7-IRPJ, 110-CSLL/ |
+| 105384 | 135044 | NE | 30/10/2026 | N�o est� sendo gerado o valor correto para os impostos 6-CSLL e 110-CSLL/SCP na  |
+| 105059 | 134882 | NE | 23/10/2026 | N�o est� sendo gerada corretamente a integra��o cont�bil dos impostos 6-CSLL e 7 |
+| 105070 | 134879 | NE | 23/10/2026 | Est� ocorrendo erro de sistema na emiss�o do informativo DIRB, quando o imposto  |
+| 104809 | 134582 | NE | 08/10/2026 | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 6-CSLL, 7-IRPJ, |
+| 104718 | 134445 | NE | 01/10/2026 | Est� sendo calculado incorretamente o valor dos impostos 6-CSLL, 7-IRPJ, 110-CSL |
+| 104467 | 134114 | NE | 17/09/2026 | Est� sendo gerado incorretamente o c�lculo do limite dos impostos 6-CSLL, 7-IRPJ |
+| 104317 | 133862 | NE | 08/09/2026 | N�o est� sendo feito c�lculo dos impostos 6-CSLL, 7-IRPJ, 110-CSLL/SCP e 1110-IR |
+| 104225 | 133760 | NE | 02/09/2026 | N�o est� sendo calculado corretamente a majora��o dos impostos 6-CSLL, 7-IRPJ, 1 |
+| 104664 | 133609 | NE | 27/08/2026 | N�o est� sendo feito o c�lculo correto dos impostos 6-CSLL e 7-IRPJ no relat�rio |
+| 104649 | 133442 | NE | 20/08/2026 | Est� sendo gerado indevidamente o valor de juros, multas e outras no Demonstrati |
+| 104047 | 133375 | NE | 19/08/2026 | N�o est� sendo integrado o valor correto da reten��o referente ao imposto 38-COS |
+| 103905 | 133345 | NE | 18/08/2026 | N�o est� sendo integrado o valor correto dos impostos 6-CSLL e 7-IRPJ na integra |
+| 103894 | 133313 | NE | 14/08/2026 | Est� gerando valor incorreto da adi��o da CSLL, quando o tipo de atividade � "Am |
+| 104021 | 133279 | NE | 13/08/2026 | Est� calculando incorretamente o valor da compensa��o de per�odos anteriores do  |
+| 103806 | 133144 | NE | 10/08/2026 | Est� importando incorretamente o valor de CSLL retida nos Lan�amentos de Dedu��e |
+| 103602 | 133027 | NE | 05/08/2026 | N�o est� sendo considerado o limite correto no c�lculo da majora��o dos impostos |
+| 103515 | 132908 | NE | 31/07/2026 | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 7-IRPJ e 6-CSLL |
+| 104104 | 132899 | NE | 30/07/2026 | Est� sendo gerada a informa��o incorreta nos campos "09-CST_PIS" e "13-CST_COFIN |
+| 103435 | 132846 | NE | 29/07/2026 | Est� sendo considerado o valor incorreto do valor limite n�o sujeito ao adiciona |
+| 103405 | 132772 | NE | 27/07/2026 | N�o est� sendo calculado corretamente o valor dos impostos 6-CSLL/7-IRPJ/110-CSL |
+| 103354 | 132699 | NE | 24/07/2026 | N�o est� sendo deduzido o valor do ICMS do c�lculo do imposto 6-CSLL e 7-IRPJ, q |
+| 103365 | 132581 | NE | 21/07/2026 | N�o est�o sendo importados os valores da CSLL retidas para o registro Y570 do SP |
+| 103281 | 132576 | SAM | 21/07/2026 | Realizar testes em todos os pontos/servi�os dos m�dulos Contabilidade, Lalur e A |
+| 103107 | 132406 | NE | 15/07/2026 | N�o est� sendo feito o c�lculo correto da majora��o dos impostos 6-CSLL e 110-CS |
+| 103098 | 132405 | NE | 15/07/2026 | N�o est� sendo considerado o valor correto do limite de majora��o para os impost |
+| 103097 | 132387 | NE | 14/07/2026 | N�o est� sendo feito o c�lculo da majora��o do imposto 110-CSLL, quando a SCP fo |
+| 104204 | 132342 | NE | 13/07/2026 | Est� sendo gerado indevidamente valor diferido referente aos impostos 6-CSLL e 7 |
+| 103084 | 132326 | NE | 10/07/2026 | Est� calculando incorretamente o adicional do IRPJ no registro N630 do SPED ECF, |
+| 102888 | 132136 | NE | 02/07/2026 | N�o est� sendo feito o c�lculo correto do imposto 7-IRPJ, quando no per�odo poss |
 
 ## Temas Frequentes
 
 | Tema | Ocorrencias |
 |------|-------------|
-| irpj | 484 |
-| csll | 372 |
-| lalur | 128 |
-| lucro real | 84 |
+| irpj | 513 |
+| csll | 400 |
+| lalur | 134 |
+| lucro real | 88 |
 | lacs | 1 |
 
 ## Descartadas Recentes (10 mais recentes)
 
 | SAI | PSAI | Tipo | Cadastro | Resumo |
 |-----|------|------|----------|--------|
+| 103029 | 132316 | NE | 10/07/2026 | N�o est� sendo feito corretamente o c�lculo da majora��o dos impostos 7-IRPJ e 1 |
 | 102143 | 131102 | NE | 26/05/2026 | Est� sendo calculado incorretamente o valor da majora��o dos impostos 6-CSLL, 7- |
+| 102004 | 130602 | NE | 06/05/2026 | Em alguns casos, n�o est� calculando o valor do IRPJ do Lucro Real Anual no Comp |
+| 95757 | 120012 | NE | 10/06/2025 | Est� gerando valor incorreto da adi��o da CSLL, quando possui tipo de atividade  |
+| 94818 | 119876 | NE | 06/06/2025 | Est� sendo gerado o c�digo incorreto do CT-e substituto no demonstrativo da CSLL |
 | 86528 | 107750 | NE | 19/03/2024 | Est� sendo considerado incorretamente o valor dos juros para o campo Valor deduz |
 | 82402 | 102541 | NE | 24/10/2023 | Em alguns casos est� ocorrendo erro de banco de dados ao gerar o Relat�rio Demon |
 | 72150 | 85508 | NE | 17/09/2021 | N�o est� importando o hist�rico do LALUR no registro M300/M350 dos outros dados  |
 | 67725 | 78407 | NE | 20/10/2020 | Est� sendo demonstrado indevidamente valor diferido para per�odos seguintes na a |
 | 67938 | 78295 | NE | 14/10/2020 | O sistema n�o est� calculando corretamente a CSLL paga em meses anteriores no c� |
-| 67508 | 78240 | NE | 13/10/2020 | SC-N�o est� sendo deduzido o valor do imposto 9-SUBTRI da base de c�lculo dos im |
-| 67148 | 77593 | NE | 11/09/2020 | N�o est� sendo reconhecida a nota de compra para gerar o custo de aquisi��o no r |
-| 66224 | 76494 | NE | 30/07/2020 | N�o est� sendo demonstrado entre par�nteses o valor cont�bil e base de c�lculo n |
-| 65735 | 75526 | NE | 12/06/2020 | Est� gerando indevidamente os registros 0110 e 0111, quando realizado o lan�amen |
 
 ## Busca Completa
 
